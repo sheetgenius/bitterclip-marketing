@@ -23,7 +23,7 @@
       },
       "at": {
         "type": "object",
-        "description": "Revision-bound insertion target: a playable Episode point or a semantic edit point.",
+        "description": "Revision-bound insertion target: a playable Episode point, or a semantic edit point exactly as episode_read prints it (left and right occurrence IDs, null only at the Episode start or end).",
         "oneOf": [
           {
             "type": "object",
@@ -45,15 +45,13 @@
           },
           {
             "type": "object",
+            "description": "Edit point after left_occurrence_id; right_occurrence_id is the next occurrence, or null at the Episode end.",
             "properties": {
               "base_revision": {
                 "type": "integer"
               },
               "left_occurrence_id": {
-                "type": [
-                  "string",
-                  "null"
-                ],
+                "type": "string",
                 "minLength": 1
               },
               "right_occurrence_id": {
@@ -69,25 +67,29 @@
               "left_occurrence_id",
               "right_occurrence_id"
             ],
-            "additionalProperties": false,
-            "anyOf": [
-              {
-                "properties": {
-                  "left_occurrence_id": {
-                    "type": "string",
-                    "minLength": 1
-                  }
-                }
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "description": "Edit point at the Episode start, before right_occurrence_id.",
+            "properties": {
+              "base_revision": {
+                "type": "integer"
               },
-              {
-                "properties": {
-                  "right_occurrence_id": {
-                    "type": "string",
-                    "minLength": 1
-                  }
-                }
+              "left_occurrence_id": {
+                "type": "null"
+              },
+              "right_occurrence_id": {
+                "type": "string",
+                "minLength": 1
               }
-            ]
+            },
+            "required": [
+              "base_revision",
+              "left_occurrence_id",
+              "right_occurrence_id"
+            ],
+            "additionalProperties": false
           }
         ]
       },

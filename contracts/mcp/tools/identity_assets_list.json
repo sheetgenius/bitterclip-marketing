@@ -142,7 +142,8 @@
                   "type": [
                     "integer",
                     "null"
-                  ]
+                  ],
+                  "description": "Duration the entry draws: its Signature recipe's when it sets one, else the preset's."
                 },
                 "brand_id": {
                   "type": "string"
@@ -157,20 +158,28 @@
                   "type": [
                     "string",
                     "null"
-                  ]
+                  ],
+                  "description": "Scene the entry draws: its Signature recipe's scene when it has one, else the preset's."
                 },
                 "sound_id": {
                   "type": [
                     "string",
                     "null"
                   ],
-                  "description": "The preset's default sonic mark; customizing the concrete identity part overrides it."
+                  "description": "Sonic mark the entry draws: its own sound choice, else its Signature recipe's, else the preset's. Customizing the concrete identity part overrides it."
                 },
                 "default": {
                   "type": "boolean"
                 },
                 "uses_title": {
                   "type": "boolean"
+                },
+                "wordmark": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Wordmark text the entry's brand draws; the account-starter brand draws the account's brand name, else the account name."
                 }
               }
             }
@@ -197,7 +206,8 @@
                   "type": [
                     "integer",
                     "null"
-                  ]
+                  ],
+                  "description": "Duration the entry draws: its Signature recipe's when it sets one, else the preset's."
                 },
                 "brand_id": {
                   "type": "string"
@@ -212,20 +222,28 @@
                   "type": [
                     "string",
                     "null"
-                  ]
+                  ],
+                  "description": "Scene the entry draws: its Signature recipe's scene when it has one, else the preset's."
                 },
                 "sound_id": {
                   "type": [
                     "string",
                     "null"
                   ],
-                  "description": "The preset's default sonic mark; customizing the concrete identity part overrides it."
+                  "description": "Sonic mark the entry draws: its own sound choice, else its Signature recipe's, else the preset's. Customizing the concrete identity part overrides it."
                 },
                 "default": {
                   "type": "boolean"
                 },
                 "uses_title": {
                   "type": "boolean"
+                },
+                "wordmark": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Wordmark text the entry's brand draws; the account-starter brand draws the account's brand name, else the account name."
                 }
               }
             }
@@ -262,7 +280,7 @@
           },
           "identity_sounds": {
             "type": "array",
-            "description": "One representative curated take per identity-sound concept; an id goes to episode_edit identity_part.customize set.sound_id.",
+            "description": "One representative curated row per identity-sound concept, with every exact take of it in take_ids; any of those ids goes to episode_edit identity_part.customize set.sound_id.",
             "items": {
               "type": "object",
               "properties": {
@@ -289,6 +307,13 @@
                   "items": {
                     "type": "string"
                   }
+                },
+                "take_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Every exact take of this concept, the row's own id included."
                 }
               }
             }

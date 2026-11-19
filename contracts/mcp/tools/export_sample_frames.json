@@ -1,7 +1,7 @@
 {
   "name": "export_sample_frames",
   "title": "Sample pixels from the exact current Export",
-  "description": "Pure-read pixel inspection of one exact rendered Export MP4, including burned overlays and captions. Requires the exact export_id, expected_render_generation, and expected_render_plan_hash from render_status plus 1–4 finite nonnegative Export-timeline seconds. This does not settle status, mint URLs, publish frames, bill, render, or mutate. Exact retained Export frames establish only the content of each sampled still, including burned overlays and captions at that instant. A sampled still shows only literal visible content at that sampled instant; a visible anomaly in it is a candidate for further review. A still alone does not establish an objective Export or renderer defect, its cause, a violated invariant, or overall quality. Those conclusions require independently bound temporal or implementation evidence, or human review. Program structure, sampled still pixels, decoded temporal artifact evidence, implementation evidence, and human judgment are distinct evidence classes. Not observable from isolated stills: motion, transition smoothness, cut abruptness or naturalness, caption synchronization or correctness across time, audio, overall taste, and human acceptance. A still inspection pass is one bounded 1–4-frame board; identical or subset points in the same user turn repeat evidence already held, and at most one explicitly novel follow-up adds new evidence. For a short multi-cut Export, retained inspection includes the opening picture, the near-EOF final picture, and both sides of every render_status-flagged Junction. When four frames cannot cover that set, the allowed novel follow-up covers the rest. A seam-only board leaves endpoint inspection incomplete and cannot support a quality-ready or finished claim. Render-ready remains lifecycle state. Tool-use-only custody; no capability URLs. render_status observes no pixels. Frames are tool-use-only; no capability URLs.",
+  "description": "Pure-read pixel inspection of one exact rendered Export MP4, including burned overlays and captions. Requires the exact export_id, expected_render_generation, and expected_render_plan_hash from render_status plus 1–4 finite nonnegative Export-timeline seconds. A time inside the final frame's display interval, or exactly the duration, returns that final frame with its measured presented_seconds. This does not settle status, mint URLs, publish frames, bill, render, or mutate. Exact retained Export frames establish only the content of each sampled still, including burned overlays and captions at that instant. A sampled still shows only literal visible content at that sampled instant; a visible anomaly in it is a candidate for further review. A still alone does not establish an objective Export or renderer defect, its cause, a violated invariant, or overall quality. Those conclusions require independently bound temporal or implementation evidence, or human review. Program structure, sampled still pixels, decoded temporal artifact evidence, implementation evidence, and human judgment are distinct evidence classes. Not observable from isolated stills: motion, transition smoothness, cut abruptness or naturalness, caption synchronization or correctness across time, audio, overall taste, and human acceptance. A still inspection pass is one bounded 1–4-frame board; identical or subset points in the same user turn repeat evidence already held, and at most one explicitly novel follow-up adds new evidence. For a short multi-cut Export, retained inspection includes the opening picture, the near-EOF final picture, and both sides of every render_status-flagged Junction. When four frames cannot cover that set, the allowed novel follow-up covers the rest. A seam-only board leaves endpoint inspection incomplete and cannot support a quality-ready or finished claim. Render-ready remains lifecycle state. Tool-use-only custody; no capability URLs. render_status observes no pixels. Frames are tool-use-only; no capability URLs.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -138,6 +138,14 @@
               "enum": [
                 "image/jpeg"
               ]
+            },
+            "presented_seconds": {
+              "type": "number",
+              "description": "Present when a requested time fell in the final frame's display interval or at the Export's end: the measured Export-timeline time that returned final frame is shown from. export_seconds keeps the requested time."
+            },
+            "presented_timecode": {
+              "type": "string",
+              "description": "presented_seconds as HH:MM:SS.mmm."
             }
           },
           "required": [

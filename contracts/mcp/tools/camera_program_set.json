@@ -1,7 +1,7 @@
 {
   "name": "camera_program_set",
   "title": "Direct or restore the Picture Program for an Episode",
-  "description": "Performs exactly one Picture Program command without changing Program Audio, transcript timing, Episode chronology, or duration. Requires the current revision, exact scene summaries, placed ang_... handles (handles labeled hidden included), and Episode-scoped piev_... evidence handles from episode_read. A simultaneous layout is scenes:[{episode_range:[start,end],layout:{key:\"custom.v1\"},slots:[...]}]. Each scene has exactly one role:\"primary\" slot; in a two-person stack the other slot is role:\"secondary\". Every custom slot needs role, box:{x,y,width,height}, and a distinct z_index integer. binding:{kind:\"original.v1\"} places the base Recording in any slot; framing is framing:{mode:\"fill\",focal_point:{x:0.5,y:0.5}} or framing:{mode:\"fit\"}, and there is no slot-level fit field. One to 64 disjoint scenes are accepted. The primary may omit binding to use program.v1. The ID-less original.v1 binding may fill any role with the underlying base Program Recording; it refuses unless one base Recording truthfully covers the complete scene, and callers never supply its source ID. Every additional slot otherwise needs original.v1, angle.v1, or evidence_range.v1. Side-by-side, PiP, five-picture speaker rail, grid, and custom geometry are presets or direct arrangements over the same slots primitive; custom.v1 accepts normalized boxes with x, y, width, and height in 0..1 plus local z_index. Reframe versus slot crop: occurrence.reframe sets one occurrence's Fill or Fit, focal point and canvas_fit crop; a Picture slot's source_crop selects a specific static Recording region for a scene or one of several views. Optional source_crop:{x,y,w,h} selects a static normalized Recording display-frame region before Fit/Fill; focal points are relative to that region. Layout boxes do not reposition captions; caption placement belongs to episode_edit occurrence.caption. Omitting source_crop removes it; null is not accepted. Two slots may crop the same admitted camera and source range independently. Every slot is silent: the existing Program Audio remains the one audible authority. This release is configured to preview and render at most five enabled slots. The saved/read schema remains compatible with sixteen-slot scenes, but new work above the five-slot runtime maximum refuses before persistence, debit, queue state, media acquisition, or provider work. Evidence ranges must exactly match scene duration; v1 does not retime, hold, loop, phase-warp, or run a slot-local continuous clock. A single decision is episode_range plus camera, with optional picture_time. A legacy directing pass is 1–64 disjoint decisions under one revision and receipt; each decision is {episode_range,camera} with optional picture_time. Camera is an ang_... synchronized alternate exposed by episode_read, original to lock the base Program picture, or auto to remove explicit intent for that range. Undo of an exact receipt-backed camera or scene command takes only revert_receipt_id; recovery fails closed if Program, camera, or Picture Program state has moved since that receipt. Recording or Episode ranges chosen by episode_create already determine the base picture, and a src_... Recording ID is not a valid camera or slot binding. A placed-angle decision may set picture_time:'continuous' to keep that listener's source footage advancing continuously across compressed Program chronology; the default synchronized mode follows Program source time. Continuous placed-angle time is listener coverage, not the speaking camera. Original may use continuous picture time only as a split-edit bridge of at most 0.5 seconds: it carries one unchanged base Recording across the audio splice and returns to synchronized Original at the explicit, quieter resynchronization point. That same Original decision may add resync_blend_seconds up to 0.2; this is a duration-neutral picture-only fade into synchronized Original at the decision end and never changes or overlaps Program Audio. Placed angles do not take it. Original continuity can keep a speaking face visible with a temporary lip-sync offset. Original continuity fails closed across Recordings, when accumulated desync exceeds 1.0 seconds, or when the occurrence has a rendered Crossfade. Continuous Auto and explicit scene slots remain unsupported. Every continuous decision fails closed when its persisted source anchor cannot survive a later structural edit. Every selected angle is required to cover its complete requested range. One call carries a complete atomic program. The idempotency key makes an exact retry safe.",
+  "description": "Performs exactly one Picture Program command without changing Program Audio, transcript timing, Episode chronology, or duration. Requires the current revision, exact scene summaries, and placed ang_... handles (handles labeled hidden included) from episode_read. A simultaneous layout is scenes:[{episode_range:[start,end],layout:{key:\"custom.v1\"},slots:[...]}]. Each scene has exactly one role:\"primary\" slot; in a two-person stack the other slot is role:\"secondary\". Every custom slot needs role, box:{x,y,width,height}, and a distinct z_index integer. binding:{kind:\"original.v1\"} places the base Recording in any slot; framing is framing:{mode:\"fill\",focal_point:{x:0.5,y:0.5}} or framing:{mode:\"fit\"}, and there is no slot-level fit field. One to 64 disjoint scenes are accepted. The primary may omit binding to use program.v1. The ID-less original.v1 binding may fill any role with the underlying base Program Recording; it refuses unless one base Recording truthfully covers the complete scene, and callers never supply its source ID. Every additional slot otherwise needs original.v1 or angle.v1. Side-by-side, PiP, five-picture speaker rail, grid, and custom geometry are presets or direct arrangements over the same slots primitive; custom.v1 accepts normalized boxes with x, y, width, and height in 0..1 plus local z_index. Reframe versus slot crop: occurrence.reframe sets one occurrence's Fill or Fit, focal point and canvas_fit crop; a Picture slot's source_crop selects a specific static Recording region for a scene or one of several views. Optional source_crop:{x,y,w,h} selects a static normalized Recording display-frame region before Fit/Fill; focal points are relative to that region. Layout boxes do not reposition captions; caption placement belongs to episode_edit occurrence.caption. Omitting source_crop removes it; null is not accepted. Two slots may crop the same admitted camera and source range independently. Every slot is silent: the existing Program Audio remains the one audible authority. This release is configured to preview and render at most five enabled slots. The saved/read schema remains compatible with sixteen-slot scenes, but new work above the five-slot runtime maximum refuses before persistence, debit, queue state, media acquisition, or provider work. Every slot follows its scene's Program clock; v1 does not retime, hold, loop, phase-warp, or run a slot-local continuous clock. A single decision is episode_range plus camera, with optional picture_time. A legacy directing pass is 1–64 disjoint decisions under one revision and receipt; each decision is {episode_range,camera} with optional picture_time. Camera is an ang_... synchronized alternate exposed by episode_read, original to lock the base Program picture, or auto to remove explicit intent for that range. Undo of an exact receipt-backed camera or scene command takes only revert_receipt_id; recovery fails closed if Program, camera, or Picture Program state has moved since that receipt. Recording or Episode ranges chosen by episode_create already determine the base picture, and a src_... Recording ID is not a valid camera or slot binding. A placed-angle decision may set picture_time:'continuous' to keep that listener's source footage advancing continuously across compressed Program chronology; the default synchronized mode follows Program source time. Continuous placed-angle time is listener coverage, not the speaking camera. Original may use continuous picture time only as a split-edit bridge of at most 0.5 seconds: it carries one unchanged base Recording across the audio splice and returns to synchronized Original at the explicit, quieter resynchronization point. That same Original decision may add resync_blend_seconds up to 0.2; this is a duration-neutral picture-only fade into synchronized Original at the decision end and never changes or overlaps Program Audio. Placed angles do not take it. Original continuity can keep a speaking face visible with a temporary lip-sync offset. Original continuity fails closed across Recordings, when accumulated desync exceeds 1.0 seconds, or when the occurrence has a rendered Crossfade. Continuous Auto and explicit scene slots remain unsupported. Every continuous decision fails closed when its persisted source anchor cannot survive a later structural edit. Every selected angle is required to cover its complete requested range. One call carries a complete atomic program. The idempotency key makes an exact retry safe.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -254,37 +254,6 @@
                         "required": [
                           "kind",
                           "angle_id"
-                        ],
-                        "additionalProperties": false
-                      },
-                      {
-                        "type": "object",
-                        "properties": {
-                          "kind": {
-                            "type": "string",
-                            "enum": [
-                              "evidence_range.v1"
-                            ]
-                          },
-                          "evidence_id": {
-                            "type": "string",
-                            "pattern": "^piev_[a-z0-9]{20}$"
-                          },
-                          "source_range": {
-                            "type": "array",
-                            "minItems": 2,
-                            "maxItems": 2,
-                            "items": {
-                              "type": "number",
-                              "minimum": 0
-                            },
-                            "description": "Exact independent-source range; its duration must equal the complete scene duration in v1."
-                          }
-                        },
-                        "required": [
-                          "kind",
-                          "evidence_id",
-                          "source_range"
                         ],
                         "additionalProperties": false
                       },
@@ -664,7 +633,7 @@
       }
     },
     {
-      "label": "Show admitted comparison footage as a bottom-right inset",
+      "label": "Show a synchronized camera as a bottom-right inset",
       "input": {
         "episode_id": "comp_...",
         "scenes": [
@@ -683,12 +652,8 @@
               {
                 "role": "inset",
                 "binding": {
-                  "kind": "evidence_range.v1",
-                  "evidence_id": "piev_...",
-                  "source_range": [
-                    42.0,
-                    47.0
-                  ]
+                  "kind": "angle.v1",
+                  "angle_id": "ang_..."
                 },
                 "framing": {
                   "mode": "fill",
@@ -702,7 +667,7 @@
           }
         ],
         "expected_revision": 9,
-        "idempotency_key": "comparison-pip-v9"
+        "idempotency_key": "camera-pip-v9"
       }
     },
     {
@@ -743,7 +708,7 @@
       }
     },
     {
-      "label": "Crop one admitted camera into two stacked portrait views with a clear caption band",
+      "label": "Crop the base Recording into two stacked portrait views with a clear caption band",
       "input": {
         "episode_id": "comp_...",
         "scenes": [
@@ -759,12 +724,7 @@
               {
                 "role": "primary",
                 "binding": {
-                  "kind": "evidence_range.v1",
-                  "evidence_id": "piev_...",
-                  "source_range": [
-                    42.0,
-                    48.0
-                  ]
+                  "kind": "original.v1"
                 },
                 "box": {
                   "x": 0.0,
@@ -790,12 +750,7 @@
               {
                 "role": "secondary",
                 "binding": {
-                  "kind": "evidence_range.v1",
-                  "evidence_id": "piev_...",
-                  "source_range": [
-                    42.0,
-                    48.0
-                  ]
+                  "kind": "original.v1"
                 },
                 "box": {
                   "x": 0.0,
