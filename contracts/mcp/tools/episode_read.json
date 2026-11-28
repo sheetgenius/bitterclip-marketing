@@ -29,7 +29,7 @@
       },
       "page": {
         "type": "integer",
-        "description": "1-indexed page of the transcript prose (default 1). A long transcript is split into M pages so each stays under the host's tool-output size cap; the returned page's header says 'page N of M' and its footer says how to fetch the next. Composes with `window`: `window` picks the time range, `page` paginates that range's prose."
+        "description": "1-indexed page of the transcript prose (default 1). A long transcript is split into M pages so each stays under the host's tool-output size cap; the returned page's header says 'page N of M' and both its header and its footer say how to fetch the next. Composes with `window`: `window` picks the time range, `page` paginates that range's prose."
       },
       "picture_page": {
         "type": "integer",
@@ -69,6 +69,7 @@
   },
   "errors": [
     "composition_not_found",
+    "continuation_pins_required",
     "stale_composition_revision",
     "stale_program_digest",
     "stale_picture_read",
