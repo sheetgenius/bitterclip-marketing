@@ -27,7 +27,7 @@ Last reviewed: December 2, 2026. Questions: hello@bitterclip.com.
 - Database backups, which include transcripts, are copied to a server in Germany
   and to Cloudflare R2. Not every copy of your data stays in the US.
 - We keep recordings until you delete them. Deleting removes them from the app
-  right away; database backups age out within about six months.
+  right away; regular database backups age out within about six months.
 - Access is per project. The account owner sees everything; other people see
   only the projects they are invited to. AI assistants you connect act with your
   access.
@@ -205,8 +205,8 @@ operate in Oregon.
   provisioning today.
 - **What roles can do.** Every role can watch, search and download the
   recordings and exports in its projects. Editors can also add recordings and
-  make Episodes and Clips. Only the owner can invite people, publish to
-  connected channels and create public share links.
+  make Episodes and Clips. Only the owner can invite people and publish to
+  connected channels.
 - **Search.** Search covers every project you can open, and never a project you
   cannot.
 - **AI assistants.** Claude, ChatGPT and other assistants connect over OAuth as
@@ -214,14 +214,15 @@ operate in Oregon.
   be renewed for up to 90; you can revoke them in Settings. The account owner
   can also create an account API token, which acts with the owner's full access.
   The built-in Agent works with the access of the person using it.
-- **Links.** Playback and download links are signed and short-lived. A public
-  share link to an exported video lets anyone with the link watch and download
-  it for 7 days by default, at most 14; it cannot be revoked early today. Upload
-  links let someone without an account add files to one project for 7 days
-  without seeing anything in it. Frame-sample pages that the Agent or a
-  connected assistant creates are links that last 7 days. Removing someone from
-  a project stops new access at once; links they already opened keep working
-  until they expire.
+- **Links.** Playback and download links are signed and short-lived. Speaker
+  pictures and face crops shown in the app use signed image links that do not
+  expire while the picture exists. A public share link to an exported video lets
+  anyone with the link watch and download it for 7 days by default, at most 14;
+  it cannot be revoked early today. Upload links let someone without an account
+  add files to one project for 7 days without seeing anything in it.
+  Frame-sample pages that the Agent or a connected assistant creates are links
+  that last 7 days. Removing someone from a project stops new access at once;
+  links they already opened keep working until they expire.
 - **SheetGenius staff.** Two staff accounts can open any BitterClip account in
   the app, with the owner's permissions. A small number of engineers can reach
   the production servers, database and storage directly. We use this access to
