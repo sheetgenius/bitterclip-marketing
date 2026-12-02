@@ -87,6 +87,11 @@ under a dated entry.
 
 ### Website
 
+- Added `/data-handling`, a plain description of what the hosted service keeps,
+  where recordings and derived data are stored and processed, which outside AI
+  services receive what, retention and deletion, and who can access content.
+  It has a Markdown alternate at `/data-handling.md` and a footer link.
+
 - The Terms of Service and Privacy Policy (updated October 29, 2026) state that
   material sexually exploiting children is never allowed, is removed and is
   reported to NCMEC, give an email address for reporting content, and note that

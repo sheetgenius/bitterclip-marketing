@@ -663,6 +663,34 @@ test('renders the data deletion page and its Markdown alternate', async ({ page 
   await expect(page.getByText('BitterClip is operated by')).toBeVisible()
 })
 
+test('renders the data handling page, readable on a narrow viewport', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/data-handling')
+
+  await expect(page.locator(
+    'link[rel="alternate"][type="text/markdown"][href="https://bitterclip.com/data-handling.md"]',
+  )).toHaveCount(1)
+  await expect(page.getByRole('heading', { level: 2, name: 'How BitterClip handles your recordings.' })).toBeVisible()
+  for (const heading of [
+    'The short version',
+    'What we keep',
+    'Where it is stored and processed',
+    'Outside AI services',
+    'How long we keep it, and what deletion does',
+    'Who can access it',
+    'Deployment options',
+  ]) {
+    await expect(page.getByRole('heading', { name: heading })).toBeVisible()
+  }
+  await expect(page.getByText('Last reviewed:')).toBeVisible()
+  await expect(page.getByRole('contentinfo').getByRole('link', { name: 'Data handling' })).toBeVisible()
+
+  const hasHorizontalOverflow = await page.evaluate(
+    () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
+  )
+  expect(hasHorizontalOverflow).toBeFalsy()
+})
+
 test('serves crawlable markdown alternates and discovery files', async ({ request }) => {
   const markdownPages = [
     { path: '/index.md', text: 'Footage in. Episode out.' },
@@ -692,6 +720,7 @@ test('serves crawlable markdown alternates and discovery files', async ({ reques
     { path: '/privacy.md', text: 'We do not sell your recordings' },
     { path: '/terms.md', text: 'You retain your rights in recordings' },
     { path: '/data-deletion.md', text: 'Disconnect the integration' },
+    { path: '/data-handling.md', text: 'Where it is stored and processed' },
   ]
 
   for (const markdownPage of markdownPages) {
@@ -729,6 +758,7 @@ test('serves crawlable markdown alternates and discovery files', async ({ reques
   expect(sitemapText).toContain('https://bitterclip.com/privacy')
   expect(sitemapText).toContain('https://bitterclip.com/terms')
   expect(sitemapText).toContain('https://bitterclip.com/data-deletion')
+  expect(sitemapText).toContain('https://bitterclip.com/data-handling')
   expect(sitemapText).toContain('https://bitterclip.com/docs/help/troubleshooting')
 
   const rss = await request.get('/blog/rss.xml')

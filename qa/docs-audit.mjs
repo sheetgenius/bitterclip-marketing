@@ -59,6 +59,12 @@ const AUTHORED_ROUTE_TWINS = [
     href: 'https://bitterclip.com/data-deletion.md',
     canonical: 'https://bitterclip.com/data-deletion',
   },
+  {
+    page: 'app/pages/data-handling.vue',
+    markdown: 'public/data-handling.md',
+    href: 'https://bitterclip.com/data-handling.md',
+    canonical: 'https://bitterclip.com/data-handling',
+  },
 ]
 const BINARY_EVIDENCE_EXTENSIONS = new Set([
   '.avi', '.gif', '.heic', '.jpeg', '.jpg', '.mkv', '.mov', '.mp4', '.png',

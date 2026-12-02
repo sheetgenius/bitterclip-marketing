@@ -125,7 +125,8 @@ not appear in any surface.
   [assistants/overview.md](https://bitterclip.com/docs/assistants/overview.md),
   [privacy.md](https://bitterclip.com/privacy.md),
   [terms.md](https://bitterclip.com/terms.md),
-  [data-deletion.md](https://bitterclip.com/data-deletion.md)
+  [data-deletion.md](https://bitterclip.com/data-deletion.md),
+  [data-handling.md](https://bitterclip.com/data-handling.md)
 - AI crawler entry points:
   [llms.txt](https://bitterclip.com/llms.txt),
   [llms-full.txt](https://bitterclip.com/llms-full.txt)
@@ -183,7 +184,8 @@ Useful files:
 - `modules/generated-surfaces.ts` - build-time generator for docs Markdown twins,
   discovery files, sitemap entries, and feeds
 - `public/index.md`, `public/compare.md`, `public/privacy.md`,
-  `public/terms.md`, and `public/data-deletion.md` - authored Markdown twins for
+  `public/terms.md`, `public/data-deletion.md`, and `public/data-handling.md` -
+  authored Markdown twins for
   Vue-owned public routes
 - `public/images/blog/` - public blog images and social cards
 - `nuxt.config.ts` - site metadata and Nuxt configuration

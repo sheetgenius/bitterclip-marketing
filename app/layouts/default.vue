@@ -108,6 +108,7 @@ onBeforeUnmount(() => {
               <NuxtLink class="focus-visible:ring-1 focus-visible:ring-[#f28f84] focus-visible:outline-none rounded hover:text-zinc-100 transition" to="/privacy">Privacy</NuxtLink>
               <NuxtLink class="focus-visible:ring-1 focus-visible:ring-[#f28f84] focus-visible:outline-none rounded hover:text-zinc-100 transition" to="/terms">Terms</NuxtLink>
               <NuxtLink class="focus-visible:ring-1 focus-visible:ring-[#f28f84] focus-visible:outline-none rounded hover:text-zinc-100 transition" to="/data-deletion">Data deletion</NuxtLink>
+              <NuxtLink class="focus-visible:ring-1 focus-visible:ring-[#f28f84] focus-visible:outline-none rounded hover:text-zinc-100 transition" to="/data-handling">Data handling</NuxtLink>
             </div>
             <div class="flex flex-col gap-3">
               <h2 class="font-mono uppercase text-[10px] tracking-[0.2em] text-zinc-400">Developers</h2>
