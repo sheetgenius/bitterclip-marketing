@@ -672,13 +672,11 @@ test('renders the data handling page, readable on a narrow viewport', async ({ p
   )).toHaveCount(1)
   await expect(page.getByRole('heading', { level: 2, name: 'How BitterClip handles your recordings.' })).toBeVisible()
   for (const heading of [
-    'The short version',
-    'What we keep',
-    'Where it is stored and processed',
-    'Outside AI services',
-    'How long we keep it, and what deletion does',
+    'Where your data lives',
+    'Outside AI providers',
+    'Retention and deletion',
     'Who can access it',
-    'Deployment options',
+    'Security',
   ]) {
     await expect(page.getByRole('heading', { name: heading })).toBeVisible()
   }
@@ -720,7 +718,7 @@ test('serves crawlable markdown alternates and discovery files', async ({ reques
     { path: '/privacy.md', text: 'We do not sell your recordings' },
     { path: '/terms.md', text: 'You retain your rights in recordings' },
     { path: '/data-deletion.md', text: 'Disconnect the integration' },
-    { path: '/data-handling.md', text: 'Where it is stored and processed' },
+    { path: '/data-handling.md', text: 'Where your data lives' },
   ]
 
   for (const markdownPage of markdownPages) {
