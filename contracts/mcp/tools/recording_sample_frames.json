@@ -1,7 +1,7 @@
 {
   "name": "recording_sample_frames",
   "title": "Sample video frames from a recording",
-  "description": "Inspects raw Recording pixels directly on the recording's SOURCE-time axis, including capture-session footage that intentionally has no Episode-of-one. It samples up to 4 explicit source-time points or up to 8 deterministic frames inside one <=30s region. The pictures come back in the tool result itself, as JPEG image content blocks (type \"image\") beside the text. A host that hands the result to a script as an object keeps those blocks in the result's typed content items, apart from its text: in ChatGPT's code tool they are the type \"image\" entries of result.content_items, each shown with image(...), and result.content is the text alone. Each video sample selects the decoded frame whose display interval contains the requested time, including the start and excluding the end. This operation never creates or mutates an Episode, Program, or Recording. It serves choosing exact recording_id ranges for one multi-source episode_create, with no throwaway Episode as a visual probe. Results contain source-time and recording identity only—no fabricated Episode revision, Program camera, or occurrence fields. Every call publishes bounded, unguessable frame URLs and a gallery. Without delivery, extracted JPEGs that fit the aggregate model-content budget arrive inline, and otherwise as linked delivery from the same artifacts. BitterClip samples pixels; it does not interpret them. recording_ids shows up to 24 Photos at once in one response, one image per Photo.",
+  "description": "Inspects raw Recording pixels directly on the recording's SOURCE-time axis, including capture-session footage that intentionally has no Episode-of-one. It samples up to 4 explicit source-time points or up to 8 deterministic frames inside one <=30s region. Inline results return pictures as JPEG image content blocks (type \"image\") beside the text (delivery:\"links\" or an over-budget automatic sample omits them); a host that runs the call from a script finds them as the type \"image\" entries of result.content_items, and result.content is the text alone. Each video sample selects the decoded frame whose display interval contains the requested time, including the start and excluding the end. This operation never creates or mutates an Episode, Program, or Recording. Its source-time samples give the exact recording_id ranges for one multi-source episode_create, so no throwaway Episode is needed as a visual probe. Results contain source-time and recording identity only—no fabricated Episode revision, Program camera, or occurrence fields. Every call publishes bounded, unguessable frame URLs and a gallery. Without delivery, extracted JPEGs that fit the aggregate model-content budget arrive inline, and otherwise as linked delivery from the same artifacts. BitterClip samples pixels; it does not interpret them. recording_ids shows up to 24 Photos at once in one response, one image per Photo.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -21,7 +21,7 @@
       },
       "times": {
         "type": "array",
-        "description": "Explicit Recording SOURCE-time seconds. Exactly one of times or region is allowed. Maximum 4.",
+        "description": "Explicit Recording SOURCE-time seconds. Accepts either times or region, not both. Maximum 4.",
         "items": {
           "type": "number",
           "minimum": 0
@@ -31,7 +31,7 @@
       },
       "region": {
         "type": "array",
-        "description": "Recording SOURCE-time [start_seconds, end_seconds] region sampled at deterministic interior midpoints. Exactly one of times or region is allowed. Hard cap 30 seconds.",
+        "description": "Recording SOURCE-time [start_seconds, end_seconds] region sampled at deterministic interior midpoints. Accepts either times or region, not both. Hard cap 30 seconds.",
         "items": {
           "type": "number",
           "minimum": 0
