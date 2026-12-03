@@ -29,7 +29,7 @@ useHead({
   ],
 })
 
-const lastReviewed = 'December 2, 2026'
+const lastReviewed = 'December 3, 2026'
 
 const locations = [
   { what: 'App and database (accounts, transcripts, notes, search data)', where: 'Hetzner, Hillsboro, Oregon, US' },
@@ -57,7 +57,7 @@ const retention = [
 const access = [
   'Each account has one owner, who sees everything. Others are invited to individual projects as Editor, Reviewer or Viewer. There is no SSO, SCIM or organization admin role yet.',
   'AI assistants connect over OAuth as the person, with that person\'s access, and can be revoked in Settings. An owner can also create an API token with full account access.',
-  'Playback links expire within 24 hours and download links within 15 minutes. Public share links to an export last up to 14 days and cannot be revoked early. Speaker pictures and face crops use links that do not expire.',
+  'Playback links expire within 24 hours and download links within 15 minutes. Only the account owner can create a public share link to an export; it lasts up to 14 days and cannot be revoked early. Speaker pictures and face crops use links that do not expire.',
   'Two SheetGenius staff accounts can open any account to provide support, and a few engineers have direct production access. Staff access to an account is not logged yet.',
 ]
 
