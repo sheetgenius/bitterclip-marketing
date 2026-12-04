@@ -1,7 +1,7 @@
 {
   "name": "clip_create",
   "title": "Create a clip",
-  "description": "Creates a short derived Clip from one current Program range. Typed input:{type:clip|episode,id:comp_...} plus a stable variant_id creates an explicitly requested fresh alternative. Range uses that input production's local Program time; Rails maps its current source occurrences. Both input forms require expected_revision: the input production's current revision, as episode_read or its creating call returned it. Ordinary shortening edits the existing Clip with episode_edit. It creates one single-range Clip; several moments combined into one video are one episode_create rather than several Clips. A simultaneous Picture layout on the Clip is a later camera_program_set scene, whose slots show placed angles covering its whole range or crops of the base Recording (original.v1 with source_crop). The Clip keeps what the parent plays over that range (a pinned or replaced microphone, silence) and program_audio names it; audio that cannot be carried refuses with program_audio_not_preservable and the exact span to avoid. This persists the Clip only; it does not open or render. The rendered MP4 is a separate render_create with target_type:\"clip\", the returned clip_id as target_id, and the returned revision; render_status reports it. Publishing is separate. Optional aspect_ratio sets the draft/render default, not a finished Export.",
+  "description": "Creates a short derived Clip from one current Program range. Typed input:{type:clip|episode,id:comp_...} plus a stable variant_id creates an explicitly requested fresh alternative. Range uses that input production's local Program time; Rails maps its current source occurrences. Both input forms require expected_revision: the input production's current revision, as episode_read or its creating call returned it. Ordinary shortening edits the existing Clip with episode_edit. It creates one single-range Clip; several moments combined into one video are one episode_create rather than several Clips. A simultaneous Picture layout on the Clip is a later camera_program_set scene, whose slots show placed angles covering its whole range or crops of the base Recording (original.v1 with source_crop). The Clip keeps what the parent plays over that range (a pinned or replaced microphone, silence) and program_audio names it; audio that cannot be carried refuses with program_audio_not_preservable and the exact span to avoid. Inherited parent music cues intersecting the range are copied or fitted onto the new Clip by default (music_policy:\"trim\") without changing the parent; the result text reports each child cue's range and any nonzero fades, or reports the returned Clip's actual music on an exact replay or near-duplicate (or its cue count when replay projection fails). Pass music_policy:\"omit\" to skip inherited music; if a cue cannot be fitted (for example, a looping cue cut at its start, a missing frozen music reference, or a projection conflict), creation refuses with music_range_derivation_unsupported and offers the exact retry with music_policy:\"omit\". This persists the Clip only; it does not open or render. The rendered MP4 is a separate render_create with target_type:\"clip\", the returned clip_id as target_id, and the returned revision; render_status reports it. Publishing is separate. Optional aspect_ratio sets the draft/render default, not a finished Export.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -67,6 +67,15 @@
         ],
         "description": "Output shape, set only for a shape the user asked for or a named vertical destination. When omitted, a typed variant preserves its input shape and legacy Episode input follows the footage. Setting 9:16 on landscape footage crops the sides away. render_create still materializes media."
       },
+      "music_policy": {
+        "type": "string",
+        "enum": [
+          "trim",
+          "omit"
+        ],
+        "default": "trim",
+        "description": "How to handle parent music cues intersecting the range (applies only to the new Clip; never changes the parent). \"trim\" (default) copies enclosed cues and fits partial cues to the new Clip's edges; \"omit\" skips all inherited music cues while keeping other attachment checks."
+      },
       "idempotency_key": {
         "type": "string",
         "description": "Caller-stable key for safe retry, scoped to the ask (conversation + attempt). A key derived from the media range changes when the cut is refined, so it never replays. A near-duplicate this same session already created comes back with near_duplicate:true instead of a second clip."
@@ -119,7 +128,8 @@
     "invalid_time_range",
     "invalid_input",
     "program_audio_not_preservable",
-    "program_source_range_unplayable"
+    "program_source_range_unplayable",
+    "music_range_derivation_unsupported"
   ],
   "examples": [
     {
