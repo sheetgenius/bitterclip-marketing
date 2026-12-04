@@ -339,7 +339,9 @@
     "payload_budget_exceeded",
     "episode_media_preparing",
     "episode_media_failed",
-    "stale_source_media"
+    "stale_source_media",
+    "caption_treatment_not_visible",
+    "caption_treatment_no_representative_frame"
   ],
   "examples": [
     {
