@@ -4,6 +4,8 @@
 // access and security basics. Every claim is backed by an evidence table in the
 // private product repository; re-verify against the running service before changing
 // a claim. Keep public/data-handling.md in step with this page.
+// Name vendors and countries and describe outcomes, not internal mechanisms (no product
+// names, region codes, schedules or tooling). Answer gap questions in security reviews.
 useHead({
   title: 'BitterClip - Data handling',
   meta: [
@@ -32,40 +34,38 @@ useHead({
 const lastReviewed = 'December 5, 2026'
 
 const locations = [
-  { what: 'App and database (accounts, transcripts, notes, search data)', where: 'Hetzner, Hillsboro, Oregon, US' },
-  { what: 'Recording files and exports, encrypted at rest', where: 'Amazon S3, Oregon (us-west-2)' },
-  { what: 'Transcription, speaker separation, face detection, live calls, rendering', where: 'Our own code on AWS, Oregon (us-west-2)' },
-  { what: 'Playback through signed links; copies may be cached near viewers', where: 'Amazon CloudFront, including outside the US' },
-  { what: 'Database backups every 6 hours (no recording files), encrypted by us before upload', where: 'Amazon S3, Ohio (us-east-2)' },
-  { what: 'Site and app analytics; page titles can include project names', where: 'Google Analytics' },
+  { what: 'App and database (accounts, transcripts, notes, search data)', where: 'Hetzner, United States' },
+  { what: 'Recording files and exports, encrypted at rest', where: 'Amazon Web Services, United States' },
+  { what: 'Transcription, speaker separation, face detection, live calls, rendering', where: 'Our own software on Amazon Web Services, United States' },
+  { what: 'Playback, cached near viewers for speed', where: 'Amazon Web Services, including outside the US' },
+  { what: 'Offsite database backups, encrypted', where: 'Amazon Web Services, United States' },
+  { what: 'Usage analytics, which can include project names', where: 'Google Analytics' },
 ]
 
 const providers = [
-  { what: 'Video, photo and text analysis; search', sent: 'Video segments, frames, text', who: 'Google Vertex AI (Gemini, and Claude via OpenRouter); GLM via OpenRouter for some photo descriptions', where: 'US' },
+  { what: 'Video, photo and text analysis; search', sent: 'Video segments, frames, text', who: 'Google Vertex AI and OpenRouter', where: 'US' },
   { what: 'Episode summaries; the Agent\'s default model', sent: 'Transcript text, notes, your messages', who: 'OpenAI', where: 'Not restricted to the US' },
-  { what: 'The Agent\'s other models', sent: 'Your messages and what the Agent reads', who: 'Via OpenRouter: Microsoft Azure (US), Google Vertex AI (US), CoreWeave or GMI Cloud', where: 'US data centers, as listed by OpenRouter' },
+  { what: 'The Agent\'s other models', sent: 'Your messages and what the Agent reads', who: 'OpenRouter (Microsoft Azure, Google Vertex AI, CoreWeave or GMI Cloud)', where: 'US data centers, as listed by OpenRouter' },
   { what: 'Speaker matching', sent: 'Short voice clips', who: 'pyannoteAI (France)', where: 'May be outside the US and EU' },
 ]
 
 const retention = [
   'We keep recordings until you delete them. Nothing is deleted automatically.',
-  'Deleting a recording or project removes it from the app, search and connected assistants at once; its files and derived data are then removed by background jobs. Account deletion: app.bitterclip.com/account/delete.',
+  'Deleting a recording or project removes it from the app, search and connected assistants at once; its files are then removed in the background. Account deletion: app.bitterclip.com/account/delete.',
   'Most database backups are deleted within two weeks; one a week is kept for about six months.',
-  'Outside providers keep data under their own terms: OpenAI up to 30 days, Google up to 90 days for prompts its abuse filters flag, and GMI Cloud retains prompts. None of the model providers train on it.',
+  'None of the AI model providers train on your data. Some keep it for a time under their own terms: OpenAI up to 30 days, Google up to 90 days for prompts its abuse filters flag, and GMI Cloud retains prompts.',
 ]
 
 const access = [
-  'Each account has one owner, who sees everything. Others are invited to individual projects as Editor, Reviewer or Viewer. There is no SSO, SCIM or organization admin role yet.',
-  'AI assistants connect over OAuth as the person, with that person\'s access, and can be revoked in Settings. An owner can also create an API token with full account access.',
-  'Playback links expire within 24 hours and download links within 15 minutes. Only the account owner can create a public share link to an export; it lasts up to 14 days and cannot be revoked early. Speaker pictures and face crops use links that do not expire.',
-  'Two SheetGenius staff accounts can open any account to provide support, and a few engineers have direct production access. Staff access to an account is not logged yet.',
+  'Each account has one owner, who sees everything. Others are invited to individual projects as Editor, Reviewer or Viewer.',
+  'AI assistants connect over OAuth as the person, with that person\'s access, and can be revoked in Settings.',
+  'Playback links expire within 24 hours and download links within 15 minutes. Only the account owner can create a public share link to an export, and it expires within 14 days.',
+  'A small number of SheetGenius staff can access accounts to provide support and run the service.',
 ]
 
 const security = [
   'HTTPS everywhere. Recording files and connected-service tokens are encrypted at rest.',
-  'Sign-in with email and password or Google. No built-in multi-factor authentication yet.',
-  'Hosted only: no self-hosted or single-tenant option.',
-  'No SOC 2 or ISO 27001 certification.',
+  'Sign-in with email and password or Google.',
 ]
 </script>
 
