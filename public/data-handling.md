@@ -8,63 +8,57 @@ Current practice for the hosted service at https://app.bitterclip.com, operated
 by SheetGenius, Inc. Our privacy policy (https://bitterclip.com/privacy) and
 terms (https://bitterclip.com/terms) govern.
 
-Last reviewed: December 3, 2026. Questions: hello@bitterclip.com.
+Last reviewed: December 5, 2026. Questions: hello@bitterclip.com.
 
 ## Where your data lives
 
 | What | Where |
 |---|---|
-| App and database (accounts, transcripts, notes, search data) | Hetzner, Hillsboro, Oregon, US |
-| Recording files and exports, encrypted at rest | Amazon S3, Oregon (us-west-2) |
-| Transcription, speaker separation, face detection, live calls, rendering | Our own code on AWS, Oregon (us-west-2) |
-| Playback through signed links; copies may be cached near viewers | Amazon CloudFront, including outside the US |
-| Database backups every 6 hours (no recording files) | Cloudflare R2 (region not restricted) and Hetzner, Germany |
-| Site and app analytics; page titles can include project names | Google Analytics |
+| App and database (accounts, transcripts, notes, search data) | Hetzner, United States |
+| Recording files and exports, encrypted at rest | Amazon Web Services, United States |
+| Transcription, speaker separation, face detection, live calls, rendering | Our own software on Amazon Web Services, United States |
+| Playback, cached near viewers for speed | Amazon Web Services, including outside the US |
+| Offsite database backups, encrypted | Amazon Web Services, United States |
+| Usage analytics, which can include project names | Google Analytics |
 
 ## Outside AI providers
 
 | Step | Receives | Provider | Where |
 |---|---|---|---|
-| Video, photo and text analysis; search | Video segments, frames, text | Google Vertex AI (Gemini, and Claude via OpenRouter); GLM via OpenRouter for some photo descriptions | US |
+| Video, photo and text analysis; search | Video segments, frames, text | Google Vertex AI and OpenRouter | US |
 | Episode summaries; the Agent's default model | Transcript text, notes, your messages | OpenAI | Not restricted to the US |
-| The Agent's other models | Your messages and what the Agent reads | Via OpenRouter: Microsoft Azure (US), Google Vertex AI (US), CoreWeave or GMI Cloud | US data centers, as listed by OpenRouter |
+| The Agent's other models | Your messages and what the Agent reads | OpenRouter (Microsoft Azure, Google Vertex AI, CoreWeave or GMI Cloud) | US data centers, as listed by OpenRouter |
 | Speaker matching | Short voice clips | pyannoteAI (France) | May be outside the US and EU |
 
 ## Retention and deletion
 
 - We keep recordings until you delete them. Nothing is deleted automatically.
 - Deleting a recording or project removes it from the app, search and connected
-  assistants at once; its files and derived data are then removed by background
-  jobs. Account deletion: app.bitterclip.com/account/delete.
-- Database backups age out within about six months. A few copies from retired
-  servers have no expiry date yet.
-- Outside providers keep data under their own terms: OpenAI up to 30 days,
-  Google up to 90 days for prompts its abuse filters flag, and GMI Cloud retains
-  prompts. None of the model providers train on it.
+  assistants at once; its files are then removed in the background. Account
+  deletion: app.bitterclip.com/account/delete.
+- Most database backups are deleted within two weeks; one a week is kept for about
+  six months.
+- None of the AI model providers train on your data. Some keep it for a time
+  under their own terms: OpenAI up to 30 days, Google up to 90 days for prompts
+  its abuse filters flag, and GMI Cloud retains prompts.
 
 ## Who can access it
 
 - Each account has one owner, who sees everything. Others are invited to
-  individual projects as Editor, Reviewer or Viewer. There is no SSO, SCIM or
-  organization admin role yet.
+  individual projects as Editor, Reviewer or Viewer.
 - AI assistants connect over OAuth as the person, with that person's access,
-  and can be revoked in Settings. An owner can also create an API token with
-  full account access.
+  and can be revoked in Settings.
 - Playback links expire within 24 hours and download links within 15 minutes.
-  Only the account owner can create a public share link to an export; it lasts
-  up to 14 days and cannot be revoked early. Speaker pictures and face crops use links that do not expire.
-- Two SheetGenius staff accounts can open any account to provide support, and a
-  few engineers have direct production access. Staff access to an account is
-  not logged yet.
+  Only the account owner can create a public share link to an export, and it
+  expires within 14 days.
+- A small number of SheetGenius staff can access accounts to provide support
+  and run the service.
 
 ## Security
 
-- HTTPS everywhere. Recording files and connected-service tokens are encrypted
-  at rest.
-- Sign-in with email and password or Google. No built-in multi-factor
-  authentication yet.
-- Hosted only: no self-hosted or single-tenant option.
-- No SOC 2 or ISO 27001 certification.
+- HTTPS everywhere. Recording files and connected-service tokens are
+  encrypted at rest.
+- Sign-in with email and password or Google.
 
 Need US-only processing, shorter retention or something else? Email us before
 you upload. Related: privacy policy (https://bitterclip.com/privacy), terms
