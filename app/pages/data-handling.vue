@@ -29,14 +29,14 @@ useHead({
   ],
 })
 
-const lastReviewed = 'December 3, 2026'
+const lastReviewed = 'December 5, 2026'
 
 const locations = [
   { what: 'App and database (accounts, transcripts, notes, search data)', where: 'Hetzner, Hillsboro, Oregon, US' },
   { what: 'Recording files and exports, encrypted at rest', where: 'Amazon S3, Oregon (us-west-2)' },
   { what: 'Transcription, speaker separation, face detection, live calls, rendering', where: 'Our own code on AWS, Oregon (us-west-2)' },
   { what: 'Playback through signed links; copies may be cached near viewers', where: 'Amazon CloudFront, including outside the US' },
-  { what: 'Database backups every 6 hours (no recording files)', where: 'Cloudflare R2 (region not restricted) and Hetzner, Germany' },
+  { what: 'Database backups every 6 hours (no recording files), encrypted by us before upload', where: 'Amazon S3, Ohio (us-east-2)' },
   { what: 'Site and app analytics; page titles can include project names', where: 'Google Analytics' },
 ]
 
@@ -50,7 +50,7 @@ const providers = [
 const retention = [
   'We keep recordings until you delete them. Nothing is deleted automatically.',
   'Deleting a recording or project removes it from the app, search and connected assistants at once; its files and derived data are then removed by background jobs. Account deletion: app.bitterclip.com/account/delete.',
-  'Database backups age out within about six months. A few copies from retired servers have no expiry date yet.',
+  'Most database backups are deleted within two weeks; one a week is kept for about six months.',
   'Outside providers keep data under their own terms: OpenAI up to 30 days, Google up to 90 days for prompts its abuse filters flag, and GMI Cloud retains prompts. None of the model providers train on it.',
 ]
 

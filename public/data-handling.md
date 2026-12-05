@@ -8,7 +8,7 @@ Current practice for the hosted service at https://app.bitterclip.com, operated
 by SheetGenius, Inc. Our privacy policy (https://bitterclip.com/privacy) and
 terms (https://bitterclip.com/terms) govern.
 
-Last reviewed: December 3, 2026. Questions: hello@bitterclip.com.
+Last reviewed: December 5, 2026. Questions: hello@bitterclip.com.
 
 ## Where your data lives
 
@@ -18,7 +18,7 @@ Last reviewed: December 3, 2026. Questions: hello@bitterclip.com.
 | Recording files and exports, encrypted at rest | Amazon S3, Oregon (us-west-2) |
 | Transcription, speaker separation, face detection, live calls, rendering | Our own code on AWS, Oregon (us-west-2) |
 | Playback through signed links; copies may be cached near viewers | Amazon CloudFront, including outside the US |
-| Database backups every 6 hours (no recording files) | Cloudflare R2 (region not restricted) and Hetzner, Germany |
+| Database backups every 6 hours (no recording files), encrypted by us before upload | Amazon S3, Ohio (us-east-2) |
 | Site and app analytics; page titles can include project names | Google Analytics |
 
 ## Outside AI providers
@@ -36,8 +36,8 @@ Last reviewed: December 3, 2026. Questions: hello@bitterclip.com.
 - Deleting a recording or project removes it from the app, search and connected
   assistants at once; its files and derived data are then removed by background
   jobs. Account deletion: app.bitterclip.com/account/delete.
-- Database backups age out within about six months. A few copies from retired
-  servers have no expiry date yet.
+- Most database backups are deleted within two weeks; one a week is kept for about
+  six months.
 - Outside providers keep data under their own terms: OpenAI up to 30 days,
   Google up to 90 days for prompts its abuse filters flag, and GMI Cloud retains
   prompts. None of the model providers train on it.
