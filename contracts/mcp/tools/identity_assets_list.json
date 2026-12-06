@@ -51,6 +51,10 @@
         "type": "boolean",
         "description": "Whether this project identity pack is enabled for future reels. This read reports the setting; it does not manage it."
       },
+      "enabled_for_reels_scope": {
+        "type": "string",
+        "description": "What enabled_for_reels governs: applies to Project Signature defaults; music cues can be placed separately."
+      },
       "default_issues": {
         "type": "array",
         "description": "Saved project defaults that cannot be used, one per role; empty when every saved default resolves. No other asset is substituted or marked default.",
