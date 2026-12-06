@@ -27,6 +27,15 @@
           }
         }
       },
+      "focus_range": {
+        "type": "array",
+        "items": {
+          "type": "number"
+        },
+        "minItems": 2,
+        "maxItems": 2,
+        "description": "Optional [start_seconds, end_seconds] Episode-time span inside the read window echoed in the discovery header; it changes nothing read."
+      },
       "view": {
         "type": "string",
         "enum": [
