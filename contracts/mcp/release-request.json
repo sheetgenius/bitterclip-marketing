@@ -1,7 +1,7 @@
 {
   "schema_version": "bitterclip.public_contract_release_request.v1",
-  "product_release": "23fc11862d2633771fd2fecf0f36dc858ec10307",
-  "public_contract_commit": "f449a5f2bbd2212692f242c71eefd41c92fb1e19",
-  "public_contract_digest": "117a996435c3ef4290182c472c072676c579fb86a5a017ce0081f29d47dd4254",
-  "requested_at": "2026-12-07T00:39:54.877Z"
+  "product_release": "cf85cf2ee9080b0f0b5c5e90e0eab71aecc75216",
+  "public_contract_commit": "c3542ce665efffb36258fd161056357469b7b15d",
+  "public_contract_digest": "3b653612290f743a437908dab604a54d2eeba4694f8470508fc7e0058f195085",
+  "requested_at": "2026-12-07T15:34:29.720Z"
 }
