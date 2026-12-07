@@ -45,7 +45,7 @@
               },
               "parameters": {
                 "type": "object",
-                "description": "Optional music settings. Omitted fields keep their current values; a new cue uses the documented defaults.",
+                "description": "For a new cue, gain_db defaults to -12 dB and ducking_db defaults to -9 dB if the Episode contains any photo, or 0 dB otherwise.",
                 "properties": {
                   "label": {
                     "type": "string",
