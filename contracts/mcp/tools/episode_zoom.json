@@ -42,7 +42,7 @@
       },
       "include": {
         "type": "array",
-        "description": "Optional additive evidence channels, combined with the selected or inferred detail. word_provenance returns the exact caption word_id and text for an occurrence.caption word correction; compact transcript tuples omit IDs and speech-alignment IDs are different. Other raw channels are opt-in.",
+        "description": "Optional additive evidence channels, combined with the selected or inferred detail. word_provenance returns the exact caption word_id and text for an occurrence.caption word correction; compact transcript tuples omit IDs and speech-alignment IDs are different. Other raw channels are opt-in. audio_envelope is returned on measured edges only, so supply at least one explicit Episode-time point in the edges array of each region where you need it.",
         "items": {
           "type": "string",
           "enum": [
