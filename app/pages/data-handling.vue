@@ -31,7 +31,7 @@ useHead({
   ],
 })
 
-const lastReviewed = 'December 5, 2026'
+const lastReviewed = 'December 10, 2026'
 
 const locations = [
   { what: 'App and database (accounts, transcripts, notes, search data)', where: 'Hetzner, United States' },
@@ -39,7 +39,7 @@ const locations = [
   { what: 'Transcription, speaker separation, face detection, live calls, rendering', where: 'Our own software on Amazon Web Services, United States' },
   { what: 'Playback, cached near viewers for speed', where: 'Amazon Web Services, including outside the US' },
   { what: 'Offsite database backups, encrypted', where: 'Amazon Web Services, United States' },
-  { what: 'Usage analytics, which can include project names', where: 'Google Analytics' },
+  { what: 'Sign-up, checkout and purchase events, with the plan and amount', where: 'Google Analytics' },
 ]
 
 const providers = [

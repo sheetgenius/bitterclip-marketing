@@ -8,7 +8,7 @@ Current practice for the hosted service at https://app.bitterclip.com, operated
 by SheetGenius, Inc. Our privacy policy (https://bitterclip.com/privacy) and
 terms (https://bitterclip.com/terms) govern.
 
-Last reviewed: December 5, 2026. Questions: hello@bitterclip.com.
+Last reviewed: December 10, 2026. Questions: hello@bitterclip.com.
 
 ## Where your data lives
 
@@ -19,7 +19,7 @@ Last reviewed: December 5, 2026. Questions: hello@bitterclip.com.
 | Transcription, speaker separation, face detection, live calls, rendering | Our own software on Amazon Web Services, United States |
 | Playback, cached near viewers for speed | Amazon Web Services, including outside the US |
 | Offsite database backups, encrypted | Amazon Web Services, United States |
-| Usage analytics, which can include project names | Google Analytics |
+| Sign-up, checkout and purchase events, with the plan and amount | Google Analytics |
 
 ## Outside AI providers
 
