@@ -10,9 +10,9 @@ Read an Episode before editing. The returned revision, occurrence IDs, and Progr
 Use `render_create` for the exact target and revision. It can reuse a current render or one already in progress.
 Check readiness with `render_status`. Keep the edit, render request and exact Export IDs distinct.
 
-On a ready current render, check `dialogue_seam_review` when present. Missing means unknown.
-Premaster audio measurements precede mastering and encoding. Picture gaps compare source times.
-Only measured Junctions have results. Neither readiness nor an empty marker list guarantees quality.
-Recorded reads report delivery without seam evidence.
+A ready graph Export carries no dialogue-seam evidence. Recorded reads report delivery only.
+Missing means unknown. Inspect the cut yourself. Read the matching transcript around each Junction
+and use `export_sample_frames` on both sides with the exact Export identity and returned media times.
+Use playback to judge sound. Report any cuts or audio you could not check.
 
 In both current and recorded reads, a failed or refused Export can include `cause.code` and `cause.family`. For example, `render_graph_deadline` belongs to `timed_out`. Cancellations and pending retries have no cause. To check an earlier Export request, use `read_scope` set to `recorded` with its original target, revision and `render_request_id`.
