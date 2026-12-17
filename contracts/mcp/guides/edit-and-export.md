@@ -7,6 +7,12 @@ tools: [episode_read, episode_zoom, episode_edit, render_create, render_status]
 
 Read an Episode before editing. The returned revision, occurrence IDs, and Program ranges identify what is currently editable. Inspect a narrow region with `episode_zoom` when a boundary needs evidence. `episode_edit` applies one supported change against the expected revision and returns a receipt. Re-read after a conflict or when the target changes.
 
-Rendering is a separate step. `render_create` starts an attempt for the exact target and revision; `render_status` reports whether it is ready. A ready render can be reviewed or exported. The edit, the render attempt, and an exact Export are different facts, so keep their returned IDs distinct.
+Use `render_create` for the exact target and revision. It can reuse a current render or one already in progress.
+Check readiness with `render_status`. Keep the edit, render request and exact Export IDs distinct.
+
+On a ready current render, check `dialogue_seam_review` when present. Missing means unknown.
+Premaster audio measurements precede mastering and encoding. Picture gaps compare source times.
+Only measured Junctions have results. Neither readiness nor an empty marker list guarantees quality.
+Recorded reads report delivery without seam evidence.
 
 In both current and recorded reads, a failed or refused Export can include `cause.code` and `cause.family`. For example, `render_graph_deadline` belongs to `timed_out`. Cancellations and pending retries have no cause. To check an earlier Export request, use `read_scope` set to `recorded` with its original target, revision and `render_request_id`.
