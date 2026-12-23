@@ -5,7 +5,7 @@ navigation:
   label: What's new
   order: 1
 section: changelog
-updated: '2026-09-24'
+updated: '2026-12-23'
 tags:
   - changelog
   - updates
@@ -17,6 +17,15 @@ This is a running list of the changes worth knowing about. Newest is at the top,
 
 ## Recent updates
 
+### Creator starts at $24/month
+
+Creator is $24/month from the first day. The $1 seven-day trial is no longer offered, and
+there is no free plan. Each month includes 10 hours of footage and $10 of agent work, with
+live Studio, clean exports, and files up to 4 GB. Producer stays $99/month, and its allowance
+is now stated correctly: 50 hours of footage a month. Exact $20, $50, and $100 top-ups are
+available while a plan is active. Cancel anytime in Billing: you keep your plan until the end
+of the month you paid for, and your recordings, edits, and finished work stay in your account.
+
 ### Zoom cloud recordings can become Episodes automatically
 
 For studios with Zoom import enabled, a completed cloud recording can now arrive as a
@@ -25,18 +34,11 @@ destination, recent deliveries, current progress, and either a retry when one is
 manual recovery path. Follow [Import a Zoom cloud recording](/docs/getting-started/import-zoom-cloud-recording)
 for the exact click path and first-meeting checklist.
 
-### Creator trial and paid plans
+### Earlier: a $1 first week
 
-The Creator trial lasts seven days and requires a card: $1 today for your first seven days,
-then $24/month starting when those seven days end unless you cancel before then. The $1 is
-a separate introductory payment, not a credit toward the monthly price. Cancelling stops the
-monthly charge; it does not refund the $1. Once the payment method is accepted and the trial
-starts, Billing shows your exact cancel-before time. The trial includes $5 of agent work for
-one recording up to two hours. Trial exports are watermarked; clean exports unlock after the
-first $24 monthly payment. Exactly $20, $50, and $100 top-ups are available during an active
-trial or paid plan and do not activate paid Creator early. Producer is $99/month. There is no recurring Free plan. If you cancel, your existing work
-stays available so you can return without losing it; new processing may require an active
-plan.
+Creator used to begin with a seven-day trial: $1 for the first week, then $24/month, with one
+recording, $5 of agent work, and watermarked exports. That offer has since been replaced by
+the plans described above.
 
 ### Give your show a signature look
 
@@ -98,7 +100,7 @@ These help pages are new. They walk you through making your first clip, connecti
 
 ### Earlier: free to start
 Earlier signup opened a workspace without checkout or a trial clock. That offer has since
-been replaced by the Creator trial described above.
+been replaced by the paid plans described above.
 
 ### Post clips to your channels
 You can connect YouTube, X, and LinkedIn and prepare finished clips for those channels. Every package now waits for your review and exact confirmation in BitterClip before it goes out. See the connect guides for [YouTube](/docs/connect/youtube), [X](/docs/connect/x), and [LinkedIn](/docs/connect/linkedin).

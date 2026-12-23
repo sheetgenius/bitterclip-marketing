@@ -91,7 +91,7 @@ const readHeroThemeFromLocation = (): HeroTheme => {
 const faqItems = [
   {
     q: 'What happens after I sign up?',
-    a: 'Choose Creator and add a card: $1 for your first 7 days, then $24/month. Cancel anytime. Then bring one recording. The trial includes $5 of agent work for whole-recording analysis, a crafted First Cut, and continued direction while balance remains. Top up exactly $20, $50, or $100 during an active trial or paid plan without auto-activating paid Creator.',
+    a: 'You check out Creator at $24/month, then bring your first recording. Each month includes 10 hours of footage and $10 of agent work for whole-recording analysis, First Cuts, and the directions and alternatives you try. Top up exactly $20, $50, or $100 while your plan is active. Cancel anytime.',
   },
   {
     q: 'I have tried AI clippers. Why would this be different?',
@@ -111,7 +111,7 @@ const faqItems = [
   },
   {
     q: 'What can I upload?',
-    a: 'Podcasts, interviews, calls, and training sessions — audio or video. The Creator trial accepts one recording up to two hours. Paid Creator supports files up to 4 GB; Producer supports files up to 20 GB. Bring several angles of the same session and BitterClip keeps them together as one production rather than charging each camera as another session.',
+    a: 'Podcasts, interviews, calls, and training sessions — audio or video. Creator supports files up to 4 GB; Producer supports files up to 20 GB. Bring several angles of the same session and BitterClip keeps them together as one production rather than charging each camera as another session.',
   },
   {
     q: 'Do I have to learn a new editor?',
@@ -119,7 +119,7 @@ const faqItems = [
   },
   {
     q: 'What happens if I cancel?',
-    a: 'Cancel anytime in Billing. Cancel before day 7 and you won’t be charged $24 (the $1 isn’t refunded). After that, cancelling stops the next renewal. Your recordings, edits, and finished work stay in your account.',
+    a: 'Cancel anytime in Billing. You keep your plan until the end of the month you paid for, and it doesn’t renew. Your recordings, edits, and finished work stay in your account.',
   },
 ]
 
@@ -164,7 +164,7 @@ const structuredData = [
       offerCount: 2,
       url: 'https://bitterclip.com/#pricing',
       availability: 'https://schema.org/InStock',
-      description: 'Creator is $1 for a 7-day trial, then $24/month. The trial includes one recording up to two hours and $5 of agent work. Producer is $99/month.',
+      description: 'Creator is $24/month. Producer is $99/month.',
     },
   },
   {
@@ -426,7 +426,7 @@ onBeforeUnmount(() => {
             </a>
           </div>
 
-          <p class="text-xs text-zinc-400 font-mono mt-5">$1 for 7 days, then $24/month · Cancel anytime</p>
+          <p class="text-xs text-zinc-400 font-mono mt-5">$24/month · Cancel anytime</p>
         </div>
 
         <!-- Right: the real product, shown inside a phone (ChatGPT on mobile).
@@ -649,7 +649,7 @@ onBeforeUnmount(() => {
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
                 </svg>
               </a>
-              <span class="text-[11px] text-zinc-500">$1 for 7 days, then $24/month · Cancel anytime</span>
+              <span class="text-[11px] text-zinc-500">$24/month · Cancel anytime</span>
             </div>
 
             <!-- ChatGPT/Claude, demoted out of the hero to here. Per the
@@ -888,25 +888,25 @@ onBeforeUnmount(() => {
             Bring one recording. Leave with the episode.
           </h2>
           <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
-            Creator: $1 for 7 days, then $24/month. Cancel anytime. Producer is $99/month for higher-volume work.
+            Creator is $24/month. Producer is $99/month for higher-volume work. Cancel anytime.
           </p>
         </div>
 
         <div class="mx-auto flex max-w-2xl flex-col items-center gap-4 rounded-2xl border border-white/[0.09] bg-white/[0.025] p-7 text-center sm:p-9">
           <p class="text-sm leading-relaxed text-zinc-400">
-            The canonical pricing page carries the current trial scope, source-footage allowances, included agent work, exact top-ups, Export treatment, and cancellation terms. This noindexed archive does not maintain a second feature grid.
+            The canonical pricing page carries the current source-footage allowances, included agent work, exact top-ups, Export treatment, and cancellation terms. This noindexed archive does not maintain a second feature grid.
           </p>
           <div class="flex flex-col items-center gap-3 sm:flex-row">
             <a
               :href="signupUrl"
               class="inline-flex min-h-11 items-center justify-center rounded-lg bg-[#f28f84] px-5 py-2.5 font-mono text-xs font-bold text-zinc-950 transition duration-200 hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black active:scale-98"
-            >Start my 7-day trial</a>
+            >Start with Creator</a>
             <NuxtLink
               to="/#pricing"
               class="inline-flex min-h-11 items-center justify-center rounded-lg border border-zinc-700 px-5 py-2.5 font-mono text-xs font-bold text-zinc-200 transition duration-200 hover:border-[#f28f84]/60 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black active:scale-98"
             >See current pricing</NuxtLink>
           </div>
-          <p class="text-xs text-zinc-500">The trial includes $5 of agent work, and trial Exports are watermarked. Clean Exports unlock after the first $24 monthly payment. Top-ups never auto-activate paid Creator; early activation requires a separate explicit $24 authorization. Existing work stays available after cancellation or lapse; new processing may require an active plan.</p>
+          <p class="text-xs text-zinc-500">Existing work stays available after cancellation or lapse; new processing may require an active plan.</p>
         </div>
       </section>
 

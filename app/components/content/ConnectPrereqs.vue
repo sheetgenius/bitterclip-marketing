@@ -10,10 +10,7 @@ withDefaults(defineProps<{ publishing?: boolean }>(), { publishing: false })
     <p>A couple of things to have ready first:</p>
     <ul>
       <li>
-        A BitterClip account. The Creator trial lasts seven days and requires a card:
-        $1 today, then $24/month; cancel anytime. It
-        includes $5 of agent work for one recording up to two hours. Producer is
-        $99/month.
+        A BitterClip account. Creator is $24/month and Producer is $99/month; cancel anytime.
       </li>
       <li>A recording you've uploaded, so you have something to clip.</li>
       <li v-if="publishing">A clip you've already exported.</li>

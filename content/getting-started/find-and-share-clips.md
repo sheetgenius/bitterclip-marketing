@@ -5,7 +5,7 @@ navigation:
   label: Find and share clips
   order: 3
 section: getting-started
-updated: '2026-09-23'
+updated: '2026-12-23'
 tags:
   - clips
   - sharing
@@ -54,9 +54,9 @@ exported and finished rendering first; if there's no ready export yet, the toggl
 on. You can turn it back off any time you want to stop sharing publicly.
 
 ::callout{type="note"}
-Sharing a clip as a live, embeddable player is included on paid Creator and Producer plans (not
-during the trial). The embed page re-checks your plan every time it loads, so if your plan lapses,
-the shared link quietly stops playing until the plan is active again.
+Sharing a clip as a live, embeddable player is included on the Creator and Producer plans. The
+embed page re-checks your plan every time it loads, so if your plan lapses, the shared link quietly
+stops playing until the plan is active again.
 ::
 
 ::signup-cta

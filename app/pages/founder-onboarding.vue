@@ -18,7 +18,7 @@ const finalSignupUrl = computed(() => signupUrlFor('final'))
 const questions = [
   {
     question: 'Is the 30-minute session really included?',
-    answer: 'Yes. Michael is personally offering up to 100 founder-onboarding sessions while capacity remains. Start the Creator trial and he will contact you to schedule the call.',
+    answer: 'Yes. Michael is personally offering up to 100 founder-onboarding sessions while capacity remains. Start Creator and he will contact you to schedule the call.',
   },
   {
     question: 'Do I need to bring a recording?',
@@ -29,8 +29,8 @@ const questions = [
     answer: 'You tell the real story behind what you are building. Michael helps find the moment worth sharing, makes the first cut in BitterClip, and shows you how to keep directing and revising it afterward.',
   },
   {
-    question: 'What does the Creator trial cost?',
-    answer: '$1 for your first 7 days (card required), then $24/month. Cancel anytime; the $1 isn’t refunded. The trial takes one recording up to two hours and includes $5 of agent work for analysis, the First Cut, and direction.',
+    question: 'What does Creator cost?',
+    answer: '$24/month. Cancel anytime. It includes 10 hours of footage and $10 of agent work a month for analysis, First Cuts, and direction.',
   },
 ]
 
@@ -78,7 +78,7 @@ useHead({
             class="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#f28f84] px-7 py-3.5 font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#20100c] shadow-[0_8px_40px_-6px_rgba(242,143,132,0.42)] transition hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
           >Make my first founder video <span aria-hidden="true">→</span></a>
           <p class="font-mono text-[0.68rem] leading-relaxed text-zinc-500">
-            $1 for 7 days<br>then $24/month · Cancel anytime
+            $24/month · Cancel anytime
           </p>
         </div>
       </div>
@@ -171,7 +171,7 @@ useHead({
           data-bc-plan="creator"
           class="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#f28f84] px-7 py-3.5 font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#20100c] transition hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         >Make my first founder video <span aria-hidden="true">→</span></a>
-        <p class="mt-4 font-mono text-[0.68rem] text-zinc-500">Up to 100 sessions while onboarding capacity remains · $1 for 7 days, then $24/month · Cancel anytime</p>
+        <p class="mt-4 font-mono text-[0.68rem] text-zinc-500">Up to 100 sessions while onboarding capacity remains · $24/month · Cancel anytime</p>
       </div>
     </section>
   </main>

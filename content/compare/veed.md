@@ -4,7 +4,7 @@ description: "VEED does many different video jobs in a browser. BitterClip does 
 competitor: VEED
 competitorUrl: https://www.veed.io
 reviewed: "2026-09-25"
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: "Almost any small video job, done fast in one browser tab."
 heroLede: "Stay with VEED if your month is a pile of different video jobs: subtitles, a dub, a captioned ad, a screen walkthrough. Pick BitterClip if it is the same job every week: a podcast, an interview, a client session that has to come out as a finished episode plus a few vertical clips. VEED is a toolbox. BitterClip is a workshop set up for one bench."
 shortAnswer: "VEED handles many different video jobs in one browser tab. BitterClip does one job, every week: a recording in, a finished episode and clips out."
@@ -136,7 +136,7 @@ rows:
     group: deliver
   - axis: What a month costs
     bitterclip:
-      lead: "$1 for 7 days, then $24."
+      lead: "$24/month."
       detail: "Creator includes 10 hours of footage and $10 of AI agent use a month; cancel anytime. Producer is $99/month."
     competitor:
       lead: "$25 per editor."
@@ -149,7 +149,7 @@ chooseUs:
   - You have been burned by cuts that clip the first word. These land on the word, because they are timed to the audio itself.
   - You shoot two or three angles and want to cut between them without wrecking the audio.
   - You want guests or customers to record on their own time from one link, without an account or a seat each, and every answer to arrive as its own episode.
-  - "You want the terms up front: Creator is $1 for 7 days, then $24/month, card required, cancel anytime. Producer is $99/month."
+  - "You want the terms up front: Creator is $24/month; cancel anytime. Producer is $99/month."
 chooseThem:
   - Your month is many different video jobs rather than one recurring one. A dub here, a captioned ad there, a screen walkthrough, a talking-head explainer. VEED covers all of it and BitterClip covers almost none of it.
   - "You need subtitles or translation across a lot of languages. VEED's transcription and translation language lists differ, so check yours is on both. Subtitles are unlimited on paid plans, up to a 50-hour monthly fair-use limit; translation draws down minutes that don't roll over."
@@ -181,7 +181,7 @@ faq:
   - q: Does VEED train AI on my videos?
     a: "On the free web plan, it can. VEED's privacy policy provides for AI-development use (training and developing artificial intelligence models) of personal data in content uploaded through its free web service, with content from its mobile apps carved out. Paid plans are outside that clause, but the Terms of Sale separately take a non-exclusive, irrevocable, royalty-free, worldwide license to reproduce and use the content you submit. Read both documents before you upload a client's footage."
   - q: Does VEED have a free trial?
-    a: "Not on the self-serve plans. VEED's pricing page offers a trial to enterprise customers only, with a three-user minimum, so an individual evaluates on the watermarked free tier, which is the tier whose web uploads can be used for AI development. BitterClip Creator is $1 for 7 days, then $24/month; the trial needs a card and its exports are watermarked, and paid Creator exports are clean."
+    a: "Not on the self-serve plans. VEED's pricing page offers a trial to enterprise customers only, with a three-user minimum, so an individual evaluates on the watermarked free tier, which is the tier whose web uploads can be used for AI development. BitterClip has no free tier and no trial. Creator is $24/month; cancel anytime."
   - q: Can VEED edit a two-hour podcast?
     a: "It can hold one, but it is not built around one. VEED advises keeping a project under five gigabytes and around four to five hours, the browser recorder stops at 60 minutes on every plan, and Clips needs a source with between one minute and three hours of speech. BitterClip is built for sessions like this and treats the whole assembly (cut, cameras, captions, opener, vertical version) as one job."
   - q: Does BitterClip record, or do I have to bring footage?
@@ -245,4 +245,4 @@ VEED has real transcript editing too; Edit by Script is on every plan. What diff
 
 Your own ChatGPT, Claude or Codex can run the whole editing workbench. Ask from one of them, the editor, or the command line: tighten the intro, cut the tangent at 14:20. What comes back is a normal edit you can keep changing by hand. VEED is moving this way too: OpenEdit is agent-driven, and its MCP server generates avatar videos from Claude, but OpenEdit is a beta that runs on your own machine, on recent Apple Silicon Macs only.
 
-Creator is $1 for 7 days, then $24/month; the trial needs a card, and you can cancel anytime. The trial takes one recording up to two hours and includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it; its exports are watermarked. Creator includes 10 hours of footage and $10 of AI agent use a month; Producer is $99/month with 50 hours of footage, $40 of AI agent use, larger files, and priority rendering. If your week is many small video jobs, stay with VEED. If it is one recording that has to come out finished, bring one over.
+Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them. Producer is $99/month with 50 hours of footage, $40 of AI agent use, larger files, and priority rendering. If your week is many small video jobs, stay with VEED. If it is one recording that has to come out finished, bring one over.

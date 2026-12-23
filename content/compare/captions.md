@@ -4,7 +4,7 @@ description: Captions styles short vertical video shot on a phone. BitterClip tu
 competitor: Captions
 competitorUrl: https://www.captions.ai
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: Style short vertical videos on your phone with AI Edit and caption templates.
 heroLede: "Stay with Captions if you shoot short vertical video on your phone; it styles a clip faster than you could by hand. Come to BitterClip if you record real conversations: podcasts, coaching calls, workshops. Captions can mine a long session for ranked shorts, but its manual editor caps at 10 minutes. BitterClip takes the whole session and hands back a finished episode plus the clips you choose."
 shortAnswer: "Captions styles short vertical videos shot on your phone. BitterClip turns a whole recorded session into a finished episode and the clips you choose."
@@ -127,7 +127,7 @@ rows:
     group: record
   - axis: What the monthly bill looks like
     bitterclip:
-      lead: $1 for 7 days, then $24.
+      lead: $24/month.
       detail: Creator includes 10 hours of footage and $10 of AI agent use a month.
     competitor:
       lead: Credits spent per feature.
@@ -178,7 +178,7 @@ faq:
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Captions records the person holding the phone, with its in-app camera and teleprompter; its docs describe no link for someone else to record into your account."
   - q: Which is more affordable, BitterClip or Captions?
-    a: "They charge for different things, so price one real month of your work on both. BitterClip Creator is $1 for 7 days, then $24/month; the trial needs a card, and you can cancel anytime. Creator includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering. Captions Basic is $9.99/month, and Max is $24.99 for 500 credits spent per feature; its free plan has no watermark but limits you to basic tools, and unused credits are forfeited when you cancel."
+    a: "They charge for different things, so price one real month of your work on both. BitterClip has no free plan or trial. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering. Captions Basic is $9.99/month, and Max is $24.99 for 500 credits spent per feature; its free plan has no watermark but limits you to basic tools, and unused credits are forfeited when you cancel."
 sources:
   - label: Captions pricing page
     url: https://www.captions.ai/pricing

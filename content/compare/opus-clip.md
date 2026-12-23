@@ -4,7 +4,7 @@ description: OpusClip turns one long video into a stack of captioned shorts. Bit
 competitor: OpusClip
 competitorUrl: https://www.opus.pro
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: Ten captioned shorts from one upload, posted for you.
 heroLede: "If you need ten captioned vertical clips by Friday and no desire to touch a timeline, that's OpusClip — from the $15 Starter tier it posts them for you. If you want the clips you ask for, plus the full episode, that's BitterClip: edit by deleting words in the transcript, or ask for the change in ChatGPT, Claude, or the editor. Same recording, two very different jobs."
 shortAnswer: "OpusClip turns one long video into a stack of captioned shorts. BitterClip makes the clips you ask for, plus the full episode."
@@ -117,8 +117,8 @@ rows:
     group: record
   - axis: What a month costs
     bitterclip:
-      lead: $1 for 7 days, then $24/month.
-      detail: Paid Creator includes 10 hours of footage, $10 of AI agent use, clean exports, and 4 GB files.
+      lead: $24/month.
+      detail: Creator includes 10 hours of footage, $10 of AI agent use, clean exports, and 4 GB files. There's no free plan or trial.
     competitor:
       lead: A free plan, then $15.
       detail: The free plan makes clips with no editing; Starter is $15 for 150 credits, one per source minute, and credits expire after 60 days.
@@ -166,7 +166,7 @@ faq:
   - q: Can BitterClip post directly to TikTok and Instagram?
     a: "No. BitterClip publishes to connected YouTube, LinkedIn and X accounts, with each post confirmed first; for TikTok and Instagram you get a review link or a 1080p MP4 download. If six-platform auto-posting is the center of your week, choose OpusClip."
   - q: How is BitterClip's pricing different from OpusClip's credits?
-    a: They count different things. OpusClip charges one credit per source minute, and monthly credits expire after 60 days; Starter is $15/month for 150 credits. BitterClip Creator is $1 for 7 days, then $24/month (card required, cancel anytime), and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering.
+    a: They count different things. OpusClip charges one credit per source minute, and monthly credits expire after 60 days; Starter is $15/month for 150 credits. BitterClip Creator is $24/month and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering.
 sources:
   - label: OpusClip homepage
     url: https://www.opus.pro/
@@ -214,4 +214,4 @@ ChatGPT, Claude or Codex can run the whole editing workbench, the same tools the
 
 If the job is throughput — one long upload into a stack of scored, captioned vertical shorts with barely any of your time — OpusClip is built for it. It combines clip generation, captions and scheduling across six platforms, takes videos up to ten hours, and clips footage that isn't people talking. It raised a round from SoftBank and is expanding from clipping into a full AI video-agent platform.
 
-BitterClip is for the other job. You have a recording — twenty minutes to two hours, recorded straight into the project from your browser or shot on a phone, Zoom, Riverside, or a camera and brought in — and every time you need the finished thing: the full episode, the vertical version, captions with the misheard names fixed, and a way to search everything you've recorded when you need that one moment from March back. Creator is $1 for 7 days, then $24/month, card required. The trial covers one recording up to two hours and $5 of AI agent use to analyze the recording, make a first cut, and keep refining it; trial exports are watermarked.
+BitterClip is for the other job. You have a recording — twenty minutes to two hours, recorded straight into the project from your browser or shot on a phone, Zoom, Riverside, or a camera and brought in — and every time you need the finished thing: the full episode, the vertical version, captions with the misheard names fixed, and a way to search everything you've recorded when you need that one moment from March back. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them.

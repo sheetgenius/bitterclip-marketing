@@ -5,7 +5,7 @@ navigation:
   label: Use it from your assistant
   order: 1
 section: assistants
-updated: '2026-09-24'
+updated: '2026-12-23'
 tags:
   - assistants
   - mcp
@@ -28,10 +28,9 @@ visible across plans, but custom-MCP access and actions depend on plan, role, wo
 policy, region, model, and rollout. BitterClip's browser workspace works for everyone.
 ::
 
-You'll need a BitterClip account first. The Creator trial lasts seven days and requires a
-card: $1 today, then $24/month; cancel anytime. It includes $5 of
-agent work for one recording up to two hours. Producer is $99/month. Already have an account and just
-want the connect steps?
+You'll need a BitterClip account first. Creator is $24/month, with 10 hours of footage
+and $10 of agent work a month; Producer is $99/month. Already have an account and just want the
+connect steps?
 [Jump to Connect your assistant](#connect-your-assistant).
 
 ::signup-cta

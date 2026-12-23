@@ -40,7 +40,7 @@ const signupUrlProPricing = computed(() => signupUrlFor('pro', 'pricing'))
 const faqItems = [
   {
     q: 'What happens after I sign up?',
-    a: 'Choose Creator and add a card: $1 for your first 7 days, then $24/month. Cancel anytime. Then bring one recording. Your trial includes $5 of agent work for the whole-recording analysis, First Cut, and the directions and alternatives you try during those seven days.',
+    a: 'You check out Creator at $24/month, then bring your first recording. Each month includes 10 hours of footage and $10 of agent work for whole-recording analysis, First Cuts, and the directions and alternatives you try. Cancel anytime.',
   },
   {
     q: 'I have tried AI clippers. Why would this be different?',
@@ -60,7 +60,7 @@ const faqItems = [
   },
   {
     q: 'What can I upload?',
-    a: 'Podcasts, interviews, calls, coaching sessions, and workshops — audio or video. The Creator trial accepts one recording up to two hours. Paid Creator supports files up to 4 GB; Producer supports files up to 20 GB. Several synchronized angles of the same session stay together as one production.',
+    a: 'Podcasts, interviews, calls, coaching sessions, and workshops — audio or video. Creator supports files up to 4 GB; Producer supports files up to 20 GB. Several synchronized angles of the same session stay together as one production.',
   },
   {
     q: 'How does BitterClip make money?',
@@ -68,7 +68,7 @@ const faqItems = [
   },
   {
     q: 'What happens if I cancel?',
-    a: 'Cancel anytime in Billing. Cancel before day 7 and you won’t be charged $24 (the $1 isn’t refunded). After that, cancelling stops the next renewal. Your recordings, edits, and finished work stay in your account.',
+    a: 'Cancel anytime in Billing. You keep your plan until the end of the month you paid for, and it doesn’t renew. Your recordings, edits, and finished work stay in your account.',
   },
 ]
 
@@ -113,7 +113,7 @@ const structuredData = [
       offerCount: 2,
       url: `${SIGNUP_BASE_URL}?plan=clip`,
       availability: 'https://schema.org/InStock',
-      description: 'Creator is $1 for a 7-day trial, then $24/month. The trial includes one recording up to two hours and $5 of agent work. Producer is $99/month.',
+      description: 'Creator is $24/month. Producer is $99/month.',
     },
   },
   {
@@ -177,10 +177,10 @@ useHead({
             data-bc-placement="hero"
             data-bc-plan="creator"
             class="hero-cta inline-flex w-fit items-center gap-2 rounded-full bg-[#f28f84] px-7 py-3.5 font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#20100c] shadow-[0_8px_40px_-6px_rgba(242,143,132,0.45)]"
-          >Start my 7-day trial <span aria-hidden="true">→</span></a>
+          >Start with Creator <span aria-hidden="true">→</span></a>
         </div>
-        <!-- One quiet line states the charge boundary at the moment of choice. -->
-        <p class="hero-fineprint font-mono text-[0.68rem] font-medium text-zinc-500">Try it for $1 · 7 days, then $24/month · Cancel anytime</p>
+        <!-- One quiet line states the price at the moment of choice. -->
+        <p class="hero-fineprint font-mono text-[0.68rem] font-medium text-zinc-500">$24/month · Cancel anytime</p>
       </div>
     </div>
 
@@ -217,11 +217,11 @@ useHead({
             The rest of the hours are still on the tape.
           </figcaption>
         </figure>
-        <div class="proof-cta-band" aria-label="Try BitterClip on your recording">
+        <div class="proof-cta-band" aria-label="Use BitterClip on your next recording">
           <div class="agent-card flex flex-col gap-5 rounded-2xl border p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div>
-              <p class="font-display text-2xl font-bold text-white sm:text-3xl">Try it on one real recording.</p>
-              <p class="mt-2 text-sm leading-relaxed text-zinc-400">$1 for 7 days, then $24/month · Cancel anytime · one recording up to two hours · $5 of agent work.</p>
+              <p class="font-display text-2xl font-bold text-white sm:text-3xl">Use it on your next recording.</p>
+              <p class="mt-2 text-sm leading-relaxed text-zinc-400">$24/month · 10 hours of footage · $10 of agent work · Cancel anytime</p>
             </div>
             <a
               :href="signupUrlClipProof"
@@ -229,7 +229,7 @@ useHead({
               data-bc-placement="after_proof"
               data-bc-plan="creator"
               class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-[#f28f84] px-7 py-3.5 font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#20100c] shadow-[0_8px_40px_-6px_rgba(242,143,132,0.35)] transition hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
-            >Start my 7-day trial <span aria-hidden="true">→</span></a>
+            >Start with Creator <span aria-hidden="true">→</span></a>
           </div>
         </div>
         <div class="proof-quotes">
@@ -345,13 +345,13 @@ useHead({
     </section>
 
     <!-- ====================== BELOW THE FOLD · 4: PRICING =====================
-         Two public plans, with Creator as the only trial entry. Durable app
+         Two public plans, both charged from the first month. Durable app
          keys remain clip/pro; public language stays Creator/Producer. -->
     <section id="pricing" aria-label="Pricing" class="btf relative mx-auto max-w-6xl scroll-mt-28 px-6 sm:px-8" data-bc-view-event="pricing_view" data-bc-placement="pricing">
       <p class="mb-3 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-zinc-500">Pricing</p>
       <h2 class="font-display max-w-[24ch] text-3xl font-bold tracking-[-0.03em] text-white sm:text-5xl">Bring one recording. Leave with the episode.</h2>
       <p class="agent-measure mt-5 text-base leading-relaxed text-zinc-400">
-        Try the real workbench on one recording. Your included agent work covers the whole-recording analysis, First Cut, and the directions you give from there.
+        Your included agent work covers the whole-recording analysis, the First Cut, and the directions you give from there.
       </p>
 
       <div class="mt-10 grid max-w-5xl items-stretch gap-4 md:mt-14 md:grid-cols-2">
@@ -360,21 +360,13 @@ useHead({
           <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#f28f84]/70 to-transparent"></div>
           <p class="absolute right-6 top-6 rounded-full border border-[#f28f84]/40 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-[#f28f84]">Recommended</p>
           <p class="mb-2 font-mono text-[10px] uppercase tracking-widest text-[#f28f84]">Creator</p>
-          <p class="font-display text-3xl font-bold text-white">7 days<span class="text-lg font-semibold text-zinc-400">, then $24/month</span></p>
-          <p class="mb-4 mt-1.5 text-xs text-zinc-400">Meet your editor. $1 for the first 7 days.</p>
-          <p class="mb-2 font-mono text-[10px] uppercase tracking-widest text-zinc-500">During the trial</p>
+          <p class="font-display text-3xl font-bold text-white">$24<span class="text-lg font-semibold text-zinc-400">/month</span></p>
+          <p class="mb-5 mt-1.5 text-xs text-zinc-400">For your own recordings.</p>
           <ul class="mb-7 space-y-2 text-[13px] leading-snug text-zinc-300">
-            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>One recording up to 2 hours</li>
-            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>$5 of agent work for analysis, First Cut, and direction</li>
-            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Keep asking and revising while balance remains</li>
-            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Watermarked exports during the trial</li>
-          </ul>
-          <p class="mb-2 font-mono text-[10px] uppercase tracking-widest text-zinc-500">After the trial</p>
-          <ul class="mb-7 space-y-2 text-[13px] leading-snug text-zinc-300">
-            <li>10 source-footage hours · $10 included agent work</li>
-            <li>Pick the agent's model · each request costs what OpenRouter billed, plus 15%</li>
-            <li>Clean exports · files up to 4 GB</li>
-            <li>Top up exactly $20, $50, or $100 of agent work while active</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>10 source-footage hours per billing period</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>$10 included agent work, at model cost plus 15%</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Clean exports · files up to 4 GB</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Exact $20/$50/$100 top-ups</li>
           </ul>
           <a
             :href="signupUrlClipPricing"
@@ -383,12 +375,12 @@ useHead({
             data-bc-plan="creator"
             class="mt-auto flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#f28f84] px-5 py-2.5 font-mono text-xs font-bold text-zinc-950 transition duration-200 hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black active:scale-98"
           >
-            <span>Start my 7-day trial</span>
+            <span>Choose Creator</span>
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="h-4 w-4" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
             </svg>
           </a>
-          <p class="mt-2.5 text-center text-[11px] text-zinc-500">Cancel before day 7 and you won’t pay the $24.</p>
+          <p class="mt-2.5 text-center text-[11px] text-zinc-500">Month to month · cancel anytime</p>
         </div>
 
         <div class="plan-card relative flex flex-col rounded-2xl border p-6">

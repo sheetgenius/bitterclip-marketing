@@ -5,7 +5,7 @@ navigation:
   label: FAQ
   order: 1
 section: help
-updated: '2026-09-24'
+updated: '2026-12-23'
 tags:
   - faq
   - help
@@ -17,16 +17,14 @@ Short answers to the things people ask before they get started. If your question
 
 ## What does BitterClip cost?
 
-Creator is $1 for your first 7 days (card required), then $24/month. Cancel anytime; the $1
-isn't refunded. Bring one recording up to
-two hours. The trial includes $5 of agent work while balance remains, and its Exports are
-watermarked. You can add exactly $20, $50, or $100 of agent work during an active trial or
-paid plan. Top-ups never auto-activate paid Creator; early activation requires a separate
-explicit $24 authorization. Clean Exports unlock after the first $24 monthly payment.
-Paid Creator includes 10 source-footage hours, $10 of agent work, and files up to 4 GB.
-Producer is $99/month with 50 source-footage hours, $40 of agent work, and files up to 20
-GB. There is no recurring Free plan. If you cancel, your existing work stays available so
-you can return without losing it; new processing may require an active plan.
+Creator is $24/month, with 10 hours of footage and $10 of agent work a month, live Studio,
+clean exports, and files up to 4 GB. Producer is $99/month, with 50 hours of footage and $40
+of agent work a month, async recording, priority rendering, and files up to 20 GB. You can
+add exactly $20, $50, or $100 of agent work while a plan is active.
+
+There is no free plan and no trial. Cancel anytime in Billing: you keep your plan until the
+end of the month you paid for, and it doesn't renew. Your recordings, edits, and finished
+work stay in your account.
 
 ::signup-cta
 ::

@@ -4,7 +4,7 @@ description: Klap turns a link into shorts, fast. BitterClip finishes the whole 
 competitor: Klap
 competitorUrl: https://klap.app
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: Start by uploading a video or pasting a YouTube link; shorts come back.
 heroLede: "Pick Klap when you want a batch of captioned shorts from one upload — paste a YouTube link, take the clips it hands back, schedule them, move on. Pick BitterClip when the recording itself has to be finished, and when you want to fix a cut by saying what's wrong. Klap gives you a pile to choose from; BitterClip gives you one edit you direct."
 shortAnswer: "Klap turns a link into a stack of shorts, fast. BitterClip turns the whole recording into a finished episode and clips you can keep editing."
@@ -163,7 +163,7 @@ faq:
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Klap's docs describe no recorder; it works from links and files you give it."
   - q: Which is cheaper, BitterClip or Klap?
-    a: "They charge for different things. BitterClip Creator is $1 for 7 days, then $24/month (card required, cancel anytime), and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering. Klap Basic is $29/month, or $14/month billed yearly, and includes 300 upload minutes a month; the larger plans are $79 and $189 monthly for 900 and 2,700 upload minutes."
+    a: "They charge for different things. BitterClip Creator is $24/month and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering. Klap Basic is $29/month, or $14/month billed yearly, and includes 300 upload minutes a month; the larger plans are $79 and $189 monthly for 900 and 2,700 upload minutes."
 sources:
   - label: Klap homepage
     url: https://klap.app/
@@ -205,4 +205,4 @@ Klap treats your long video as raw material. Shorts come out, and while the API 
 
 Most people recording twenty minutes to two hours of real work — a podcast, a coaching session, a training — need the session itself finished. Tangents gone. Two or three cameras cut together without the sound going sideways. Misheard words fixed in the captions. An opener on the front, music cues you listen to before you commit to them. In BitterClip the full episode is the thing you're making, and the vertical version is one tap away, carrying its captions and timing with it. One recording, one finished package. Months later, when you need that one exchange from March, you search everything you've recorded — by what was said, who said it, or what was on screen.
 
-If you left Klap because the picks kept missing and the editor stopped just short of the fix, that's the gap you were feeling. Try it on one recording of up to two hours. Creator is $1 for 7 days, then $24/month, card required, cancel anytime. The trial includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it; trial exports are watermarked.
+If you left Klap because the picks kept missing and the editor stopped just short of the fix, that's the gap you were feeling. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them.

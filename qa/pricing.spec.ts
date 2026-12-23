@@ -7,7 +7,7 @@ test.describe('pricing section', () => {
     await page.goto('/')
     const pricing = page.locator('#pricing')
 
-    const creatorCta = pricing.getByRole('link', { name: /Start my 7-day trial/ })
+    const creatorCta = pricing.getByRole('link', { name: /Choose Creator/ })
     await expect(creatorCta).toBeVisible()
     expect(await creatorCta.getAttribute('href')).toContain('plan=clip')
 
@@ -21,7 +21,7 @@ test.describe('pricing section', () => {
   test('paid campaign attribution survives the marketing-to-app handoff', async ({ page }) => {
     await page.goto('/?utm_source=google&utm_medium=cpc&utm_campaign=clip_launch&utm_content=ad_a&gclid=audit-click-id')
 
-    const heroCta = page.getByRole('link', { name: /Start my 7-day trial/ }).first()
+    const heroCta = page.getByRole('link', { name: /Start with Creator/ }).first()
     // The static HTML intentionally carries the unattributed fallback. Wait for
     // Nuxt to own the route query before asserting the client-side handoff.
     await expect(heroCta).toHaveAttribute('href', /utm_source=google/)
@@ -48,25 +48,22 @@ test.describe('pricing section', () => {
 
     expect(pricingText).not.toContain('$9/month')
     expect(pricingText).not.toContain('Free')
-    expect(pricingText).toContain('7 days')
     expect(pricingText).toContain('$24/month')
-    expect(pricingText).toContain('$99')
-    // The price claim carries its renewal beside it, is never described as
-    // free, and says in one line what cancelling before day 7 prevents. The
-    // full terms belong to checkout and the trial emails, not this section.
-    expect(pricingText).toContain('Meet your editor. $1 for the first 7 days.')
+    expect(pricingText).toContain('$99/month')
+    // Both plans charge from the first month and say so the same way: a price,
+    // what it includes, and one line of terms. No trial and nothing free.
+    expect(pricingText).toContain('For your own recordings.')
+    expect(pricingText.match(/Month to month · cancel anytime/g)).toHaveLength(2)
     expect(pricingText).not.toContain('$0')
-    expect(pricingText.toLowerCase()).not.toContain('free trial')
-    expect(pricingText).toContain('Cancel before day 7 and you won’t pay the $24.')
+    expect(pricingText).not.toMatch(/\$1(?!\d)/)
+    expect(pricingText.toLowerCase()).not.toContain('trial')
+    expect(pricingText).not.toContain('7 days')
     expect(pricingText).not.toContain('cancel-before')
     expect(pricingText).not.toContain('not a credit toward the monthly price')
-    expect(pricingText).toContain('One recording up to 2 hours')
-    expect(pricingText).toContain('$5 of agent work for analysis, First Cut, and direction')
-    expect(pricingText).toContain('Keep asking and revising while balance remains')
-    expect(pricingText).toContain('Watermarked exports during the trial')
-    expect(pricingText).toContain('10 source-footage hours · $10 included agent work')
+    expect(pricingText).toContain('10 source-footage hours per billing period')
+    expect(pricingText).toContain('$10 included agent work, at model cost plus 15%')
     expect(pricingText).toContain('Clean exports · files up to 4 GB')
-    expect(pricingText).toContain('Top up exactly $20, $50, or $100 of agent work while active')
+    expect(pricingText).toContain('Exact $20/$50/$100 top-ups')
     expect(pricingText).toContain('50 source-footage hours per billing period')
     expect(pricingText).toContain('$40 included agent work')
     expect(pricingText).toContain('Clean exports · files up to 20 GB')
@@ -87,7 +84,7 @@ test.describe('pricing section', () => {
     await page.goto('/#pricing')
 
     const pricing = page.locator('#pricing')
-    await expect(pricing.getByRole('link', { name: /Start my 7-day trial/ })).toBeVisible()
+    await expect(pricing.getByRole('link', { name: /Choose Creator/ })).toBeVisible()
     await pricing.getByRole('link', { name: /Choose Producer/ }).scrollIntoViewIfNeeded()
     await expect(pricing.getByRole('link', { name: /Choose Producer/ })).toBeVisible()
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)

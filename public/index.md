@@ -19,10 +19,10 @@ Footage in. Episode out.
 BitterClip watches the whole recording, makes one cut worth sending, and lets
 you keep directing it.
 
-Start my 7-day trial: https://app.bitterclip.com/sign_up?plan=clip
+Start with Creator: https://app.bitterclip.com/sign_up?plan=clip
 
-$1 for 7 days (card required), then $24/month. Cancel anytime. The trial includes $5 of agent
-work for whole-recording analysis, the First Cut, and the directions you give
+$24/month. Cancel anytime. Each month includes 10 hours of footage and $10 of
+agent work for whole-recording analysis, First Cuts, and the directions you give
 from there.
 
 ## Hours of tape. One cut.
@@ -64,28 +64,10 @@ audio or video captured on a phone, camera, Zoom, Riverside, or another
 recorder. Several synchronized angles of one session stay together as one
 production.
 
-## Creator trial
+## Pricing
 
-Try one real recording:
-
-- $1 for seven days, card required;
-- then $24/month; cancel anytime;
-- one recording up to two hours;
-- $5 of agent work for whole-recording analysis, the First Cut, and direction;
-- keep asking, revising, trying alternatives, and reverting while balance
-  remains;
-- exactly $20, $50, or $100 of additional agent work during an active trial
-  or paid plan;
-- top-ups never auto-activate paid Creator; early activation requires a
-  separate explicit $24 authorization;
-- watermarked exports during the trial; and
-- clean exports after the first $24 monthly payment.
-
-There is no revision counter or trial export counter. Agent work is the economic
-boundary. If the balance reaches zero, playback, manual editing, source custody,
-and existing work remain available.
-
-## Paid plans
+Your included agent work covers the whole-recording analysis, the First Cut, and
+the directions you give from there.
 
 - Creator — $24/month. 10 source-footage hours per billing period, $10 of
   included agent work, clean exports, and files up to 4 GB.
@@ -93,9 +75,13 @@ and existing work remain available.
   included agent work, clean exports, files up to 20 GB, and priority
   rendering.
 
-More agent work can be added at any time while a trial or paid plan is active.
-Purchased agent work persists if the plan later lapses. Existing recordings,
-edits, and completed work remain in the Studio after cancellation.
+Both plans are month to month; cancel anytime. There is no free plan and no
+trial.
+
+Add exactly $20, $50, or $100 of agent work at any time while a plan is active.
+Purchased agent work persists if the plan later lapses. There is no revision
+counter: if the balance reaches zero, playback, manual editing, your sources,
+and the work you already made remain available.
 
 ## How we make money
 
@@ -107,10 +93,9 @@ From the subscription, by building a good workbench, not by reselling AI. The bu
 
 ### What happens after I sign up?
 
-Choose Creator and add a card: $1 for your first 7 days, then $24/month. Cancel
-anytime. Bring one recording; the trial includes $5 of agent work for
-the whole-recording analysis, First Cut, and the directions and alternatives you
-try during those seven days.
+You check out Creator at $24/month, then bring your first recording. Each month
+includes 10 hours of footage and $10 of agent work for whole-recording analysis,
+First Cuts, and the directions and alternatives you try. Cancel anytime.
 
 ### Why is this different from an AI clipper?
 
@@ -140,9 +125,9 @@ From the subscription, by building a good workbench, not by reselling AI. The bu
 
 ### What happens if I cancel?
 
-Cancel anytime in Billing. Cancel before day 7 and you won't be charged $24 (the
-$1 isn't refunded). After that, cancelling stops the next renewal. Your
-recordings, edits, and finished work stay in your account.
+Cancel anytime in Billing. You keep your plan until the end of the month you
+paid for, and it doesn't renew. Your recordings, edits, and finished work stay
+in your account.
 
 ## Who publishes BitterClip
 

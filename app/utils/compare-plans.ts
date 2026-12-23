@@ -4,7 +4,8 @@
 
 import catalog from '../../tmp/mcp-catalog-snapshot.json'
 
-export const BITTERCLIP_TRIAL = '$1 for 7 days, then $24/month'
+// Creator's price: what a new customer pays from the first month.
+export const BITTERCLIP_PRICE = '$24/month'
 
 // How many editing tools an outside agent (ChatGPT, Claude, Codex) gets: the
 // default model profile of the MCP catalog this build pinned. Pages write
@@ -36,7 +37,7 @@ export function fillCompareTokens<T>(value: T): T {
 export const BITTERCLIP_BUSINESS = "From the subscription, by building a good workbench, not by reselling AI. The built-in agent costs what OpenRouter billed for each request plus a flat 15%, which covers OpenRouter's fees, card processing and requests that fail after they're billed. Your own ChatGPT or Claude can run the whole editor on the plan you already pay for. We run the company lean, so the subscription is enough."
 
 // Said on every comparison, next to the plans, and in every Markdown twin.
-export const BITTERCLIP_CATCH = 'The $1 trial covers one recording up to two hours and $5 of AI agent use, card required, with watermarked exports. Studio and clean exports start on a paid plan.'
+export const BITTERCLIP_CATCH = "There's no free plan and no trial: Creator is $24 from the first month. Cancel anytime."
 
 export const BITTERCLIP_PLANS = [
   {
@@ -88,10 +89,10 @@ export type CompareCategory = keyof typeof COMPARE_CATEGORIES
 export const PROOF_NOTE_DEFAULT = "BitterClip's founder, Michael Ruescher, recorded a conversation about quitting a twelve-year job to build bitter.sh. This one-minute vertical cut came out of it, made in BitterClip."
 export const PROOF_AGENT_LINE = "BitterClip's agent made the first cut; the edit can be revised in plain words or in the transcript, and the 9:16 version is one tap."
 
-// The top of every comparison: each plan in one line, and the trial in one
-// line under the button, so the $1 price never reads as "Studio for $1".
+// The top of every comparison: each plan in one line, and the terms both plans
+// share in one line under the button.
 export const BITTERCLIP_GLANCE = [
   { name: 'Creator', price: '$24/month', note: 'includes live Studio' },
   { name: 'Producer', price: '$99/month', note: 'adds async recording for up to 25 people' },
 ] as const
-export const BITTERCLIP_TRIAL_LINE = '$1 for your first 7 days: one recording up to 2 hours, watermarked exports.'
+export const BITTERCLIP_TERMS = 'Month to month. Cancel anytime.'

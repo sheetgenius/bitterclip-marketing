@@ -4,7 +4,7 @@ description: Descript records and edits every kind of video in one app. BitterCl
 competitor: Descript
 competitorUrl: https://www.descript.com
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: It edits audio and video by editing the transcript, and it records your session too.
 heroLede: "Stay with Descript if you want to record remote guests and your screen in the same place you edit. Pick BitterClip if you record straight into the project from a browser, have people record for you on their own time, or show up with footage already recorded, and need a finished episode plus a few vertical clips out of every session — editing by asking, in ChatGPT, Claude, or the editor."
 shortAnswer: "Descript records and edits every kind of video in one app. BitterClip's agent turns each recording into a finished episode and clips, and your own ChatGPT or Claude can run the whole editor."
@@ -121,7 +121,7 @@ rows:
     group: deliver
   - axis: What the monthly bill buys
     bitterclip:
-      lead: $1 for 7 days, then $24.
+      lead: $24/month.
       detail: Creator includes 10 hours of footage and $10 of AI agent use a month; changing a cut by hand never adds a charge.
     competitor:
       lead: Minutes plus AI credits.
@@ -174,7 +174,7 @@ faq:
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Descript's help center describes no request-and-respond feature; \"Asynchronous Recording\" is an open request on its feature board. The nearest thing is a scheduled Room that anyone with the link can start recording without you, which is still a live call, desktop only, with no brief or private retakes."
   - q: Is BitterClip cheaper than Descript?
-    a: "BitterClip Creator is $1 for 7 days (card required), then $24/month with 10 hours of footage and $10 of AI agent use; Producer is $99/month with 50 hours, $40 of AI agent use and priority rendering. Descript Hobbyist is $24/month ($16 billed annually) for 600 media minutes and 400 AI credits. They count different things, so price one real month of your work on both."
+    a: "BitterClip Creator is $24/month with 10 hours of footage and $10 of AI agent use; Producer is $99/month with 50 hours, $40 of AI agent use and priority rendering. Descript Hobbyist is $24/month ($16 billed annually) for 600 media minutes and 400 AI credits. They count different things, so price one real month of your work on both."
   - q: Can I switch from Descript to BitterClip?
     a: Your recordings move; your timeline doesn't. Descript project files don't transfer, so you bring the original media — and from there every clip you make remembers where it came from, one click back to that spot in the full recording.
 sources:

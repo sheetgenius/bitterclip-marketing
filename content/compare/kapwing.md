@@ -4,7 +4,7 @@ description: "Kapwing is a browser studio for short social video. BitterClip tur
 competitor: Kapwing
 competitorUrl: https://www.kapwing.com
 reviewed: "2026-09-25"
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: "A shared browser workspace for teams making social video."
 heroLede: "Pick Kapwing if your videos start as a prompt or a template, often with two or three people in the same tab. Pick BitterClip if they start as a recording (a podcast, a talk, a client session) and the hard part is turning it into a finished episode plus a few vertical clips, every week. The two barely overlap."
 shortAnswer: "Kapwing is a browser studio where a team makes short social video from prompts and templates. BitterClip turns long recordings into finished episodes and clips."
@@ -127,7 +127,7 @@ rows:
     group: record
   - axis: What a month costs
     bitterclip:
-      lead: "$1 for 7 days, then $24."
+      lead: "$24/month."
       detail: "Creator includes 10 hours of footage and $10 of AI agent use a month; cancel anytime. Producer is $99/month."
     competitor:
       lead: "$24 a month, per seat."
@@ -174,7 +174,7 @@ faq:
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Kapwing's docs describe no equivalent: someone can record into your workspace only as a member with a Kapwing account, billed as a seat on paid plans."
   - q: Does Kapwing watermark free exports?
-    a: "Every free-plan export carries a Kapwing watermark, resolution stops at 720p, and free projects can be deleted after three days. BitterClip Creator is $1 for 7 days, then $24/month; the trial needs a card and its exports are watermarked, and paid Creator exports are clean."
+    a: "Every free-plan export carries a Kapwing watermark, resolution stops at 720p, and free projects can be deleted after three days. BitterClip has no free plan or trial: Creator is $24/month, and every export is clean."
   - q: Does Kapwing have an API?
     a: "Its docs describe no public developer API or Zapier app. What it has is the Kapwing MCP, in closed beta with a small set of testers, which lets Claude and ChatGPT upload, subtitle, translate, dub, and download exports in your workspace; Kapwing plans to open it to Pro, Business, and Enterprise. BitterClip opens the whole editing workbench ({tools} tools) to ChatGPT, Claude or Codex, and the result is an ordinary edit."
 sources:
@@ -220,6 +220,6 @@ Picking the moments can be a request too. Kapwing's Repurpose Studio picks the "
 
 ## The money is shaped differently
 
-Kapwing bills each member of a Pro workspace separately, which makes sense when three people share a project. The BitterClip trial is $1 for 7 days; paid Creator is $24/month, with 10 hours of footage and $10 of AI agent use a month, clean exports, and 4 GB files. Producer is $99/month with 50 hours of footage, $40 of AI agent use, clean exports, 20 GB files, and priority rendering. Price the footage and AI agent use your real month needs, not just the sticker.
+Kapwing bills each member of a Pro workspace separately, which makes sense when three people share a project. BitterClip Creator is $24/month, with 10 hours of footage and $10 of AI agent use a month, clean exports, and 4 GB files. Producer is $99/month with 50 hours of footage, $40 of AI agent use, clean exports, 20 GB files, and priority rendering. Price the footage and AI agent use your real month needs, not just the sticker.
 
 If your work is one-off social videos made with a team in the browser, stay where you are; Kapwing is good at that. If your work is the same show, finished properly, every week, bring one recording over and see what comes back out.

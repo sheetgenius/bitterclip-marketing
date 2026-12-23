@@ -4,7 +4,7 @@ description: Vizard makes a lot of clips fast and cheap. BitterClip finishes the
 competitor: Vizard
 competitorUrl: https://vizard.ai
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: A generous free tier, and a lot of clips for little money.
 heroLede: "Pick Vizard if you want volume: one upload comes back as thirty-plus captioned vertical clips, scheduled out to six platforms, for very little money. Pick BitterClip if you record long conversations and each one has to leave finished — the full episode plus the vertical version — and you'd rather fix an almost-right cut than run the generator again. One makes a lot of clips. The other finishes the recording."
 shortAnswer: "Vizard turns one upload into 30+ captioned clips for very little money. BitterClip finishes the whole recording: the episode, then the clips."
@@ -108,8 +108,8 @@ rows:
     group: deliver
   - axis: What a month costs
     bitterclip:
-      lead: $1 for 7 days, then $24/month.
-      detail: Creator includes 10 hours of footage and $10 of AI agent use; Producer, 50 hours and $40.
+      lead: $24/month.
+      detail: Creator includes 10 hours of footage and $10 of AI agent use; Producer, 50 hours and $40. There's no free plan or trial.
     competitor:
       lead: A free plan, then $29.
       detail: The free plan gives 60 upload-minutes a month at 720p with a watermark; Creator is $29 for 600.
@@ -136,7 +136,7 @@ chooseThem:
   - You post on a schedule across TikTok, Instagram, LinkedIn, X, Facebook, and YouTube. BitterClip publishes to YouTube, LinkedIn and X, with each post confirmed first.
   - "You push a lot of footage every month: Creator starts at 600 upload-minutes for $29/month, or $174 billed yearly."
   - You clip on your phone and want a real iOS or Android app instead of a browser tab.
-  - "You need a permanent free tier: Vizard gives you 60 upload-minutes a month at 720p with a watermark; BitterClip offers a card-required Creator trial at $1 for 7 days, then $24/month."
+  - "You need a permanent free tier: Vizard gives you 60 upload-minutes a month at 720p with a watermark; BitterClip has no free tier and no trial, and starts at $24/month."
 gotchas:
   - title: Model-training permission and stated practice
     body: Vizard's terms permit model improvement using user content and usage data; its data-safety article says its models are trained on public YouTube data.
@@ -222,6 +222,6 @@ BitterClip works the other way around. ChatGPT, Claude or Codex can run the whol
 
 If your output is volume — daily verticals across six platforms, cut from talking-head footage, and you're happy letting the machine choose first — stay on Vizard. It's priced and shaped for exactly that, and Spark 1.0 is good at it, though prompt-based extraction caps at 10 prompts per project and isn't switched on for everyone yet.
 
-If your output is finished recordings — the full episode, the vertical version with captions and timing already carried across, every clip one click from the spot it came from — start with BitterClip's Creator trial: $1 for 7 days, then $24/month, card required, cancel anytime. Bring one recording up to two hours, with $5 of AI agent use to analyze it, make a first cut, and keep refining it. Trial exports are watermarked.
+If your output is finished recordings — the full episode, the vertical version with captions and timing already carried across, every clip one click from the spot it came from — start with BitterClip. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them.
 
 Bring one recording you already regret uploading somewhere else. The first almost-right cut you fix instead of redo will tell you which side you're on.

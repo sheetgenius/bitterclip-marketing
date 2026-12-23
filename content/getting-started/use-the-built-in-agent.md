@@ -5,7 +5,7 @@ navigation:
   label: Use the built-in agent
   order: 0.5
 section: getting-started
-updated: '2026-09-27'
+updated: '2026-12-23'
 tags:
   - agent
   - getting-started
@@ -47,8 +47,8 @@ through OpenRouter, and the chooser shows what a typical request costs on each.
 
 ## Agent work
 
-Every plan includes agent work: $5 during the Creator trial, $10 a month on Creator, and $40 a
-month on Producer, with $20, $50, and $100 top-ups. Each request costs what OpenRouter billed
+Every plan includes agent work: $10 a month on Creator and $40 a month on Producer, with $20,
+$50, and $100 top-ups. Each request costs what OpenRouter billed
 for it, plus a flat 15% that covers OpenRouter's fees, card processing and requests that fail
 after they're billed. Billing shows what's left. When it runs out, the editor still works by
 hand.

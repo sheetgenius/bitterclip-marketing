@@ -5,7 +5,7 @@ navigation:
   label: What is BitterClip?
   order: 0
 section: getting-started
-updated: '2026-09-24'
+updated: '2026-12-23'
 tags:
   - overview
   - concepts
@@ -20,14 +20,11 @@ If you record conversations, interviews, or sessions and want a finished episode
 ::what-is-bitter-clip
 ::
 
-You don't need to connect an assistant or configure anything before starting. The Creator
-trial is $1 for 7 days (card required), then $24/month. Cancel anytime. Bring one
-recording up to two hours and use the included $5 of agent work while balance remains. You can add exactly $20,
-$50, or $100 of agent work during an active trial or paid plan. Top-ups never auto-activate
-paid Creator; early activation requires a separate explicit $24 authorization. Creator
-supports files up to 4 GB after payment. Producer is $99/month. There is no recurring Free
-plan; if you cancel, your existing work stays available and new processing may require an
-active plan.
+You don't need to connect an assistant or configure anything before starting. Creator is
+$24/month, with 10 hours of footage and $10 of agent work a month and files up to 4 GB.
+Producer is $99/month. You can add exactly $20, $50, or $100 of agent work while a plan is
+active. There is no free plan and no trial. Cancel anytime: your recordings, edits, and
+finished work stay in your account.
 
 ## The three things you'll work with
 
@@ -55,7 +52,7 @@ The cut is built from the words you keep, not from numbers you type in.
 ::how-the-cut-works
 ::
 
-## Ready to try it?
+## Ready to start?
 
 ::signup-cta
 ::

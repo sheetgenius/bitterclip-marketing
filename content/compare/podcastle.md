@@ -4,7 +4,7 @@ description: "Podcastle (now called Async) records your show and cleans it up. B
 competitor: Podcastle
 competitorUrl: https://podcastle.ai
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: Records remote guests locally, track by track, and cleans the audio in one place.
 heroLede: "Both record remote guests now. Podcastle — renamed Async — records bigger rooms and ships an audio show from the same place. BitterClip records you and a guest on separate tracks, collects answers people record on their own time, and then turns the session into a real cut plus a stack of vertical clips. If the finished thing is a video episode, that last part is the whole job."
 shortAnswer: "Podcastle (now called Async) records up to ten people and hosts your audio show. BitterClip turns each session into a finished video episode and clips."
@@ -130,7 +130,7 @@ rows:
     group: deliver
   - axis: What you pay each month
     bitterclip:
-      lead: $1 for 7 days, then $24.
+      lead: $24/month.
       detail: Creator includes 10 hours of footage and $10 of AI agent use a month.
     competitor:
       lead: $39.99 for Pro.
@@ -174,7 +174,7 @@ faq:
   - q: Can guests record on their own time, without a live session?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Async (formerly Podcastle) doesn't: its help center says guests can't begin a recording, so every session needs the host to start it."
   - q: Which costs less, BitterClip or Podcastle?
-    a: "BitterClip Creator is $1 for 7 days, then $24/month, card required, against Async's Essentials at $19.99/month ($11.99/month billed annually), which records at up to 720p; 4K recording is on Pro at $39.99/month ($23.99 billed annually). They count different things, though: Creator includes 10 hours of footage and $10 of AI agent use a month; Podcastle counts recording hours, transcription hours, and AI credits that reset monthly. Price what a real month of yours uses, not the sticker."
+    a: "BitterClip Creator is $24/month, against Async's Essentials at $19.99/month ($11.99/month billed annually), which records at up to 720p; 4K recording is on Pro at $39.99/month ($23.99 billed annually). They count different things, though: Creator includes 10 hours of footage and $10 of AI agent use a month; Podcastle counts recording hours, transcription hours, and AI credits that reset monthly. Price what a real month of yours uses, not the sticker."
   - q: Is Podcastle still Podcastle, or is it Async now?
     a: It's Async. The rebrand landed January 28, 2026, and podcastle.ai now redirects to async.com. The company says accounts, projects, pricing, and billing carry over unchanged, with enterprise positioning and a developer voice API added on top.
 sources:
@@ -228,4 +228,4 @@ Say "cut the tangent at 14:20 and tighten the intro" and you get an ordinary edi
 
 Async bills AI work in credits. AI Clips spend one per minute of footage and generated video runs far more, monthly credits reset with nothing carried over, and top-ups on a monthly plan expire after two months.
 
-BitterClip Creator is $1 for 7 days, then $24/month, card required; cancel anytime. The trial takes one recording up to two hours and includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it, plus watermarked exports. Creator includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, larger files, and priority rendering.
+BitterClip Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them. Producer is $99/month with 50 hours of footage, $40 of AI agent use, larger files, and priority rendering.

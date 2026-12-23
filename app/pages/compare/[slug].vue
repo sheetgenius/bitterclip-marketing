@@ -2,7 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { buildSignupUrl, SIGNUP_BASE_URL } from '~/utils/signup-attribution'
 import { compareMethodology, compareTally } from '~/utils/compare-methodology'
-import { BITTERCLIP_BUSINESS, BITTERCLIP_CATCH, BITTERCLIP_GLANCE, BITTERCLIP_PLANS, BITTERCLIP_TRIAL, BITTERCLIP_TRIAL_LINE, COMPARE_CATEGORIES, compareRank, fillCompareTokens, PROOF_AGENT_LINE, PROOF_NOTE_DEFAULT } from '~/utils/compare-plans'
+import { BITTERCLIP_BUSINESS, BITTERCLIP_CATCH, BITTERCLIP_GLANCE, BITTERCLIP_PLANS, BITTERCLIP_PRICE, BITTERCLIP_TERMS, COMPARE_CATEGORIES, compareRank, fillCompareTokens, PROOF_AGENT_LINE, PROOF_NOTE_DEFAULT } from '~/utils/compare-plans'
 
 const siteOrigin = 'https://bitterclip.com'
 const route = useRoute()
@@ -197,7 +197,7 @@ useHead(() => {
             unitText: 'month',
           },
           description: plan.name === 'Creator'
-            ? `${BITTERCLIP_TRIAL}. ${plan.includes.join('; ')}. ${BITTERCLIP_CATCH}`
+            ? `${plan.includes.join('; ')}. ${BITTERCLIP_CATCH}`
             : plan.includes.join('; '),
         })),
       },
@@ -313,7 +313,7 @@ useHead(() => {
           :href="signupUrl"
           class="btn-glow inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-[#f28f84] px-5 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         >
-          Try it on one recording
+          Start with Creator: {{ BITTERCLIP_PRICE }}
           <span aria-hidden="true">→</span>
         </a>
         <a
@@ -321,7 +321,7 @@ useHead(() => {
           class="text-sm text-zinc-300 underline decoration-white/20 underline-offset-4 transition hover:text-white hover:decoration-[#f28f84] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#f28f84]"
         >What each plan includes</a>
       </div>
-      <p class="mt-3 text-sm text-zinc-400">{{ BITTERCLIP_TRIAL_LINE }}</p>
+      <p class="mt-3 text-sm text-zinc-400">{{ BITTERCLIP_TERMS }}</p>
     </section>
 
     <section v-else class="mx-auto max-w-6xl px-4 pt-10 sm:pt-16">
@@ -527,7 +527,7 @@ useHead(() => {
             <a
               :href="signupUrl"
               class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#f28f84] px-5 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
-            >Start Creator: {{ BITTERCLIP_TRIAL }} <span aria-hidden="true">→</span></a>
+            >Start with Creator: {{ BITTERCLIP_PRICE }} <span aria-hidden="true">→</span></a>
           </div>
         </article>
         <article v-if="page.pricing" class="flex flex-col rounded-2xl border border-white/[0.1] bg-white/[0.03] p-6 sm:p-7">
@@ -752,14 +752,14 @@ useHead(() => {
             Bring one session. Leave with the finished cut.
           </h2>
           <p class="text-zinc-300 max-w-xl leading-relaxed">
-            {{ BITTERCLIP_TRIAL }}, cancel anytime. The trial takes one recording up to two hours with $5 of AI agent use; trial exports are watermarked.
+            Creator includes 10 hours of footage and $10 of AI agent use a month, live Studio, and clean exports. Cancel anytime.
           </p>
         </div>
         <a
           :href="signupUrl"
           class="btn-glow shrink-0 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-[#f28f84] px-6 py-3.5 text-sm font-semibold text-zinc-950 transition hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         >
-          Try it on one recording
+          Start with Creator: {{ BITTERCLIP_PRICE }}
           <span aria-hidden="true">→</span>
         </a>
       </div>

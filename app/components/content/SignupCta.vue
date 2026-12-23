@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import { buildSignupUrl } from '~/utils/signup-attribution'
 
-// Canonical Creator trial CTA. Reads signup_url from _data/site.yml.
+// Canonical Creator sign-up CTA. Reads signup_url from _data/site.yml.
 // Invoke: ::signup-cta  (or :SignupCta)
 const route = useRoute()
 const { data: site } = await useAsyncData('site', () =>
@@ -18,9 +18,7 @@ const signupUrl = computed(() => buildSignupUrl({
 
 <template>
   <p class="docs-snippet docs-cta">
-    The Creator trial lasts seven days and requires a card: $1 today, then $24/month. Cancel anytime. It includes $5 of agent work for one
-    recording up to two hours.
-    <a :href="signupUrl">Start Creator trial</a>.
+    <a :href="signupUrl">Start with Creator</a> for $24/month.
     We'll email you a verification link after signup; confirm it to start uploading and
     transcribing recordings.
   </p>

@@ -7,7 +7,7 @@ import { glob } from 'node:fs/promises'
 import { parse as parseYaml } from 'yaml'
 import { parse as parseHtml } from 'parse5'
 import { assertCompareBalance, compareMethodology, compareTally } from '../app/utils/compare-methodology'
-import { BITTERCLIP_BUSINESS, BITTERCLIP_CATCH, BITTERCLIP_GLANCE, BITTERCLIP_PLANS, BITTERCLIP_TRIAL, BITTERCLIP_TRIAL_LINE, COMPARE_CATEGORIES, compareRank, fillCompareTokens, MCP_TOOL_COUNT, PROOF_AGENT_LINE, PROOF_NOTE_DEFAULT } from '../app/utils/compare-plans'
+import { BITTERCLIP_BUSINESS, BITTERCLIP_CATCH, BITTERCLIP_GLANCE, BITTERCLIP_PLANS, BITTERCLIP_PRICE, BITTERCLIP_TERMS, COMPARE_CATEGORIES, compareRank, fillCompareTokens, MCP_TOOL_COUNT, PROOF_AGENT_LINE, PROOF_NOTE_DEFAULT } from '../app/utils/compare-plans'
 
 /**
  * Generated machine-readable surfaces — produced at build time, NEVER hand-maintained.
@@ -404,7 +404,7 @@ function buildCompareMarkdown(page: ComparePage, all: ComparePage[] = []): strin
     if (fm.chooseUsShort && fm.chooseThemShort) lines.push(`| Choose it if | ${cell(upper(fm.chooseUsShort))} | ${cell(upper(fm.chooseThemShort))} |`)
     lines.push(`| Price | ${cell(ourPrice)}. | ${cell(theirPrice)} |`)
     lines.push('')
-    lines.push(`Try BitterClip: ${BITTERCLIP_TRIAL_LINE}`)
+    lines.push(`BitterClip terms: ${BITTERCLIP_TERMS}`)
     lines.push('')
   }
   if (fm.keyDifferences && fm.keyDifferences.length > 0) {
@@ -447,7 +447,7 @@ function buildCompareMarkdown(page: ComparePage, all: ComparePage[] = []): strin
   }
   lines.push("## What you'd pay")
   lines.push('')
-  lines.push(`BitterClip: ${BITTERCLIP_TRIAL}. ` + BITTERCLIP_PLANS.map((plan) => `${plan.name} ${plan.price}/month (${plan.includes.join('; ')})`).join('. ') + `. The catch: ${BITTERCLIP_CATCH}`)
+  lines.push('BitterClip: ' + BITTERCLIP_PLANS.map((plan) => `${plan.name} ${plan.price}/month (${plan.includes.join('; ')})`).join('. ') + `. The catch: ${BITTERCLIP_CATCH}`)
   lines.push('')
   lines.push(`How BitterClip makes money: ${BITTERCLIP_BUSINESS}`)
   lines.push('')
@@ -596,10 +596,10 @@ function buildLlmsIndex(pages: DocPage[], posts: BlogPost[], comparisons: Compar
   )
   lines.push('')
   // What an agent is most often asked, answered before the long tool index:
-  // what it costs, whether there's a free plan, and how outside agents use it.
+  // what it costs, whether there's a free plan or trial, and how outside agents use it.
   lines.push('## Plans')
   lines.push('')
-  lines.push(`- There is no free plan. Creator is ${BITTERCLIP_TRIAL}: ${BITTERCLIP_PLANS[0].includes.join('; ')}. ${BITTERCLIP_CATCH}`)
+  lines.push(`- Creator is ${BITTERCLIP_PRICE}: ${BITTERCLIP_PLANS[0].includes.join('; ')}. ${BITTERCLIP_CATCH}`)
   lines.push(`- Producer is ${BITTERCLIP_PLANS[1].price}/month: ${BITTERCLIP_PLANS[1].includes.join('; ')}.`)
   lines.push(`- How BitterClip makes money: ${BITTERCLIP_BUSINESS} People pick the built-in agent's model, from low-cost models to the strongest, and can top up agent work in exact $20, $50 or $100 amounts.`)
   lines.push(`- ChatGPT, Claude or Codex can run the whole editing workbench over MCP (${MCP_TOOL_COUNT} tools, listed at ${SITE_ORIGIN}/docs/assistants/tool-reference), on the AI plan the person already pays for. That doesn't draw on BitterClip's included agent use, which pays for the built-in agent.`)

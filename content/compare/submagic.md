@@ -4,7 +4,7 @@ description: Submagic styles short clips fast. BitterClip turns a whole recordin
 competitor: Submagic
 competitorUrl: https://www.submagic.co
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: Animated caption templates, with effects that fire on the words.
 heroLede: "If what you have is already a short clip and you want it captioned and posted today, pick Submagic — it is fast and it looks good. If what you have is a 90-minute conversation and you need a finished episode plus the vertical clips out of it, pick BitterClip. Submagic caps how long a video can be; long recordings are BitterClip's normal day."
 shortAnswer: "Submagic styles a short clip with animated caption templates in minutes. BitterClip turns a whole recording into a finished episode plus vertical clips."
@@ -72,7 +72,7 @@ rows:
   - axis: How long your video is allowed to be
     bitterclip:
       lead: Long recordings are normal.
-      detail: The trial takes one recording up to two hours; Creator includes 10 hours of footage a month.
+      detail: Creator includes 10 hours of footage a month, Producer 50.
     competitor:
       lead: 2 minutes on Starter.
       detail: 5 minutes on Pro, 30 on Business; anything longer goes through Magic Clips.
@@ -116,8 +116,8 @@ rows:
     group: deliver
   - axis: What a month costs
     bitterclip:
-      lead: $1 for 7 days, then $24/month.
-      detail: "Creator: 10 hours of footage and $10 of AI agent use. Producer ($99): 50 hours, $40 of AI agent use, and priority rendering."
+      lead: $24/month.
+      detail: "Creator: 10 hours of footage and $10 of AI agent use. Producer ($99): 50 hours, $40 of AI agent use, and priority rendering. There's no free plan or trial."
     competitor:
       lead: $19 to $69 per member.
       detail: "A free trial covers three short videos; Starter $19 ($12 annually) buys 15 videos, Pro $39 buys 40, Business $69 buys 100, each per member."
@@ -157,7 +157,7 @@ faq:
   - q: Can I edit Submagic's output?
     a: "Yes, inside its editor: the docs cover trimming the timeline, correcting transcript and caption mistakes, changing hook titles, and swapping B-roll and music. It's a real hands-on finishing pass. Where BitterClip differs is what happens after — a change you don't like undoes exactly, and a review link plays the exact version you sent, never a later one, for up to two weeks."
   - q: Can Submagic handle long videos?
-    a: Business takes videos up to 30 minutes; Starter stops at 2 minutes and Pro at 5. Magic Clips turns long recordings into shorts and uses a separate clipping allowance. In BitterClip, the trial accepts one recording up to two hours, Creator includes 10 hours of footage a month, and Producer 50.
+    a: Business takes videos up to 30 minutes; Starter stops at 2 minutes and Pro at 5. Magic Clips turns long recordings into shorts and uses a separate clipping allowance. BitterClip's plans count hours of footage instead, 10 a month on Creator and 50 on Producer.
   - q: Does Submagic work with ChatGPT or Claude?
     a: "Claude, partly. Submagic documents an MCP server that Claude Code, Claude Desktop, and Cursor can use with an API key to make Magic Clips, export, and publish; claude.ai on the web isn't supported yet, and its docs list no ChatGPT integration. Zapier, Make, n8n, and a REST API cover the rest. In BitterClip, ChatGPT, Claude (including claude.ai) or Codex can run the whole editing workbench ({tools} tools) on the AI plan you already pay for, with the same permissions you have yourself."
   - q: Does BitterClip record?
@@ -213,4 +213,4 @@ Submagic's output is editable, not take-it-or-leave-it. You can trim the timelin
 
 BitterClip is built the other way around. When the first cut isn't right, you say what's wrong and the same cut gets better, with no starting over. Undo works, all the way back. A review link you send a client plays the exact version you sent, never a later one, for up to two weeks. And every clip remembers where it came from, so "where did this line come from" still has an answer months later.
 
-The trade in one line: Submagic is a fast finish for footage you have already made the decisions about. BitterClip is where the deciding happens. Creator is $1 for 7 days, then $24/month, card required, cancel anytime. The trial includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it; trial exports are watermarked.
+The trade in one line: Submagic is a fast finish for footage you have already made the decisions about. BitterClip is where the deciding happens. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them.

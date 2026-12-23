@@ -13,9 +13,9 @@ Join Michael for a 30-minute recorded conversation about what you are building.
 Together, you will find the part worth sharing, shape the first founder video in
 BitterClip, and leave with a cut you can keep directing.
 
-Start Creator: https://app.bitterclip.com/sign_up?plan=clip
+Start with Creator: https://app.bitterclip.com/sign_up?plan=clip
 
-$1 for 7 days (card required), then $24/month. Cancel anytime.
+$24/month. Cancel anytime.
 
 ## One call. One real result.
 
@@ -42,7 +42,7 @@ story, the onboarding call can become the source.
 ### Is the 30-minute session really included?
 
 Yes. Michael is personally offering up to 100 sessions while capacity remains.
-Start the Creator trial and he will contact you to schedule the call.
+Start Creator and he will contact you to schedule the call.
 
 ### Do I need to bring a recording?
 
@@ -56,10 +56,9 @@ You tell the real story behind what you are building. Michael helps find the
 moment worth sharing, makes the first cut in BitterClip, and shows you how to
 keep directing and revising it afterward.
 
-### What does the Creator trial cost?
+### What does Creator cost?
 
-$1 for your first 7 days (card required), then $24/month. Cancel anytime; the
-$1 isn't refunded. The trial takes one recording up to two hours and includes $5 of agent work for
-analysis, the First Cut, and direction.
+$24/month. Cancel anytime. It includes 10 hours of footage and $10 of agent work
+a month for analysis, First Cuts, and direction.
 
 BitterClip is a product of SheetGenius, Inc.

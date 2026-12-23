@@ -30,7 +30,7 @@ test.describe('comparison hub', () => {
     await expect(top.getByRole('link', { name: 'BitterClip vs Zoom' })).toBeInViewport()
     // The method, said once and plainly, below the directory.
     await expect(page.getByText(/takes corrections as pull requests on GitHub/)).toBeVisible()
-    await expect(page.getByRole('link', { name: 'Try it on one recording' }).first()).toHaveAttribute('href', /app\.bitterclip\.com\/sign_up/)
+    await expect(page.getByRole('link', { name: 'Start with Creator: $24/month' }).first()).toHaveAttribute('href', /app\.bitterclip\.com\/sign_up/)
   })
 
   test('links every head-to-head comparison page', async ({ page }) => {
@@ -49,7 +49,7 @@ test.describe('comparison hub', () => {
     await page.goto('/compare')
 
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-    await expect(page.getByRole('link', { name: 'Try it on one recording' }).first()).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Start with Creator: $24/month' }).first()).toBeVisible()
   })
 })
 
@@ -74,7 +74,7 @@ test.describe('head-to-head comparison pages', () => {
       await expect(page.getByText(/Here: BitterClip \d+, .+ \d+, tie \d+\./)).toBeVisible()
       // Corrections go through the public repository, straight to this page's file.
       await expect(page.getByRole('link', { name: /Edit this page on GitHub/ })).toHaveAttribute('href', `https://github.com/sheetgenius/bitterclip-marketing/blob/main/content/compare/${slug}.md`)
-      await expect(page.getByRole('link', { name: 'Try it on one recording' }).first()).toHaveAttribute('href', /app\.bitterclip\.com\/sign_up/)
+      await expect(page.getByRole('link', { name: 'Start with Creator: $24/month' }).first()).toHaveAttribute('href', /app\.bitterclip\.com\/sign_up/)
       await expect(page.locator('script[type="application/ld+json"]').first()).toHaveCount(1)
       await expect(page.getByRole('link', { name: '← All comparisons' })).toHaveAttribute('href', '/compare')
       // The difference that matters most to someone with their own AI plan:
@@ -83,11 +83,12 @@ test.describe('head-to-head comparison pages', () => {
       await expect(agentRow).toContainText(/The whole editor, \d+ tools\./)
       await expect(page.locator('main')).not.toContainText('{tools}')
       await expect(page.locator('main')).not.toContainText('{studio}')
-      // The $1 trial never reads as "Studio for $1": the plan names what
-      // includes Studio, and the trial is described under the button.
+      // The plan names what includes Studio, the terms sit under the button, and
+      // the pricing card says plainly that there is nothing free to try.
       const glance = page.getByRole('table', { name: /at a glance/ })
       await expect(glance).toContainText('Creator $24/month, includes live Studio')
-      await expect(page.getByText('$1 for your first 7 days: one recording up to 2 hours, watermarked exports.')).toBeVisible()
+      await expect(page.getByText('Month to month. Cancel anytime.', { exact: true })).toBeVisible()
+      await expect(page.locator('#pricing')).toContainText("There's no free plan and no trial: Creator is $24 from the first month.")
       await expect(page.getByText('Now I make the clips inside Claude')).toBeVisible()
       // Each cell names its product in real text, so flattened tables keep attribution.
       await expect(page.getByRole('table', { name: /at a glance/ }).locator('tbody td').first()).toContainText('BitterClip:')
@@ -114,7 +115,7 @@ test.describe('head-to-head comparison pages', () => {
 
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     await expect(page.getByRole('table', { name: /at a glance/ })).toBeVisible()
-    await expect(page.getByRole('link', { name: 'Try it on one recording' }).first()).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Start with Creator: $24/month' }).first()).toBeVisible()
   })
 
   // Most readers are crawlers and other people's agents: they read the text in

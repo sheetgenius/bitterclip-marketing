@@ -30,9 +30,16 @@ under a dated entry.
 
 ### Product Context
 
-- 2026-12-23: Producer's footage allowance is stated as 50 hours a month
-  everywhere. The homepage, its Markdown twin, every comparison and the help FAQ
-  had said 40.
+- 2026-12-23: Creator starts at $24/month. The $1 seven-day trial is no longer
+  offered, and there is no free plan. The homepage and its structured data,
+  `/classic`, founder onboarding, the comparison hub and pages, blog and docs
+  calls to action, the help FAQ, the Markdown twins, `llms.txt` and the
+  `bitterclip-og.png` social card state the monthly price, what it includes, and
+  that a canceled plan runs to the end of the month already paid for. Comparison
+  pages say plainly that BitterClip has no free plan or trial where a competitor
+  has one. Producer stays $99/month, and its footage allowance is stated as 50
+  hours a month everywhere; the homepage, every comparison and the help FAQ had
+  said 40. Earlier entries that describe the $1 first week remain as history.
 - Agents can make films from a Project's Photos. `episode_create` accepts
   Photo rows (`{recording_id, photo:{seconds, motion, fill, live, live_speed}}`)
   beside Recording moments and template cards. `episode_edit` adds

@@ -68,9 +68,9 @@ analytics outage is a missing observation, not a customer-facing failure.
 
 ## Public-copy rule
 
-Public copy may state verified product truth, pricing, trial terms, and the role
+Public copy may state verified product truth, pricing, plan terms, and the role
 of the embedded or external agent. It must not include the internal reason a
-phrase was selected, acceptable conversion thresholds, trial unit economics,
+phrase was selected, acceptable conversion thresholds, unit economics,
 named customer evidence, or an abuse model.
 
 When changing the homepage, follow `homepage.md` and `public-content.md` as well.

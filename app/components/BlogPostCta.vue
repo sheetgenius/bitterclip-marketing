@@ -10,7 +10,7 @@ withDefaults(defineProps<{
   line?: string
 }>(), {
   title: 'Give your show its signature',
-  line: 'The Creator trial lasts seven days and requires a card: $1 today, then $24/month. Cancel anytime. It includes $5 of agent work for one recording up to two hours. Upload a recording and open the FX tab — or connect ChatGPT or Claude and describe the look you want.',
+  line: 'Creator is $24/month; cancel anytime. Upload a recording and open the FX tab — or connect ChatGPT or Claude and describe the look you want.',
 })
 
 const { data: site } = await useAsyncData('site', () =>
@@ -30,7 +30,7 @@ const signupUrl = computed(() => buildSignupUrl({
     class="relative mt-14 overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-950/60 p-7 sm:p-9"
     aria-label="Get started with BitterClip"
   >
-    <p class="mb-3 font-mono text-[11px] uppercase tracking-[0.2em] text-[#f28f84]">Try it</p>
+    <p class="mb-3 font-mono text-[11px] uppercase tracking-[0.2em] text-[#f28f84]">Get started</p>
     <h2 class="max-w-xl text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
       {{ title }}
     </h2>
@@ -42,7 +42,7 @@ const signupUrl = computed(() => buildSignupUrl({
         :href="signupUrl"
         class="inline-flex items-center rounded-full bg-[#f28f84] px-5 py-2.5 text-sm font-semibold text-zinc-950 transition hover:bg-[#ffa89e] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
       >
-        Start Creator trial
+        Start with Creator
       </a>
       <NuxtLink
         to="/docs/assistants/overview"

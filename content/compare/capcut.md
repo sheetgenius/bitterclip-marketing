@@ -4,7 +4,7 @@ description: "CapCut is a free phone editor built for short-form video. BitterCl
 competitor: CapCut
 competitorUrl: https://www.capcut.com
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: A free, deep, fun phone editor wired straight into TikTok.
 heroLede: "Stay with CapCut if you make short videos on your phone: the templates, effects, and one tap to TikTok are the point, and much of it is free. Come to BitterClip if you record people talking and the hard part is turning that into a finished episode plus clips, again next week. Record the session in the browser or bring the file you already shot, then edit by deleting words in the transcript, or by asking for the change in ChatGPT or Claude."
 shortAnswer: "CapCut is a free phone editor built for short videos. BitterClip turns long recorded conversations into finished episodes and clips."
@@ -31,7 +31,7 @@ pricing:
     - AI credits each month
   catch: Subscription credits last one month and don't roll over; top-up credits can't be refunded or applied toward a Pro plan.
   sourceUrl: https://www.capcut.com/resource/capcut-standard-vs-pro
-verdictBitterclip: "Pick BitterClip when the hard part is finishing the recording, not shooting it. Record camera and mic straight into the project from a browser, collect recordings people make on their own time from one link on Producer, or bring footage from your phone, Zoom, Riverside, or a camera. Cut it by deleting words in the transcript, and every clip remembers where it came from: one click jumps back to that spot in the full recording. Creator is $1 for 7 days, then $24/month; the trial needs a card, and you can cancel anytime. Producer is $99/month."
+verdictBitterclip: "Pick BitterClip when the hard part is finishing the recording, not shooting it. Record camera and mic straight into the project from a browser, collect recordings people make on their own time from one link on Producer, or bring footage from your phone, Zoom, Riverside, or a camera. Cut it by deleting words in the transcript, and every clip remembers where it came from: one click jumps back to that spot in the full recording. Creator is $24/month; cancel anytime. Producer is $99/month."
 verdictCompetitor: "Pick CapCut when the video starts on your phone and the look is the point. The template, effects, and sound library is enormous, much of it free, and TikTok is one tap away. The March 2026 restructure put Pro at $19.99/month; the new Standard tier's price appears only in the in-app subscription page."
 rows:
   - axis: Cutting a rambling tangent
@@ -135,8 +135,8 @@ rows:
     group: deliver
   - axis: What a month costs
     bitterclip:
-      lead: $1 for 7 days, then $24.
-      detail: Creator needs a card for the trial, and you can cancel anytime. Producer is $99/month.
+      lead: $24/month.
+      detail: Creator includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month. There's no free plan or trial.
     competitor:
       lead: Free tier, or Pro at $19.99.
       detail: The free tier is a capable editor; Pro is $19.99/month or $179.99/year, and Standard's price appears only in-app and varies by region.
@@ -149,7 +149,7 @@ chooseUs:
   - You record conversations. On a paid plan, a guest joins your Studio from a link, each of you lands on your own track, and the episode is transcribed and ready to cut when you finish.
   - You shoot two to five cameras and want side-by-side, picture-in-picture, or grid layouts you can ask for, with switching that never touches the audio.
   - You collect answers from guests or customers and want them to record on their own time from one link, each answer arriving as its own episode.
-  - "You want the terms up front: $1 for 7 days, then $24/month, card required; cancel anytime."
+  - "You want the terms up front: Creator is $24/month; cancel anytime. Producer is $99/month."
 chooseThem:
   - You make short videos on your phone. CapCut's mobile and tablet apps are the real thing, and one-tap TikTok publishing lives only there.
   - You want the templates, effects, stock, and sound in one place. The library is enormous and much of it is free.
@@ -185,7 +185,7 @@ faq:
   - q: Is CapCut still owned by ByteDance?
     a: In the U.S., partly. CapCut's U.S. operations were folded into the TikTok USDS Joint Venture, which closed on January 22, 2026 — majority U.S.-owned, with Oracle, Silver Lake, and MGX each holding about 15% and ByteDance retaining 19.9%. The joint venture's data and oversight safeguards explicitly extend to CapCut.
   - q: Is BitterClip free?
-    a: "There is no permanent free plan. Creator is $1 for 7 days, then $24/month; the trial needs a card, and you can cancel anytime. Bring one recording up to two hours; the trial includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it. Trial exports are watermarked."
+    a: "No. There is no free plan and no trial. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them. If you want to edit without paying, CapCut's free tier is a capable editor."
 sources:
   - label: CapCut homepage
     url: https://www.capcut.com/
@@ -245,4 +245,4 @@ Picking the moments works the same way: ask BitterClip's agent to find them and 
 
 CapCut is a good editor and it is free. For short video made on a phone — trending templates, effects, sound, one tap to TikTok — it is the default for real reasons. If that is the work, stay where you are.
 
-The switch is worth considering when the shape of the week changes: you are not making one short any more, you are finishing a recording, and then another recording. Creator is $1 for 7 days, then $24/month; the trial needs a card, and you can cancel anytime. Bring one recording up to two hours; the trial includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it. Trial exports are watermarked.
+The switch is worth considering when the shape of the week changes: you are not making one short any more, you are finishing a recording, and then another recording. BitterClip has no free plan or trial. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them.

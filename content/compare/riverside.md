@@ -4,7 +4,7 @@ description: "Both record remote guests. BitterClip is built to finish the episo
 competitor: Riverside
 competitorUrl: https://riverside.fm
 reviewed: 2026-09-25
-updated: 2026-09-27
+updated: 2026-12-23
 competitorStrength: "Records big remote sessions locally, each guest in up to 4K."
 heroLede: "If you need a big remote panel recorded in 4K, use Riverside. BitterClip records too — you and a guest, each on your own track, and on Producer, anyone you send a link to, on their own time — and then does the part that comes after: turning the session into a finished episode and clips. Plenty of people use both — record the session there, bring the file here, finish it."
 shortAnswer: "Riverside records big remote panels in up to 4K. BitterClip records you and a guest, then turns the session into a finished episode and clips."
@@ -59,7 +59,7 @@ rows:
   - axis: Footage you shot somewhere else
     bitterclip:
       lead: "The normal way in."
-      detail: "The trial takes one recording up to two hours; Creator includes 10 hours of footage a month, Producer 50."
+      detail: "Creator includes 10 hours of footage a month, Producer 50."
     competitor:
       lead: "15 hours a month."
       detail: "Paid self-serve plans include 15 hours a month, unlimited on Business; its help center says there's currently no way to check what you've used."
@@ -131,7 +131,7 @@ rows:
   - axis: What the monthly bill buys
     bitterclip:
       lead: "Pays for the finishing."
-      detail: "Creator is $1 for 7 days, then $24/month, with 10 hours of footage and $10 of AI agent use; Producer is $99 with 50 hours and $40."
+      detail: "Creator is $24/month with 10 hours of footage and $10 of AI agent use; Producer is $99 with 50 hours and $40."
     competitor:
       lead: "Pays for the recorder."
       detail: "$29 Pro covers 4K capture, podcast hosting, and 15 hours of separate-track downloads; $39 Grow adds livestreaming and MCP; async links are Business-only."
@@ -174,7 +174,7 @@ faq:
   - q: Does BitterClip record podcasts or meetings?
     a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. For bigger rooms or 4K, Riverside records more."
   - q: Is BitterClip cheaper than Riverside?
-    a: "They pay for different jobs. Riverside's $29 Pro buys the recorder — 4K capture and 15 hours a month of separate-track downloads — and its async recording links sit on the custom-priced Business plan. BitterClip Creator is $1 for 7 days, then $24/month, card required, and buys 10 hours of footage and $10 of AI agent use a month; $99 Producer buys 50 hours, $40 of AI agent use, and priority rendering. Compare what each dollar produces."
+    a: "They pay for different jobs. Riverside's $29 Pro buys the recorder — 4K capture and 15 hours a month of separate-track downloads — and its async recording links sit on the custom-priced Business plan. BitterClip Creator is $24/month and buys 10 hours of footage and $10 of AI agent use a month; $99 Producer buys 50 hours, $40 of AI agent use, and priority rendering. Compare what each dollar produces."
   - q: Does BitterClip do async recording like Riverside?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Riverside has async recording too, with scripted prompts, an optional intro video, and no length limit, but only on its custom-priced Business plan, and its answers arrive as tracks in one project rather than as separate episodes."
   - q: Does BitterClip have something like Magic Clips?

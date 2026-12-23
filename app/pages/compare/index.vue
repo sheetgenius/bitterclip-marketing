@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { buildSignupUrl, SIGNUP_BASE_URL } from '~/utils/signup-attribution'
-import { BITTERCLIP_TRIAL, compareRank, fillCompareTokens } from '~/utils/compare-plans'
+import { BITTERCLIP_PRICE, compareRank, fillCompareTokens } from '~/utils/compare-plans'
 
 const route = useRoute()
 
@@ -162,14 +162,14 @@ useHead(() => ({
             Bring one session. Leave with the finished cut.
           </h2>
           <p class="text-zinc-300 max-w-xl leading-relaxed">
-            {{ BITTERCLIP_TRIAL }}, cancel anytime. The trial takes one recording up to two hours with $5 of AI agent use; trial exports are watermarked.
+            Creator includes 10 hours of footage and $10 of AI agent use a month, live Studio, and clean exports. Cancel anytime.
           </p>
         </div>
         <a
           :href="signupUrl"
           class="btn-glow shrink-0 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-[#f28f84] px-6 py-3.5 text-sm font-semibold text-zinc-950 transition hover:bg-[#ffa89e] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f28f84] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         >
-          Try it on one recording
+          Start with Creator: {{ BITTERCLIP_PRICE }}
           <span aria-hidden="true">→</span>
         </a>
       </div>

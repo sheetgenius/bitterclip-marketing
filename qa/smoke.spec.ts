@@ -46,15 +46,17 @@ test.describe('signup URL commercial intent', () => {
   })
 })
 
-test('keeps the OG source and shipped legacy card aligned with the current Creator trial', () => {
+test('keeps the OG source and shipped legacy card aligned with the current Creator offer', () => {
   const source = readFileSync(new URL('../app/assets/og/bitterclip-og.svg', import.meta.url), 'utf8')
   const shippedLegacyCard = readFileSync(new URL('../public/images/bitterclip-og.png', import.meta.url))
 
-  expect(source).toContain('7-day trial · $1 today · card required')
+  expect(source).toContain('Creator $24/month · Cancel anytime')
+  expect(source).not.toContain('trial')
+  expect(source).not.toContain('$1 today')
   expect(source).not.toContain('$0 today')
   expect(source).not.toContain('150 exports')
   expect(createHash('sha256').update(shippedLegacyCard).digest('hex')).toBe(
-    'b5c94f9f374891bb4c4bb6ee2c49c603465e7af6da7a45607beef3da63bf2c74',
+    '0245246bce890d10662dbb40849fcdcbe3e1261ac90a9bd3a5ac2bfab353ec9c',
   )
 })
 
@@ -119,10 +121,10 @@ test('renders the footage-in episodes-out hero and the bottom funnel', async ({ 
   await expect(h1).toContainText('Footage in')
   await expect(h1).toContainText('Episode out')
   await expect(page.getByText('BitterClip watches the whole recording, makes one cut worth sending, and lets you keep directing it.')).toBeVisible()
-  await expect(page.getByText('Try it for $1 · 7 days, then $24/month · Cancel anytime')).toBeVisible()
-  const heroTrialCta = page.locator('a[href^="https://app.bitterclip.com/sign_up"]').filter({ hasText: 'Start my 7-day trial' }).first()
-  await expect(heroTrialCta).toBeVisible()
-  await expect(heroTrialCta).toHaveAttribute('href', /[?&]plan=clip(?:&|$)/)
+  await expect(page.getByText('$24/month · Cancel anytime', { exact: true })).toBeVisible()
+  const heroCreatorCta = page.locator('a[href^="https://app.bitterclip.com/sign_up"]').filter({ hasText: 'Start with Creator' }).first()
+  await expect(heroCreatorCta).toBeVisible()
+  await expect(heroCreatorCta).toHaveAttribute('href', /[?&]plan=clip(?:&|$)/)
   const navCta = page.locator('header a[href="https://app.bitterclip.com/sign_in"]').filter({ hasText: 'Sign in' })
   await expect(navCta).toBeVisible()
   await expect(navCta).toHaveClass(/bg-\[#f28f84\]/)
@@ -172,7 +174,7 @@ test('renders the footage-in episodes-out hero and the bottom funnel', async ({ 
   await faq.getByText('Where can the finished work go?').click()
   await expect(faq.getByText('Publishing always stops for your final confirmation')).toBeVisible()
   await expect(page.getByText('30-day refund')).toHaveCount(0)
-  const creatorCta = page.locator('#pricing').getByRole('link', { name: 'Start my 7-day trial' })
+  const creatorCta = page.locator('#pricing').getByRole('link', { name: 'Choose Creator' })
   await expect(creatorCta).toBeVisible()
   await expect(creatorCta).toHaveAttribute('href', /[?&]plan=clip(?:&|$)/)
   await expect(creatorCta).toHaveAttribute('href', /bc_stage=pricing/)
@@ -196,8 +198,8 @@ test('keeps the pre-swap homepage soaking at /classic, noindexed', async ({ page
   await expect(page.locator('meta[name="robots"][content="noindex, nofollow"]')).toHaveCount(1)
   await expect(page.locator('link[rel="canonical"]')).toHaveCount(0)
   await expect(page.getByRole('heading', { level: 1, name: /You record it\./ })).toBeVisible()
-  const trialCta = page.getByRole('link', { name: 'Start my 7-day trial' }).last()
-  await expect(trialCta).toHaveAttribute('href', /[?&]plan=clip(?:&|$)/)
+  const creatorCta = page.locator('main').getByRole('link', { name: 'Start with Creator' }).last()
+  await expect(creatorCta).toHaveAttribute('href', /[?&]plan=clip(?:&|$)/)
   await expect(page.getByRole('link', { name: 'See current pricing' })).toHaveAttribute('href', '/#pricing')
   await expect(page.locator('main')).not.toContainText('$9/month')
   await expect(page.locator('main')).not.toContainText('150 clip exports')
@@ -211,14 +213,14 @@ test('keeps the pre-swap homepage soaking at /classic, noindexed', async ({ page
 test('records a sitewide signup CTA event without navigating', async ({ page }) => {
   await page.goto('/?utm_source=newsletter&utm_campaign=summer_launch')
 
-  const signupCta = page.getByRole('link', { name: /Start my 7-day trial/ }).first()
+  const signupCta = page.getByRole('link', { name: /Start with Creator/ }).first()
   // Seeing the client-owned campaign URL proves hydration and the analytics
   // plugin have installed before this synthetic click races the capture hook.
   await expect(signupCta).toHaveAttribute('href', /utm_source=newsletter/)
 
   await page.evaluate(() => {
     const anchor = Array.from(document.querySelectorAll<HTMLAnchorElement>('a'))
-      .find((candidate) => candidate.href.includes('/sign_up') && candidate.textContent?.includes('Start my 7-day trial'))
+      .find((candidate) => candidate.href.includes('/sign_up') && candidate.textContent?.includes('Start with Creator'))
     if (!anchor) throw new Error('signup CTA missing')
     anchor.addEventListener('click', (event) => event.preventDefault(), { once: true })
     anchor.click()
@@ -486,9 +488,9 @@ test('renders the blog index and Identity Studio launch post', async ({ page }) 
   await expect(page.getByRole('heading', { level: 1, name: 'BitterClip Blog' })).toBeVisible()
   await expect(page.getByRole('link', { name: /Your show has a signature now/ })).toBeVisible()
   await expect(page.getByAltText('Signature Studio full-screen lab showing a BitterClip wordmark opener mid-animation on a dark stage.').first()).toBeVisible()
-  const blogIndexTrial = page.getByRole('main').getByRole('link', { name: 'Start Creator trial' })
-  await expect(blogIndexTrial).toBeVisible()
-  await expect(blogIndexTrial).toHaveAttribute('href', /[?&]plan=clip(?:&|$)/)
+  const blogIndexCta = page.getByRole('main').getByRole('link', { name: 'Start with Creator' })
+  await expect(blogIndexCta).toBeVisible()
+  await expect(blogIndexCta).toHaveAttribute('href', /[?&]plan=clip(?:&|$)/)
 
   await page.getByRole('link', { name: /Your show has a signature now/ }).click()
   await page.waitForURL('**/blog/your-show-has-a-signature-now')
@@ -515,9 +517,9 @@ test('renders the blog index and Identity Studio launch post', async ({ page }) 
   await expect(page.getByRole('link', { name: 'Strength & Positions' })).toBeVisible()
   await expect(page.getByText('Read my mind. MVP for a podcast: 30-sec sizzle intro hook')).toBeVisible()
   await expect(page.getByText(/min read/)).toBeVisible()
-  const creatorTrial = page.getByLabel('Get started with BitterClip').getByRole('link', { name: 'Start Creator trial' })
-  await expect(creatorTrial).toBeVisible()
-  await expect(creatorTrial).toHaveAttribute('href', /app\.bitterclip\.com\/sign_up\?plan=clip(?:&|$)/)
+  const postCta = page.getByLabel('Get started with BitterClip').getByRole('link', { name: 'Start with Creator' })
+  await expect(postCta).toBeVisible()
+  await expect(postCta).toHaveAttribute('href', /app\.bitterclip\.com\/sign_up\?plan=clip(?:&|$)/)
   await expect(page.getByRole('link', { name: 'Use it with your assistant' })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Copy link' })).toBeVisible()
 })
@@ -727,11 +729,13 @@ test('serves crawlable markdown alternates and discovery files', async ({ reques
     expect(await response.text()).toContain(markdownPage.text)
   }
 
-  // The Creator entry offer is $1 for 7 days; offer-bearing twins never state $0.
+  // Creator is $24/month from the first month; offer-bearing twins say so and
+  // never state a $0 or $1 start.
   for (const offerPage of ['/index.md', '/founder-onboarding.md', '/compare.md']) {
     const offerText = await (await request.get(offerPage)).text()
-    expect(offerText).toContain('$1 for 7 days')
+    expect(offerText).toContain('$24/month')
     expect(offerText).not.toContain('$0')
+    expect(offerText).not.toMatch(/\$1(?!\d)/)
   }
 
   const robots = await request.get('/robots.txt')
@@ -795,12 +799,12 @@ test('serves crawlable markdown alternates and discovery files', async ({ reques
   expect(llmsFullText).toContain('Know what mattered in the recording')
   expect(llmsFullText).toContain('Visual analysis in BitterClip just got a lot faster')
   expect(llmsFullText).toContain('BitterClip remembers the video')
-  expect(llmsFullText).toContain('$5 of agent work')
-  expect(llmsFullText).toContain('10 source-footage hours')
+  expect(llmsFullText).toContain('Creator is $24/month, with 10 hours of footage and $10 of agent work a month')
+  expect(llmsFullText).toContain('Producer is $99/month, with 50 hours of footage')
+  expect(llmsFullText).toContain('There is no free plan and no trial.')
   expect(llmsFullText).toContain('$20, $50, or $100')
-  expect(llmsFullText).toContain('then $24/month')
-  expect(llmsFullText).toContain('never auto-activate paid Creator')
-  expect(llmsFullText).toContain('separate explicit $24 authorization')
+  expect(llmsFullText).not.toContain('auto-activate')
+  expect(llmsFullText).not.toContain('explicit $24 authorization')
   expect(llmsFullText).not.toContain('$0 today')
   expect(llmsFullText).toContain('files up to 4 GB')
   expect(llmsFullText).not.toContain('your exact charge date')
@@ -828,6 +832,20 @@ test('serves crawlable markdown alternates and discovery files', async ({ reques
     helpCorpus.documents.map((doc: { uri: string; sha256: string; body_sha256: string }) =>
       `${doc.uri} ${doc.sha256} ${doc.body_sha256}`).join('\n'),
   ).digest('hex'))
+})
+
+// The introductory offer ended: no built page may sell it, in what a reader sees
+// or in the metadata and structured data a crawler quotes. Descript stands in for
+// the comparisons because it sells no trial; Munch's own 7-day one is a true fact.
+test('no built page offers the retired introductory trial', async ({ request }) => {
+  for (const path of ['/', '/index.md', '/compare', '/compare.md', '/compare/descript', '/compare/descript.md', '/docs/help/faq', '/docs/help/faq.md', '/llms.txt']) {
+    const response = await request.get(path)
+    expect(response.ok(), path).toBeTruthy()
+    const text = await response.text()
+    expect(text, path).toContain('$24')
+    expect(text, path).not.toContain('$1 for')
+    expect(text, path).not.toMatch(/7-day trial/i)
+  }
 })
 
 test('publishes all serving MCP profiles and individual tool pages', async ({ page, request }) => {
