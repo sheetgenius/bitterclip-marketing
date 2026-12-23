@@ -30,6 +30,9 @@ under a dated entry.
 
 ### Product Context
 
+- 2026-12-23: Producer's footage allowance is stated as 50 hours a month
+  everywhere. The homepage, its Markdown twin, every comparison and the help FAQ
+  had said 40.
 - Agents can make films from a Project's Photos. `episode_create` accepts
   Photo rows (`{recording_id, photo:{seconds, motion, fill, live, live_speed}}`)
   beside Recording moments and template cards. `episode_edit` adds

@@ -117,7 +117,7 @@ rows:
   - axis: What a month costs
     bitterclip:
       lead: $1 for 7 days, then $24/month.
-      detail: "Creator: 10 hours of footage and $10 of AI agent use. Producer ($99): 40 hours, $40 of AI agent use, and priority rendering."
+      detail: "Creator: 10 hours of footage and $10 of AI agent use. Producer ($99): 50 hours, $40 of AI agent use, and priority rendering."
     competitor:
       lead: $19 to $69 per member.
       detail: "A free trial covers three short videos; Starter $19 ($12 annually) buys 15 videos, Pro $39 buys 40, Business $69 buys 100, each per member."
@@ -157,7 +157,7 @@ faq:
   - q: Can I edit Submagic's output?
     a: "Yes, inside its editor: the docs cover trimming the timeline, correcting transcript and caption mistakes, changing hook titles, and swapping B-roll and music. It's a real hands-on finishing pass. Where BitterClip differs is what happens after — a change you don't like undoes exactly, and a review link plays the exact version you sent, never a later one, for up to two weeks."
   - q: Can Submagic handle long videos?
-    a: Business takes videos up to 30 minutes; Starter stops at 2 minutes and Pro at 5. Magic Clips turns long recordings into shorts and uses a separate clipping allowance. In BitterClip, the trial accepts one recording up to two hours, Creator includes 10 hours of footage a month, and Producer 40.
+    a: Business takes videos up to 30 minutes; Starter stops at 2 minutes and Pro at 5. Magic Clips turns long recordings into shorts and uses a separate clipping allowance. In BitterClip, the trial accepts one recording up to two hours, Creator includes 10 hours of footage a month, and Producer 50.
   - q: Does Submagic work with ChatGPT or Claude?
     a: "Claude, partly. Submagic documents an MCP server that Claude Code, Claude Desktop, and Cursor can use with an API key to make Magic Clips, export, and publish; claude.ai on the web isn't supported yet, and its docs list no ChatGPT integration. Zapier, Make, n8n, and a REST API cover the rest. In BitterClip, ChatGPT, Claude (including claude.ai) or Codex can run the whole editing workbench ({tools} tools) on the AI plan you already pay for, with the same permissions you have yourself."
   - q: Does BitterClip record?

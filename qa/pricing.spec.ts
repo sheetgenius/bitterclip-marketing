@@ -67,7 +67,7 @@ test.describe('pricing section', () => {
     expect(pricingText).toContain('10 source-footage hours · $10 included agent work')
     expect(pricingText).toContain('Clean exports · files up to 4 GB')
     expect(pricingText).toContain('Top up exactly $20, $50, or $100 of agent work while active')
-    expect(pricingText).toContain('40 source-footage hours per billing period')
+    expect(pricingText).toContain('50 source-footage hours per billing period')
     expect(pricingText).toContain('$40 included agent work')
     expect(pricingText).toContain('Clean exports · files up to 20 GB')
     expect(pricingText).toContain('Priority rendering · exact $20/$50/$100 top-ups')

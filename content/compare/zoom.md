@@ -136,7 +136,7 @@ rows:
   - axis: What the monthly bill buys
     bitterclip:
       lead: The episode, not the meeting.
-      detail: Creator is $1 for 7 days, then $24/month, with 10 hours of footage and $10 of AI agent use; Producer is $99 with 40 hours and $40.
+      detail: Creator is $1 for 7 days, then $24/month, with 10 hours of footage and $10 of AI agent use; Producer is $99 with 50 hours and $40.
     competitor:
       lead: The meeting, plus storage.
       detail: Pro is $16.99 a user monthly ($14.16 billed annually) with 10 GB of cloud storage; the free plan records locally only.
@@ -183,7 +183,7 @@ faq:
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Zoom's docs describe no request link: Zoom Clips records the signed-in user's own screen and camera."
   - q: Is BitterClip cheaper than Zoom?
-    a: "They buy different things. Zoom Pro is $16.99 a user monthly ($14.16 billed annually) and buys meetings plus 10 GB of cloud storage. BitterClip Creator is $1 for 7 days, then $24/month, cancel anytime, and buys 10 hours of footage and $10 of AI agent use a month to turn recordings into episodes and clips; Producer is $99/month with 40 hours. Plenty of people keep Zoom for meetings and record the conversations that matter in BitterClip."
+    a: "They buy different things. Zoom Pro is $16.99 a user monthly ($14.16 billed annually) and buys meetings plus 10 GB of cloud storage. BitterClip Creator is $1 for 7 days, then $24/month, cancel anytime, and buys 10 hours of footage and $10 of AI agent use a month to turn recordings into episodes and clips; Producer is $99/month with 50 hours. Plenty of people keep Zoom for meetings and record the conversations that matter in BitterClip."
 sources:
   - label: Zoom pricing
     url: https://zoom.us/pricing

@@ -220,6 +220,6 @@ Picking the moments can be a request too. Kapwing's Repurpose Studio picks the "
 
 ## The money is shaped differently
 
-Kapwing bills each member of a Pro workspace separately, which makes sense when three people share a project. The BitterClip trial is $1 for 7 days; paid Creator is $24/month, with 10 hours of footage and $10 of AI agent use a month, clean exports, and 4 GB files. Producer is $99/month with 40 hours of footage, $40 of AI agent use, clean exports, 20 GB files, and priority rendering. Price the footage and AI agent use your real month needs, not just the sticker.
+Kapwing bills each member of a Pro workspace separately, which makes sense when three people share a project. The BitterClip trial is $1 for 7 days; paid Creator is $24/month, with 10 hours of footage and $10 of AI agent use a month, clean exports, and 4 GB files. Producer is $99/month with 50 hours of footage, $40 of AI agent use, clean exports, 20 GB files, and priority rendering. Price the footage and AI agent use your real month needs, not just the sticker.
 
 If your work is one-off social videos made with a team in the browser, stay where you are; Kapwing is good at that. If your work is the same show, finished properly, every week, bring one recording over and see what comes back out.

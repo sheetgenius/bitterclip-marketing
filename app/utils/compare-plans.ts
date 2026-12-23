@@ -55,7 +55,7 @@ export const BITTERCLIP_PLANS = [
     price: '$99',
     includes: [
       'Everything in Creator',
-      '40 hours of footage a month',
+      '50 hours of footage a month',
       '$40 of AI agent use a month',
       'Async recording: one link, up to 25 people, no account needed',
       'Priority rendering, files up to 20 GB',

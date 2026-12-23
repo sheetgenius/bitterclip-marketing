@@ -166,7 +166,7 @@ faq:
   - q: Can BitterClip post directly to TikTok and Instagram?
     a: "No. BitterClip publishes to connected YouTube, LinkedIn and X accounts, with each post confirmed first; for TikTok and Instagram you get a review link or a 1080p MP4 download. If six-platform auto-posting is the center of your week, choose OpusClip."
   - q: How is BitterClip's pricing different from OpusClip's credits?
-    a: They count different things. OpusClip charges one credit per source minute, and monthly credits expire after 60 days; Starter is $15/month for 150 credits. BitterClip Creator is $1 for 7 days, then $24/month (card required, cancel anytime), and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 40 hours of footage, $40 of AI agent use, and priority rendering.
+    a: They count different things. OpusClip charges one credit per source minute, and monthly credits expire after 60 days; Starter is $15/month for 150 credits. BitterClip Creator is $1 for 7 days, then $24/month (card required, cancel anytime), and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering.
 sources:
   - label: OpusClip homepage
     url: https://www.opus.pro/

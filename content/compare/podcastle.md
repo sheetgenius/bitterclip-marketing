@@ -228,4 +228,4 @@ Say "cut the tangent at 14:20 and tighten the intro" and you get an ordinary edi
 
 Async bills AI work in credits. AI Clips spend one per minute of footage and generated video runs far more, monthly credits reset with nothing carried over, and top-ups on a monthly plan expire after two months.
 
-BitterClip Creator is $1 for 7 days, then $24/month, card required; cancel anytime. The trial takes one recording up to two hours and includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it, plus watermarked exports. Creator includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 40 hours of footage, $40 of AI agent use, larger files, and priority rendering.
+BitterClip Creator is $1 for 7 days, then $24/month, card required; cancel anytime. The trial takes one recording up to two hours and includes $5 of AI agent use to analyze the recording, make a first cut, and keep refining it, plus watermarked exports. Creator includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, larger files, and priority rendering.

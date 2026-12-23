@@ -24,7 +24,7 @@ watermarked. You can add exactly $20, $50, or $100 of agent work during an activ
 paid plan. Top-ups never auto-activate paid Creator; early activation requires a separate
 explicit $24 authorization. Clean Exports unlock after the first $24 monthly payment.
 Paid Creator includes 10 source-footage hours, $10 of agent work, and files up to 4 GB.
-Producer is $99/month with 40 source-footage hours, $40 of agent work, and files up to 20
+Producer is $99/month with 50 source-footage hours, $40 of agent work, and files up to 20
 GB. There is no recurring Free plan. If you cancel, your existing work stays available so
 you can return without losing it; new processing may require an active plan.
 

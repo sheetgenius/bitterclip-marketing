@@ -174,7 +174,7 @@ faq:
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Descript's help center describes no request-and-respond feature; \"Asynchronous Recording\" is an open request on its feature board. The nearest thing is a scheduled Room that anyone with the link can start recording without you, which is still a live call, desktop only, with no brief or private retakes."
   - q: Is BitterClip cheaper than Descript?
-    a: "BitterClip Creator is $1 for 7 days (card required), then $24/month with 10 hours of footage and $10 of AI agent use; Producer is $99/month with 40 hours, $40 of AI agent use and priority rendering. Descript Hobbyist is $24/month ($16 billed annually) for 600 media minutes and 400 AI credits. They count different things, so price one real month of your work on both."
+    a: "BitterClip Creator is $1 for 7 days (card required), then $24/month with 10 hours of footage and $10 of AI agent use; Producer is $99/month with 50 hours, $40 of AI agent use and priority rendering. Descript Hobbyist is $24/month ($16 billed annually) for 600 media minutes and 400 AI credits. They count different things, so price one real month of your work on both."
   - q: Can I switch from Descript to BitterClip?
     a: Your recordings move; your timeline doesn't. Descript project files don't transfer, so you bring the original media — and from there every clip you make remembers where it came from, one click back to that spot in the full recording.
 sources:
@@ -222,7 +222,7 @@ The difference you feel daily is how much of the editor an assistant can reach. 
 
 Since September 2025, Descript's plans count media minutes plus AI credits, and by [Descript's own metering docs](https://help.descript.com/billing-payments-plans/track-and-understand-your-media-minutes-and-ai-credits), unused minutes and credits expire at month end.
 
-BitterClip's paid plans include hours of footage and AI agent use: Creator is $24/month with 10 hours and $10; Producer is $99/month with 40 hours, $40, and priority rendering. Changing a cut by hand costs nothing extra. When the first pass is wrong, you say what's wrong and that cut changes, and a review link plays the exact version you sent, never a later one, for up to two weeks.
+BitterClip's paid plans include hours of footage and AI agent use: Creator is $24/month with 10 hours and $10; Producer is $99/month with 50 hours, $40, and priority rendering. Changing a cut by hand costs nothing extra. When the first pass is wrong, you say what's wrong and that cut changes, and a review link plays the exact version you sent, never a later one, for up to two weeks.
 
 ## Finding the moments
 

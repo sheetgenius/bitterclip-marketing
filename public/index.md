@@ -89,7 +89,7 @@ and existing work remain available.
 
 - Creator — $24/month. 10 source-footage hours per billing period, $10 of
   included agent work, clean exports, and files up to 4 GB.
-- Producer — $99/month. 40 source-footage hours per billing period, $40 of
+- Producer — $99/month. 50 source-footage hours per billing period, $40 of
   included agent work, clean exports, files up to 20 GB, and priority
   rendering.
 

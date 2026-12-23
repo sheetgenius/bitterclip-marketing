@@ -109,7 +109,7 @@ rows:
   - axis: What a month costs
     bitterclip:
       lead: $1 for 7 days, then $24/month.
-      detail: Creator includes 10 hours of footage and $10 of AI agent use; Producer, 40 hours and $40.
+      detail: Creator includes 10 hours of footage and $10 of AI agent use; Producer, 50 hours and $40.
     competitor:
       lead: A free plan, then $29.
       detail: The free plan gives 60 upload-minutes a month at 720p with a watermark; Creator is $29 for 600.

@@ -163,7 +163,7 @@ faq:
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Klap's docs describe no recorder; it works from links and files you give it."
   - q: Which is cheaper, BitterClip or Klap?
-    a: "They charge for different things. BitterClip Creator is $1 for 7 days, then $24/month (card required, cancel anytime), and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 40 hours of footage, $40 of AI agent use, and priority rendering. Klap Basic is $29/month, or $14/month billed yearly, and includes 300 upload minutes a month; the larger plans are $79 and $189 monthly for 900 and 2,700 upload minutes."
+    a: "They charge for different things. BitterClip Creator is $1 for 7 days, then $24/month (card required, cancel anytime), and includes 10 hours of footage and $10 of AI agent use a month. Producer is $99/month with 50 hours of footage, $40 of AI agent use, and priority rendering. Klap Basic is $29/month, or $14/month billed yearly, and includes 300 upload minutes a month; the larger plans are $79 and $189 monthly for 900 and 2,700 upload minutes."
 sources:
   - label: Klap homepage
     url: https://klap.app/
