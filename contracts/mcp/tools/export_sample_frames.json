@@ -1,7 +1,7 @@
 {
   "name": "export_sample_frames",
   "title": "Sample pixels from an exact retained Export",
-  "description": "Pure-read pixel inspection of one exact retained Export MP4, current or earlier, including burned overlays and captions. Pictures come back as JPEG image content blocks (type \"image\") beside the text; a ChatGPT code tool script finds them as the type \"image\" entries of result.content_items, and result.content is the text alone. Requires the exact export_id, expected_render_generation, and expected_render_plan_hash from current or recorded render_status plus 1–4 finite nonnegative Export-timeline seconds. Each requested time selects the decoded video frame whose display interval includes its start and excludes its end. The video track ends when its last frame stops displaying, even when audio continues. A request past the Export duration returns time_out_of_range. Within that duration, a request at the video end or in a gap returns frame_extraction_failed with the requested time and the measured frame_interval when available. This read may use an internal signed URL. It returns no URLs and does not settle status, publish, bill, render or edit. Exact retained Export frames establish only the content of each sampled still, including burned overlays and captions at that instant. A sampled still shows only literal visible content at that sampled instant; a visible anomaly in it is a candidate for further review. A still alone does not establish an objective Export or renderer defect, its cause, a violated invariant, or overall quality. Those conclusions require independently bound temporal or implementation evidence, or human review. Program structure, sampled still pixels, decoded temporal artifact evidence, implementation evidence, and human judgment are distinct evidence classes. Not observable from isolated stills: motion, transition smoothness, cut abruptness or naturalness, caption synchronization or correctness across time, audio, overall taste, and human acceptance. A still inspection pass is one bounded 1–4-frame board; identical or subset points in the same user turn repeat evidence already held, and at most one explicitly novel follow-up adds new evidence. For a short multi-cut Export, retained inspection includes the opening picture, the near-EOF final picture, and both sides of every Junction. When four frames cannot cover that set, use the allowed novel follow-up and report any remaining gaps. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect sampled frames and the matching transcript around each Junction. A seam-only board leaves endpoint inspection incomplete and cannot support a quality-ready or finished claim. Render-ready remains lifecycle state. Tool-use-only custody; no capability URLs. render_status observes no pixels.",
+  "description": "Checks the picture and the sound of one exact retained Export MP4, current or earlier, or takes single stills from it. Leave out times to judge it the way an editor does before you call it finished: the answer first says what stands out, by second. Measured in the file: a word cut short, a picture that jerks, shows double or flashes up beside a cut, a voice or a background that jumps in level, missing sound, sound at the end where no word is planned. From the plan: a caption or title gone before it can be read. Then it asks about what may be meant: a picture that stops, a black stretch, footage that plays again, words said twice, a word that may not be whole. A question is not a fault: look at that second before you change anything. Then come every cut with what sounds at it, the planned words, and one picture per row of time with frames, loudness and cuts, words and captions. One answer covers at most 60 s: ask for the rest of a longer Export with window before you call it checked. A short window shows more frames of it. Nothing standing out is not an approval: the answer ends with what it cannot judge. Sound is measured, and nobody listens to it: tell a person what was measured, never that you heard it. Pictures come back as JPEG image content blocks (type \"image\") beside the text; a ChatGPT code tool script finds them as the type \"image\" entries of result.content_items, and result.content is the text alone. Requires the exact export_id, expected_render_generation, and expected_render_plan_hash from current or recorded render_status. Give times, 1–4 finite nonnegative Export-timeline seconds, for exact stills instead, burned overlays and captions included. Each requested time selects the decoded video frame whose display interval includes its start and excludes its end. The video track ends when its last frame stops displaying, even when audio continues. A request past the Export duration returns time_out_of_range. Within that duration, a request at the video end or in a gap returns frame_extraction_failed with the requested time and the measured frame_interval when available. This read may use an internal signed URL. It returns no URLs and does not settle status, publish, bill, render or edit. Exact retained Export frames establish only the content of each sampled still, including burned overlays and captions at that instant. A sampled still shows only literal visible content at that sampled instant; a visible anomaly in it is a candidate for further review. A still alone does not establish an objective Export or renderer defect, its cause, a violated invariant, or overall quality. Those conclusions require independently bound temporal or implementation evidence, or human review. Program structure, sampled still pixels, decoded temporal artifact evidence, implementation evidence, and human judgment are distinct evidence classes. Not observable from isolated stills: motion, transition smoothness, cut abruptness or naturalness, caption synchronization or correctness across time, audio, overall taste, and human acceptance. So stills cannot support a quality-ready or finished claim: for that, leave out times and check the whole Export. Render-ready remains lifecycle state. Tool-use-only custody; no capability URLs. render_status observes no pixels.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -21,20 +21,29 @@
       },
       "times": {
         "type": "array",
-        "description": "Explicit Export-timeline seconds to sample from the finished MP4. A still inspection pass is one bounded 1–4-frame board; identical or subset points in the same user turn repeat evidence already held. One through four finite nonnegative values only. At most one explicitly novel follow-up adds new evidence.",
+        "description": "Only for single stills; leave out to check a whole stretch, picture and sound. Explicit Export-timeline seconds to sample from the finished MP4. One through four finite nonnegative values only.",
         "items": {
           "type": "number",
           "minimum": 0
         },
         "minItems": 1,
         "maxItems": 4
+      },
+      "window": {
+        "type": "array",
+        "description": "[start, end] in Export seconds, 0.5 to 60 s long: check this stretch only. The shorter it is, the more frames of it you see. Not together with times.",
+        "items": {
+          "type": "number",
+          "minimum": 0
+        },
+        "minItems": 2,
+        "maxItems": 2
       }
     },
     "required": [
       "export_id",
       "expected_render_generation",
-      "expected_render_plan_hash",
-      "times"
+      "expected_render_plan_hash"
     ],
     "additionalProperties": false
   },
@@ -49,7 +58,8 @@
     "frame_extraction_failed",
     "frame_extraction_containment_unknown",
     "frame_sample_cleanup_failed",
-    "payload_budget_exceeded"
+    "payload_budget_exceeded",
+    "export_still_measuring"
   ],
   "examples": [
     {
@@ -107,7 +117,7 @@
       },
       "limitations": {
         "type": "string",
-        "description": "Exact retained Export frames establish only the content of each sampled still, including burned overlays and captions at that instant. A sampled still shows only literal visible content at that sampled instant; a visible anomaly in it is a candidate for further review. A still alone does not establish an objective Export or renderer defect, its cause, a violated invariant, or overall quality. Those conclusions require independently bound temporal or implementation evidence, or human review. Program structure, sampled still pixels, decoded temporal artifact evidence, implementation evidence, and human judgment are distinct evidence classes. Not observable from isolated stills: motion, transition smoothness, cut abruptness or naturalness, caption synchronization or correctness across time, audio, overall taste, and human acceptance. A still inspection pass is one bounded 1–4-frame board; identical or subset points in the same user turn repeat evidence already held, and at most one explicitly novel follow-up adds new evidence. For a short multi-cut Export, retained inspection includes the opening picture, the near-EOF final picture, and both sides of every Junction. When four frames cannot cover that set, use the allowed novel follow-up and report any remaining gaps. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect sampled frames and the matching transcript around each Junction. A seam-only board leaves endpoint inspection incomplete and cannot support a quality-ready or finished claim. Render-ready remains lifecycle state. Tool-use-only custody; no capability URLs."
+        "description": "Exact retained Export frames establish only the content of each sampled still, including burned overlays and captions at that instant. A sampled still shows only literal visible content at that sampled instant; a visible anomaly in it is a candidate for further review. A still alone does not establish an objective Export or renderer defect, its cause, a violated invariant, or overall quality. Those conclusions require independently bound temporal or implementation evidence, or human review. Program structure, sampled still pixels, decoded temporal artifact evidence, implementation evidence, and human judgment are distinct evidence classes. Not observable from isolated stills: motion, transition smoothness, cut abruptness or naturalness, caption synchronization or correctness across time, audio, overall taste, and human acceptance. So stills cannot support a quality-ready or finished claim: for that, leave out times and check the whole Export. Render-ready remains lifecycle state. Tool-use-only custody; no capability URLs."
       },
       "frames": {
         "type": "array",
@@ -157,6 +167,10 @@
             "presented_timecode"
           ]
         }
+      },
+      "report": {
+        "type": "string",
+        "description": "Without times: what is in the file beside what the Episode planned, with the time of everything it names. The adjacent image blocks show the same stretch, one per row of time."
       }
     },
     "required": [

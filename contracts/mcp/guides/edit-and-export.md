@@ -11,8 +11,11 @@ Use `render_create` for the exact target and revision. It can reuse a current re
 Check readiness with `render_status`. Keep the edit, render request and exact Export IDs distinct.
 
 A ready graph Export carries no dialogue-seam evidence. Recorded reads report delivery only.
-Missing means unknown. Inspect the cut yourself. Read the matching transcript around each Junction
-and use `export_sample_frames` on both sides with the exact Export identity and returned media times.
-Use playback to judge sound. Report any cuts or audio you could not check.
+Missing means unknown. Once the Export is ready, check it yourself: call `export_sample_frames`
+with the exact Export identity and no `times`. One answer covers up to 60 s: it names what stands out
+by second, asks about what may be meant, says what sounds at every cut and shows the film in rows of
+pictures. A question is not a fault, so look at that second before you change anything. Ask for the rest
+of a longer film with `window`, and look again with a short one where something is still unclear. Sound is
+measured there, not heard: never say you listened, and report any cuts or audio you could not check.
 
 In both current and recorded reads, a failed or refused Export can include `cause.code` and `cause.family`. For example, `render_graph_deadline` belongs to `timed_out`. Cancellations and pending retries have no cause. To check an earlier Export request, use `read_scope` set to `recorded` with its original target, revision and `render_request_id`.

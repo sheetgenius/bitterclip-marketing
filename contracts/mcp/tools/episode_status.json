@@ -1,7 +1,7 @@
 {
   "name": "episode_status",
   "title": "Check an episode's render status (and get the file)",
-  "description": "Reports the render status of an episode (composition) after episode_render: the episode-vocabulary materialize poll. Returns the render lifecycle state (status: draft | queued | rendering | ready | failed), the media sub-status (ready | stale | missing), and progress. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect the cut yourself. Check sampled frames and the matching transcript around each Junction. Use playback to judge sound. Readiness says nothing about listening quality or taste. When present, picture_program_render_receipt describes the Picture Program the renderer used, including layouts and maximum enabled slots. It does not assess framing. When available, download_url gives the private current Download. playback_url is embedded-app media plumbing, not user-facing delivery. The bounded wait itself is read-only and incurs no render charge. Status may refresh verified render-dependency cache stamps, but creates no Compositions or exact Exports. Imported playback can be ready while the Composition is draft, with no render-plan hash, exact Export, or render evidence.",
+  "description": "Reports the render status of an episode (composition) after episode_render: the episode-vocabulary materialize poll. Returns the render lifecycle state (status: draft | queued | rendering | ready | failed), the media sub-status (ready | stale | missing), and progress. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect the cut yourself: once the Export is ready, call export_sample_frames without times to check its picture and sound. Readiness says nothing about listening quality or taste. When present, picture_program_render_receipt describes the Picture Program the renderer used, including layouts and maximum enabled slots. It does not assess framing. When available, download_url gives the private current Download. playback_url is embedded-app media plumbing, not user-facing delivery. The bounded wait itself is read-only and incurs no render charge. Status may refresh verified render-dependency cache stamps, but creates no Compositions or exact Exports. Imported playback can be ready while the Composition is draft, with no render-plan hash, exact Export, or render evidence.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -195,7 +195,7 @@
       },
       "dialogue_seam_review": {
         "type": "object",
-        "description": "Legacy artifacts only. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect the cut yourself using sampled frames and the matching transcript around each Junction. For a stored review, check status, analysis_stage and measured_count. Premaster audio precedes mastering and encoding. Only measured Junctions have results. Picture gaps compare source times."
+        "description": "Legacy artifacts only. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect the cut yourself with export_sample_frames. For a stored review, check status, analysis_stage and measured_count. Premaster audio precedes mastering and encoding. Only measured Junctions have results. Picture gaps compare source times."
       },
       "picture_program_render_receipt": {
         "type": "object",
