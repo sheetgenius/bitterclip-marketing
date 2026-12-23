@@ -24,8 +24,9 @@
   "errors": [
     "project_not_found",
     "composition_not_found",
-    "episode_changed_during_read",
-    "invalid_input"
+    "invalid_input",
+    "capture_session_not_ready",
+    "studio_partial_settlement_acknowledgement_required"
   ],
   "examples": [],
   "output_schema": {

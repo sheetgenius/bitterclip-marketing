@@ -62,7 +62,8 @@
     "composition_not_found",
     "invalid_input",
     "stale_composition_revision",
-    "episode_changed_during_read"
+    "capture_session_not_ready",
+    "studio_partial_settlement_acknowledgement_required"
   ],
   "examples": [],
   "output_schema": {

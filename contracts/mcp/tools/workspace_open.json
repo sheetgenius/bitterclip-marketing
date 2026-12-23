@@ -59,9 +59,10 @@
     "composition_not_found",
     "recording_not_found",
     "stale_composition_revision",
-    "episode_changed_during_read",
     "invalid_time_range",
-    "invalid_input"
+    "invalid_input",
+    "capture_session_not_ready",
+    "studio_partial_settlement_acknowledgement_required"
   ],
   "examples": [],
   "output_schema": {

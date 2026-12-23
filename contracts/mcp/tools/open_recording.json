@@ -1,7 +1,7 @@
 {
   "name": "open_recording",
   "title": "Open a recording for editing",
-  "description": "Use this when the user wants to open, edit, trim, or pick a clip from a specific recording. Opens the recording as an episode (a composition-of-one) in the composite TRANSCRIPT editor — the full transcript (speaker lanes + waveform), where the user selects/trims a range and renders. Recommended selections are candidates from episode_read whose boundaries episode_zoom has checked. start_line/end_line or start_word_id/end_word_id with transcript_fingerprint identify the semantic moment; explicit start_seconds/end_seconds set the actual media boundaries where audio valleys, silence, visual resting points, scene changes, visible payoff, or trailing breath make a better cut than the exact word edge. The server creates suggested Moments shown on the transcript for review, trimming, save/dismiss, and export.",
+  "description": "Use this when the user wants to open, edit, trim, or pick a clip from a specific recording. Reopens the recording's existing Episode (preserving its occurrences), or seeds a new Episode of the recording as one occurrence when none exists yet, in the composite TRANSCRIPT editor — the full transcript (speaker lanes + waveform), where the user selects/trims a range and renders. Recommended selections are candidates from episode_read whose boundaries episode_zoom has checked. start_line/end_line or start_word_id/end_word_id with transcript_fingerprint identify the semantic moment; explicit start_seconds/end_seconds set the actual media boundaries where audio valleys, silence, visual resting points, scene changes, visible payoff, or trailing breath make a better cut than the exact word edge. The server creates suggested Moments shown on the transcript for review, trimming, save/dismiss, and export.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -70,8 +70,8 @@
   },
   "errors": [
     "recording_not_found",
-    "episode_changed_during_read",
-    "invalid_input"
+    "invalid_input",
+    "capture_session_not_ready"
   ],
   "examples": [],
   "output_schema": {
@@ -85,7 +85,7 @@
       },
       "composition": {
         "type": "object",
-        "description": "Seeded composition-of-one (the recording as one segment) the transcript editor opens on."
+        "description": "Reference to the Recording's Episode (its existing Episode with any edits preserved, or a newly seeded Episode of the Recording as one occurrence when none exists yet) that the transcript editor opens on."
       },
       "workspace_navigation": {
         "type": "object",
