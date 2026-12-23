@@ -1,7 +1,7 @@
 {
   "name": "episode_sample_frames",
   "title": "Sample video frames from an episode",
-  "description": "Samples up to 4 explicit episode-time points, or up to 8 deterministic frames inside one <=30s EPISODE region (longer spans: multiple windows) — pixel evidence for visual inspection (form, framing, screens, gestures, reveals). Inline results return pictures as JPEG image content blocks (type \"image\") beside the text (delivery:\"links\" or an over-budget automatic sample omits them); a host that runs the call from a script finds them as the type \"image\" entries of result.content_items, and result.content is the text alone. projection:\"program\", presentation:\"canvas\" samples the picture the current edit will show; the default original/source sample shows only the base Recording before canvas framing and may differ from the committed camera. A treatment self-check omits times/region/count and sets projection:\"program\", presentation:\"canvas\", delivery:\"inline\". treatment_preview:{type:\"speaker_title\",speaker_title_id} chooses one fully settled title frame. treatment_preview:{type:\"caption_treatment\",occurrence_ids:[...]} chooses one calm cue frame or up to three successive timed active-word frames, using the same frozen caption cue model and caption engine settings as Export. Treatment pixels include the Program canvas, the named treatment, and the other committed text layer visible at the sampled instant, so speaker-title/subtitle collisions can be judged directly; other overlays, transition motion, and audio are explicitly omitted. For synchronized multi-camera review, camera_refs takes 2–3 exact camera handles from episode_read (original for the base picture): BitterClip samples every camera at every supplied time, up to 8 total cells, and with delivery omitted returns one contact sheet ordered as times in rows and camera_refs in columns. High detail is available for a finalist. Each call takes at most 4 explicit times, so widely separated evidence spans several bounded, retryable calls. presentation:\"source\" (default) returns the selected source picture before Episode canvas framing. Without treatment_preview, Program canvas pixels are before captions and overlays. Canvas presentation applies only to projection:\"program\" samples. Every result publishes public, unguessable frame artifact URLs plus a shareable gallery_url. With delivery omitted, ordinary frames arrive as adjacent JPEG image blocks when their extracted bytes fit the aggregate inline budget; otherwise BitterClip returns linked delivery from the same sampled artifacts. camera_refs returns one bounded comparison sheet. Explicit delivery:\"inline\" or delivery:\"links\" overrides automatic choice. Video samples use the decoded frame displaying at the selected time. Frame intervals include their start and exclude their end. When no requested time can be sampled because the media it hits is still being made, the call answers episode_media_preparing, which keeps the sample arguments for a retry after retry_after_seconds. A failed input among them answers episode_media_failed first, naming its occurrence, the cause and any repair available. Captions and source/Program camera provenance remain inline in either mode. Times are EPISODE time; optional angle_id and camera_refs entries are handles received from episode_read/episode_zoom, not raw source ids. A projection:\"original\", presentation:\"source\" sample can include signed boundary_evidence, which a structural edit accepts when audio evidence is unavailable. Program, angle, comparison, and treatment samples are previews and include none. Transcript understanding is episode_read. BitterClip samples pixels; it does not interpret them. At a placed photo's moment the frame is the photo's own stored image, as uploaded, with frames[].photo describing how it plays there (settings, canvas, fit, crop, the camera window at that time); exact rendered frames of placed photos come from export_sample_frames on a rendered Export.",
+  "description": "Samples up to 4 explicit episode-time points, or up to 8 deterministic frames inside one <=30s EPISODE region (longer spans: multiple windows) — pixel evidence for visual inspection (form, framing, screens, gestures, reveals). For inspection only use find_shot_changes:[12.3,46.8] with up to four rough Episode times. It gives inline picture pairs and possible changes or exact times to try, no edit evidence or gallery. Inspect them, then use ordinary times with projection:\"original\" for edit evidence. Inline results return pictures as JPEG image content blocks (type \"image\") beside the text (delivery:\"links\" or an over-budget automatic sample omits them); a host that runs the call from a script finds them as the type \"image\" entries of result.content_items, and result.content is the text alone. projection:\"program\", presentation:\"canvas\" samples the picture the current edit will show; the default original/source sample shows only the base Recording before canvas framing and may differ from the committed camera. A treatment self-check omits times/region/count and sets projection:\"program\", presentation:\"canvas\", delivery:\"inline\". treatment_preview:{type:\"speaker_title\",speaker_title_id} chooses one fully settled title frame. treatment_preview:{type:\"caption_treatment\",occurrence_ids:[...]} chooses one calm cue frame or up to three successive timed active-word frames, using the same frozen caption cue model and caption engine settings as Export. Treatment pixels include the Program canvas, the named treatment, and the other committed text layer visible at the sampled instant, so speaker-title/subtitle collisions can be judged directly; other overlays, transition motion, and audio are explicitly omitted. For synchronized multi-camera review, camera_refs takes 2–3 exact camera handles from episode_read (original for the base picture): BitterClip samples every camera at every supplied time, up to 8 total cells, and with delivery omitted returns one contact sheet ordered as times in rows and camera_refs in columns. High detail is available for a finalist. Each call takes at most 4 explicit times, so widely separated evidence spans several bounded, retryable calls. presentation:\"source\" (default) returns the selected source picture before Episode canvas framing. Without treatment_preview, Program canvas pixels are before captions and overlays. Canvas presentation applies only to projection:\"program\" samples. Except for find_shot_changes, every result with pictures publishes public, unguessable frame artifact URLs plus a shareable gallery_url. With delivery omitted, ordinary frames arrive as adjacent JPEG image blocks when their extracted bytes fit the aggregate inline budget; otherwise BitterClip returns linked delivery from the same sampled artifacts. camera_refs returns one bounded comparison sheet. Explicit delivery:\"inline\" or delivery:\"links\" overrides automatic choice. Video samples use the decoded frame displaying at the selected time. Frame intervals include their start and exclude their end. When no requested time can be sampled because the media it hits is still being made, the call answers episode_media_preparing, which keeps the sample arguments for a retry after retry_after_seconds. A failed input among them answers episode_media_failed first. Ordinary sampling names the occurrence, cause and available repair. Captions and source/Program camera provenance remain inline in either mode. Times are EPISODE time; optional angle_id and camera_refs entries are handles received from episode_read/episode_zoom, not raw source ids. An ordinary projection:\"original\", presentation:\"source\" sample can include signed boundary_evidence, which a structural edit accepts when audio evidence is unavailable. Program, angle, comparison, and treatment samples are previews and include none. Transcript understanding is episode_read. BitterClip samples pixels; it does not interpret them. At a placed photo's moment the frame is the photo's own stored image, as uploaded, with frames[].photo describing how it plays there (settings, canvas, fit, crop, the camera window at that time); exact rendered frames of placed photos come from export_sample_frames on a rendered Export.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -16,6 +16,16 @@
       "times": {
         "type": "array",
         "description": "Explicit EPISODE-time seconds to sample, for moments already known. Accepts either times or region, not both. Maximum 4 per call.",
+        "items": {
+          "type": "number",
+          "minimum": 0
+        },
+        "minItems": 1,
+        "maxItems": 4
+      },
+      "find_shot_changes": {
+        "type": "array",
+        "description": "One to four rough Episode times on the original picture. Use alone with inline delivery. Inspect possible changes strictly within ±1 s in one visible occurrence. Camera motion and exposure can look like cuts. Each row offers ordinary times to inspect. No point or write authority. At most 512 measured frames in 2.4 s including context. Seek preroll limited to 10 s and 512 video packets.",
         "items": {
           "type": "number",
           "minimum": 0
@@ -53,7 +63,7 @@
           "inline",
           "links"
         ],
-        "description": "Optional explicit delivery override. When omitted, extracted JPEGs resolve to inline when their aggregate bytes fit the model-content budget and to links otherwise. inline returns adjacent JPEG image blocks plus URLs; links omits only the JPEG blocks while retaining inline captions, camera provenance, and public gallery/frame URLs."
+        "description": "For find_shot_changes omit this or use inline. Only inspection pictures that fit are returned. For ordinary samples, when omitted, extracted JPEGs resolve to inline when their aggregate bytes fit the model-content budget and to links otherwise. inline returns adjacent JPEG image blocks plus URLs; links omits only the JPEG blocks while retaining inline captions, camera provenance, and public gallery/frame URLs."
       },
       "purpose": {
         "type": "string",
@@ -172,8 +182,17 @@
               }
             ],
             "not": {
-              "required": [
-                "treatment_preview"
+              "anyOf": [
+                {
+                  "required": [
+                    "treatment_preview"
+                  ]
+                },
+                {
+                  "required": [
+                    "find_shot_changes"
+                  ]
+                }
               ]
             }
           },
@@ -196,6 +215,67 @@
                 {
                   "required": [
                     "count"
+                  ]
+                },
+                {
+                  "required": [
+                    "find_shot_changes"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "required": [
+              "find_shot_changes"
+            ],
+            "properties": {
+              "projection": {
+                "enum": [
+                  "original"
+                ]
+              },
+              "presentation": {
+                "enum": [
+                  "source"
+                ]
+              },
+              "delivery": {
+                "enum": [
+                  "inline"
+                ]
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "times"
+                  ]
+                },
+                {
+                  "required": [
+                    "region"
+                  ]
+                },
+                {
+                  "required": [
+                    "count"
+                  ]
+                },
+                {
+                  "required": [
+                    "angle_id"
+                  ]
+                },
+                {
+                  "required": [
+                    "camera_refs"
+                  ]
+                },
+                {
+                  "required": [
+                    "treatment_preview"
                   ]
                 }
               ]
@@ -344,6 +424,17 @@
     "caption_treatment_no_representative_frame"
   ],
   "examples": [
+    {
+      "label": "Inspect possible changes, then request exact frames separately",
+      "input": {
+        "episode_id": "comp_...",
+        "projection": "original",
+        "find_shot_changes": [
+          12.3,
+          46.8
+        ]
+      }
+    },
     {
       "label": "Survey a visual action",
       "input": {
@@ -530,7 +621,7 @@
       },
       "sampled_pixel_change": {
         "type": "object",
-        "description": "Bounded mean-absolute channel difference between consecutive successful sampled stills in chronological Episode time on the same camera, compared on a 64×64 sRGB 3-band raster. Returned artifact dimensions stay native. This is a measurement at sampled instants only: it does not observe anything between samples and is not a motion, duration, payoff, quality, or taste claim. Camera comparison is unavailable rather than cross-camera compared. Decode failure is typed unavailable without fabricating a zero.",
+        "description": "Bounded mean-absolute channel difference between consecutive successful sampled stills in chronological Episode time on the same camera, compared on a 64×64 sRGB 3-band raster. Returned artifact dimensions stay native. This is a measurement at sampled instants only: it does not observe anything between samples and is not a motion, duration, payoff, quality, or taste claim. Camera comparison is unavailable rather than cross-camera compared. Decode failure is typed unavailable without fabricating a zero. With find_shot_changes, comparisons stay within each returned pair in request order.",
         "properties": {
           "status": {
             "type": "string",
@@ -657,7 +748,8 @@
         "type": "string",
         "enum": [
           "times",
-          "region"
+          "region",
+          "shot_changes"
         ],
         "description": "Sampling mode used by the server."
       },
@@ -1005,6 +1097,15 @@
             },
             "inspection_token": {
               "type": "string"
+            },
+            "levels_dbfs": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Original sound levels before and after this single cut, when measured."
             }
           },
           "required": [
@@ -1027,7 +1128,7 @@
       },
       "frames": {
         "type": "array",
-        "description": "Sampled frames with exact episode/source/Program-camera provenance and public image URLs. Adjacent MCP image blocks are present only when resolved delivery is inline.",
+        "description": "For shot_changes, one display start per inline JPEG in 1-based order. Other modes return ordinary frame metadata.",
         "items": {
           "type": "object",
           "properties": {
@@ -1384,37 +1485,7 @@
               ],
               "description": "source_native is a full source extraction; canvas_native is a full target-canvas presentation; display_fallback reuses the bounded display rendition."
             }
-          },
-          "required": [
-            "frame_id",
-            "sample_id",
-            "file_name",
-            "caption",
-            "episode_seconds",
-            "source_seconds",
-            "recording_id",
-            "source_id",
-            "revision",
-            "occurrence_id",
-            "segment_index",
-            "projection",
-            "presentation",
-            "sampled_camera_ref",
-            "program_context_status",
-            "program_camera_ref",
-            "program_basis",
-            "program_recording_id",
-            "program_source_id",
-            "program_source_seconds",
-            "width",
-            "height",
-            "mime_type",
-            "image_sha256",
-            "image_url",
-            "thumbnail_url",
-            "download_url",
-            "open_url"
-          ]
+          }
         }
       },
       "errors": {
@@ -1441,24 +1512,453 @@
             "message"
           ]
         }
+      },
+      "shot_changes": {
+        "type": "array",
+        "description": "Inspection only, in request order. Up to four pairs plus unanswered windows. An unclear window supplies exact times to try.",
+        "minItems": 1,
+        "maxItems": 7,
+        "uniqueItems": true,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "request_number",
+            "near_seconds",
+            "status",
+            "reason",
+            "times"
+          ],
+          "properties": {
+            "request_number": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4,
+              "description": "1-based input position. Rival changes from the same window share this number."
+            },
+            "near_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "candidate",
+                "ambiguous",
+                "unclear"
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "times": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": 0
+              },
+              "minItems": 1,
+              "maxItems": 4,
+              "description": "Suggested times for an independent ordinary Episode sample."
+            },
+            "episode_seconds": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Measured start of the new display interval on the Episode clock. This may fall between milliseconds."
+            },
+            "frame_numbers": {
+              "type": "array",
+              "enum": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  7,
+                  8
+                ]
+              ],
+              "description": "Indices of the two adjacent inline pictures in frames. Each pair occurs once."
+            }
+          },
+          "oneOf": [
+            {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "candidate",
+                    "ambiguous"
+                  ]
+                },
+                "times": {
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              },
+              "required": [
+                "episode_seconds",
+                "frame_numbers"
+              ]
+            },
+            {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "unclear"
+                  ]
+                }
+              },
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "episode_seconds"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "frame_numbers"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
       }
     },
     "required": [
-      "episode_id",
-      "sample_id",
-      "gallery_url",
       "mode",
-      "projection",
-      "presentation",
-      "revision",
-      "program_digest",
-      "render_plan_hash",
-      "duration_seconds",
-      "detail",
       "frames",
-      "errors",
       "sampled_pixel_change"
     ],
-    "additionalProperties": false
+    "additionalProperties": false,
+    "oneOf": [
+      {
+        "required": [
+          "episode_id",
+          "sample_id",
+          "gallery_url",
+          "mode",
+          "projection",
+          "presentation",
+          "revision",
+          "program_digest",
+          "render_plan_hash",
+          "duration_seconds",
+          "detail",
+          "frames",
+          "errors",
+          "sampled_pixel_change"
+        ],
+        "properties": {
+          "mode": {
+            "enum": [
+              "times",
+              "region"
+            ]
+          },
+          "frames": {
+            "items": {
+              "required": [
+                "frame_id",
+                "sample_id",
+                "file_name",
+                "caption",
+                "episode_seconds",
+                "source_seconds",
+                "recording_id",
+                "source_id",
+                "revision",
+                "occurrence_id",
+                "segment_index",
+                "projection",
+                "presentation",
+                "sampled_camera_ref",
+                "program_context_status",
+                "program_camera_ref",
+                "program_basis",
+                "program_recording_id",
+                "program_source_id",
+                "program_source_seconds",
+                "width",
+                "height",
+                "mime_type",
+                "image_sha256",
+                "image_url",
+                "thumbnail_url",
+                "download_url",
+                "open_url"
+              ]
+            }
+          }
+        },
+        "not": {
+          "required": [
+            "shot_changes"
+          ]
+        }
+      },
+      {
+        "required": [
+          "mode",
+          "shot_changes",
+          "frames"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "mode": {
+            "enum": [
+              "shot_changes"
+            ]
+          },
+          "frames": {
+            "items": {
+              "type": "object",
+              "properties": {
+                "display_seconds": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "display_seconds"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 8
+          },
+          "shot_changes": {},
+          "sampled_pixel_change": {}
+        },
+        "allOf": [
+          {
+            "oneOf": [
+              {
+                "properties": {
+                  "frames": {
+                    "minItems": 2
+                  },
+                  "shot_changes": {
+                    "not": {
+                      "items": {
+                        "not": {
+                          "required": [
+                            "frame_numbers"
+                          ],
+                          "properties": {
+                            "frame_numbers": {
+                              "const": [
+                                1,
+                                2
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "frames": {
+                    "maxItems": 0
+                  },
+                  "shot_changes": {
+                    "items": {
+                      "not": {
+                        "required": [
+                          "frame_numbers"
+                        ],
+                        "properties": {
+                          "frame_numbers": {
+                            "const": [
+                              1,
+                              2
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "properties": {
+                  "frames": {
+                    "minItems": 4
+                  },
+                  "shot_changes": {
+                    "not": {
+                      "items": {
+                        "not": {
+                          "required": [
+                            "frame_numbers"
+                          ],
+                          "properties": {
+                            "frame_numbers": {
+                              "const": [
+                                3,
+                                4
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "frames": {
+                    "maxItems": 2
+                  },
+                  "shot_changes": {
+                    "items": {
+                      "not": {
+                        "required": [
+                          "frame_numbers"
+                        ],
+                        "properties": {
+                          "frame_numbers": {
+                            "const": [
+                              3,
+                              4
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "properties": {
+                  "frames": {
+                    "minItems": 6
+                  },
+                  "shot_changes": {
+                    "not": {
+                      "items": {
+                        "not": {
+                          "required": [
+                            "frame_numbers"
+                          ],
+                          "properties": {
+                            "frame_numbers": {
+                              "const": [
+                                5,
+                                6
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "frames": {
+                    "maxItems": 4
+                  },
+                  "shot_changes": {
+                    "items": {
+                      "not": {
+                        "required": [
+                          "frame_numbers"
+                        ],
+                        "properties": {
+                          "frame_numbers": {
+                            "const": [
+                              5,
+                              6
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "properties": {
+                  "frames": {
+                    "minItems": 8
+                  },
+                  "shot_changes": {
+                    "not": {
+                      "items": {
+                        "not": {
+                          "required": [
+                            "frame_numbers"
+                          ],
+                          "properties": {
+                            "frame_numbers": {
+                              "const": [
+                                7,
+                                8
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "frames": {
+                    "maxItems": 6
+                  },
+                  "shot_changes": {
+                    "items": {
+                      "not": {
+                        "required": [
+                          "frame_numbers"
+                        ],
+                        "properties": {
+                          "frame_numbers": {
+                            "const": [
+                              7,
+                              8
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

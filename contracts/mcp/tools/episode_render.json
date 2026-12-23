@@ -1,7 +1,7 @@
 {
   "name": "episode_render",
   "title": "Render an episode to a downloadable file",
-  "description": "Renders a persisted episode (composition) into a downloadable MP4 — the materialize step after episode_create / episode_edit. Music authored by the development preview is refused before queueing or charging until music export ships. Otherwise this charges one export credit, queues the render asynchronously, and returns the render status. IDEMPOTENT: re-rendering an episode that is already rendered for its current revision (or already queued/rendering) is a NO-OP — it does NOT charge a second credit or re-queue (so a retry is safe). An episode that was edited since its last render (stale_media) renders again. After a \"queued\" status, episode_status with the same episode_id reports progress until \"ready\" and then returns separate playback and download capabilities. Optional title / aspect_ratio set them on this render. An Episode that uses an effect or look the released renderer can't draw yet, such as placed photos, is refused with effect_unavailable before anything is charged or queued; details.effects names each, and next_action either changes a look back to the plain fade or is retry_after_renderer_update.",
+  "description": "Requests an MP4 for a saved Episode. An unchanged current or in-flight render can be reused without another charge. Otherwise the request checks inputs and billing before queueing. Poll episode_status for progress and private delivery when available. Title renames the target. Changing aspect ratio can require a new render. When the selected renderer lacks an effect or look, effect_unavailable names the unsupported effects in details.effects before billing or queueing. Follow next_action for a possible fade edit or retry after a renderer update. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect the cut yourself. Check sampled frames and the matching transcript around each Junction. Use playback to judge sound.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -11,7 +11,7 @@
       },
       "title": {
         "type": "string",
-        "description": "Optional title to set on this render."
+        "description": "Optional new title for the Episode, including on reuse."
       },
       "aspect_ratio": {
         "type": "string",
@@ -38,7 +38,6 @@
     "music_asset_too_short",
     "music_trim_out_of_range",
     "music_fades_too_long",
-    "music_presentation_map_unsupported",
     "angle_interval_exceeds_recording",
     "effect_unavailable",
     "invalid_input",
@@ -157,11 +156,11 @@
       },
       "dialogue_seam_review": {
         "type": "object",
-        "description": "Exact-render, measurement-only evidence when this idempotent call reuses an already-current MP4."
+        "description": "Legacy artifacts only. A ready graph Export carries no dialogue-seam evidence. Missing means unknown. Inspect the cut yourself using sampled frames and the matching transcript around each Junction. For a stored review, check status, analysis_stage and measured_count. Premaster audio precedes mastering and encoding. Only measured Junctions have results. Picture gaps compare source times."
       },
       "picture_program_render_receipt": {
         "type": "object",
-        "description": "Bounded authoritative receipt when this idempotent call reuses an exact current MP4 with a simultaneous Picture Program."
+        "description": "On ready reuse only. Optional receipt for the current render’s Picture Program, with layout keys, interval count, maximum enabled slots and Program audio policy. It does not assess framing."
       },
       "error": {
         "type": [
