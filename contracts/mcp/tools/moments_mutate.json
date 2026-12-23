@@ -1,7 +1,7 @@
 {
   "name": "moments_mutate",
-  "title": "Save or point at a Moment",
-  "description": "One change to a Recording's Moments per call. pin puts a ring, arrow, spotlight or label on one exact thing at one second, such as the button they clicked. Find it with recording_sample_frames first. The answer is the marked picture and a close-up, not saved yet: look at both. If it's off, send a better box. If it's right, send the same request with its seen code to save it for everyone who can open the Recording. If several things match, send all their boxes and ask which is meant. create saves a Moment from seconds or transcript unit IDs, update_label renames it, adjust_range trims it, set_state keeps or dismisses it.",
+  "title": "Point at something or change a Moment",
+  "description": "Point at one exact thing in a Recording, such as the button they clicked, with a ring, arrow, spotlight or label. Find it with recording_sample_frames first. The answer is the marked picture, not saved yet, and says how to correct it or save it for everyone who can open the Recording. Also renames, trims, keeps or dismisses a Moment.",
   "input_schema": {
     "type": "object",
     "properties": {
@@ -9,214 +9,85 @@
         "type": "string"
       },
       "idempotency_key": {
-        "type": "string",
-        "description": "Yours, the same for a retry."
+        "type": "string"
       },
       "action": {
         "type": "object",
-        "description": "One of these.",
-        "oneOf": [
-          {
-            "type": "object",
-            "properties": {
-              "type": {
-                "type": "string",
-                "enum": [
-                  "pin"
-                ]
-              },
-              "moment_id": {
-                "type": "string",
-                "description": "The Moment it is on. For a new one, send start_seconds and end_seconds instead."
-              },
-              "start_seconds": {
-                "type": "number"
-              },
-              "end_seconds": {
-                "type": "number"
-              },
-              "at_seconds": {
-                "type": "number",
-                "description": "Second of the Recording."
-              },
-              "boxes": {
-                "type": "array",
-                "maxItems": 8,
-                "items": {
-                  "type": "array",
-                  "items": {
-                    "type": "number"
-                  },
-                  "minItems": 4,
-                  "maxItems": 4
-                },
-                "description": "[x, y, w, h]: the thing's middle, then its size, as shares of the picture from 0 to 1."
-              },
-              "name": {
-                "type": "string",
-                "description": "What it is, such as \"Submit button\"."
-              },
-              "look": {
-                "type": "string",
-                "enum": [
-                  "ring",
-                  "arrow",
-                  "spotlight",
-                  "label"
-                ]
-              },
-              "note": {
-                "type": "string"
-              },
-              "asked": {
-                "type": "string",
-                "description": "The question it answers."
-              },
-              "seen": {
-                "type": "string",
-                "description": "The code from the answer you looked at."
-              },
-              "pin_id": {
-                "type": "string",
-                "description": "A saved pin: alone to see it, or with what changes."
-              },
-              "remove": {
-                "type": "boolean"
-              }
-            },
-            "required": [
-              "type"
-            ],
-            "additionalProperties": false
+        "properties": {
+          "type": {
+            "type": "string",
+            "description": "pin, update_label, adjust_range or set_state."
           },
-          {
-            "type": "object",
-            "properties": {
-              "type": {
-                "type": "string",
-                "enum": [
-                  "create"
-                ]
-              },
-              "title": {
-                "type": "string"
-              },
-              "description": {
-                "type": "string"
-              },
-              "from_unit_id": {
-                "type": "string"
-              },
-              "to_unit_id": {
-                "type": "string"
-              },
-              "start_seconds": {
-                "type": "number"
-              },
-              "end_seconds": {
-                "type": "number"
-              },
-              "unit_ids": {
-                "type": "array",
-                "items": {
-                  "type": "string"
-                }
-              }
-            },
-            "required": [
-              "type",
-              "title"
-            ],
-            "additionalProperties": false
+          "moment_id": {
+            "type": "string",
+            "description": "Or start_seconds and end_seconds, to pin on a new one."
           },
-          {
-            "type": "object",
-            "properties": {
-              "type": {
-                "type": "string",
-                "enum": [
-                  "update_label"
-                ]
-              },
-              "moment_id": {
-                "type": "string"
-              },
-              "label": {
-                "type": "string"
-              },
-              "description": {
-                "type": "string"
+          "start_seconds": {
+            "type": "number"
+          },
+          "end_seconds": {
+            "type": "number"
+          },
+          "at_seconds": {
+            "type": "number"
+          },
+          "boxes": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
               }
             },
-            "required": [
-              "type",
-              "moment_id",
+            "description": "[x, y, w, h] each: the thing's middle, then its size, as shares of the picture from 0 to 1. Several only if you can't tell which is meant."
+          },
+          "name": {
+            "type": "string",
+            "description": "What it is."
+          },
+          "look": {
+            "type": "string",
+            "enum": [
+              "ring",
+              "arrow",
+              "spotlight",
               "label"
-            ],
-            "additionalProperties": false
+            ]
           },
-          {
-            "type": "object",
-            "properties": {
-              "type": {
-                "type": "string",
-                "enum": [
-                  "adjust_range"
-                ]
-              },
-              "moment_id": {
-                "type": "string"
-              },
-              "start_seconds": {
-                "type": "number"
-              },
-              "end_seconds": {
-                "type": "number"
-              }
-            },
-            "required": [
-              "type",
-              "moment_id",
-              "start_seconds",
-              "end_seconds"
-            ],
-            "additionalProperties": false
+          "note": {
+            "type": "string"
           },
-          {
-            "type": "object",
-            "properties": {
-              "type": {
-                "type": "string",
-                "enum": [
-                  "set_state"
-                ]
-              },
-              "moment_id": {
-                "type": "string"
-              },
-              "state": {
-                "type": "string",
-                "enum": [
-                  "saved",
-                  "discarded",
-                  "suggested"
-                ],
-                "description": "discarded hides it and can be undone."
-              },
-              "label": {
-                "type": "string"
-              },
-              "description": {
-                "type": "string"
-              }
-            },
-            "required": [
-              "type",
-              "moment_id",
-              "state"
-            ],
-            "additionalProperties": false
+          "asked": {
+            "type": "string",
+            "description": "The question it answers."
+          },
+          "seen": {
+            "type": "string"
+          },
+          "pin_id": {
+            "type": "string",
+            "description": "To see, correct or remove a saved pin."
+          },
+          "remove": {
+            "type": "boolean"
+          },
+          "label": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "saved",
+              "discarded",
+              "suggested"
+            ]
           }
+        },
+        "required": [
+          "type"
         ]
       }
     },
