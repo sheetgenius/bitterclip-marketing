@@ -1,26 +1,94 @@
 {
   "name": "moments_mutate",
-  "title": "Change a saved moment",
-  "description": "One moment change per call: create, update_label, adjust_range, or set_state. create saves a moment on the recording from an explicit time range or transcript unit IDs (transcript editor save). update_label renames a saved moment and optionally updates its description. adjust_range changes a moment's start/end seconds (selected-moment trim). set_state saves or dismisses a suggested moment, optionally applying reviewed title and description atomically; discarded moments remain recoverable. recording_id scopes the moment lane (a bare id resolves as a recording); every action requires a caller-stable idempotency key. The moments lane has no structural revision today — expected_revision is carried optionally so the lane converges on the standard mutation contract when revisions land.",
+  "title": "Save or point at a Moment",
+  "description": "One change to a Recording's Moments per call. pin puts a ring, arrow, spotlight or label on one exact thing at one second, such as the button they clicked. Find it with recording_sample_frames first. The answer is the marked picture and a close-up, not saved yet: look at both. If it's off, send a better box. If it's right, send the same request with its seen code to save it for everyone who can open the Recording. If several things match, send all their boxes and ask which is meant. create saves a Moment from seconds or transcript unit IDs, update_label renames it, adjust_range trims it, set_state keeps or dismisses it.",
   "input_schema": {
     "type": "object",
     "properties": {
       "recording_id": {
-        "type": "string",
-        "description": "Recording public ID that owns this moment lane. create requires it; moment-scoped actions carry it as scope."
-      },
-      "expected_revision": {
-        "type": "integer",
-        "description": "Optional: carried toward the standard mutation contract. The moments lane exposes no structural revision yet, so it is unused for now."
+        "type": "string"
       },
       "idempotency_key": {
         "type": "string",
-        "description": "Caller-stable retry key for this exact change."
+        "description": "Yours, the same for a retry."
       },
       "action": {
         "type": "object",
-        "description": "One moment action, in the canonical field names of its matching action shape.",
+        "description": "One of these.",
         "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "pin"
+                ]
+              },
+              "moment_id": {
+                "type": "string",
+                "description": "The Moment it is on. For a new one, send start_seconds and end_seconds instead."
+              },
+              "start_seconds": {
+                "type": "number"
+              },
+              "end_seconds": {
+                "type": "number"
+              },
+              "at_seconds": {
+                "type": "number",
+                "description": "Second of the Recording."
+              },
+              "boxes": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "description": "[x, y, w, h]: the thing's middle, then its size, as shares of the picture from 0 to 1."
+              },
+              "name": {
+                "type": "string",
+                "description": "What it is, such as \"Submit button\"."
+              },
+              "look": {
+                "type": "string",
+                "enum": [
+                  "ring",
+                  "arrow",
+                  "spotlight",
+                  "label"
+                ]
+              },
+              "note": {
+                "type": "string"
+              },
+              "asked": {
+                "type": "string",
+                "description": "The question it answers."
+              },
+              "seen": {
+                "type": "string",
+                "description": "The code from the answer you looked at."
+              },
+              "pin_id": {
+                "type": "string",
+                "description": "A saved pin: alone to see it, or with what changes."
+              },
+              "remove": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "type"
+            ],
+            "additionalProperties": false
+          },
           {
             "type": "object",
             "properties": {
@@ -71,15 +139,13 @@
                 ]
               },
               "moment_id": {
-                "type": "string",
-                "description": "Saved moment public ID."
+                "type": "string"
               },
               "label": {
                 "type": "string"
               },
               "description": {
-                "type": "string",
-                "description": "Optional moment description; persisted as the moment's rationale (the clip's description)."
+                "type": "string"
               }
             },
             "required": [
@@ -99,8 +165,7 @@
                 ]
               },
               "moment_id": {
-                "type": "string",
-                "description": "Saved moment public ID."
+                "type": "string"
               },
               "start_seconds": {
                 "type": "number"
@@ -127,8 +192,7 @@
                 ]
               },
               "moment_id": {
-                "type": "string",
-                "description": "Saved moment public ID."
+                "type": "string"
               },
               "state": {
                 "type": "string",
@@ -137,15 +201,13 @@
                   "discarded",
                   "suggested"
                 ],
-                "description": "Target state. saved=keep, discarded=hide (recoverable)."
+                "description": "discarded hides it and can be undone."
               },
               "label": {
-                "type": "string",
-                "description": "Optional reviewed title, applied atomically when state is saved."
+                "type": "string"
               },
               "description": {
-                "type": "string",
-                "description": "Optional reviewed description, applied atomically when state is saved."
+                "type": "string"
               }
             },
             "required": [
@@ -168,7 +230,13 @@
   "errors": [
     "moment_not_found",
     "recording_not_found",
-    "invalid_input"
+    "pin_not_found",
+    "invalid_input",
+    "time_out_of_range",
+    "pin_changed",
+    "idempotency_conflict",
+    "pointing_unavailable",
+    "pointing_failed"
   ],
   "examples": [],
   "output_schema": {
@@ -179,6 +247,44 @@
       },
       "moment_id": {
         "type": "string"
+      },
+      "recording_id": {
+        "type": "string"
+      },
+      "saved": {
+        "type": "boolean"
+      },
+      "removed": {
+        "type": "boolean"
+      },
+      "pin": {
+        "type": "object",
+        "description": "The saved pin: what it is on, where, by whom and why, and its revision."
+      },
+      "seen": {
+        "type": "string",
+        "description": "Send it with the same request to save what this answer shows."
+      },
+      "next": {
+        "type": "string"
+      },
+      "at_seconds": {
+        "type": "number"
+      },
+      "name": {
+        "type": "string"
+      },
+      "look": {
+        "type": "string"
+      },
+      "boxes": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
       }
     },
     "required": [],
