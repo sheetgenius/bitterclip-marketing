@@ -185,7 +185,7 @@ faq:
   - q: Can VEED edit a two-hour podcast?
     a: "It can hold one, but it is not built around one. VEED advises keeping a project under five gigabytes and around four to five hours, the browser recorder stops at 60 minutes on every plan, and Clips needs a source with between one minute and three hours of speech. BitterClip is built for sessions like this and treats the whole assembly (cut, cameras, captions, opener, vertical version) as one job."
   - q: Does BitterClip record, or do I have to bring footage?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. It doesn't record 4K."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. It doesn't record 4K."
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. VEED's docs describe no equivalent: someone can record into your workspace only as an invited collaborator with a VEED account, billed as a seat."
   - q: Does VEED have an API?
@@ -235,7 +235,7 @@ The trouble starts when your month is not three different jobs but the same job,
 
 ## What one bench looks like
 
-BitterClip records: every project has a browser recorder, and the take drops straight into your edit. Camera and mic from a laptop or phone, up to 1080p. For a conversation, open Studio on a paid plan: your guest joins from a link and each of you is recorded on your own track, so you cut between you afterward. On Producer there's a third way in: write a short brief, share one link, and up to 25 people record themselves on their own time, no account needed, each answer arriving as its own episode. Most weeks you bring the file anyway: phone, Zoom, Riverside, a camera.
+BitterClip records: every project has a browser recorder, and the take drops straight into your edit. Camera and mic from a laptop or phone, up to 1080p. For a conversation, open Studio (it's on both plans): your guest joins from a link and each of you is recorded on your own track, so you cut between you afterward. On Producer there's a third way in: write a short brief, share one link, and up to 25 people record themselves on their own time, no account needed, each answer arriving as its own episode. Most weeks you bring the file anyway: phone, Zoom, Riverside, a camera.
 
 Either way you get a transcript you edit like a document: delete the rambling sentence and a real cut happens in the video, landing on the word rather than near it, because cuts are timed to the audio itself.
 
@@ -245,4 +245,4 @@ VEED has real transcript editing too; Edit by Script is on every plan. What diff
 
 Your own ChatGPT, Claude or Codex can run the whole editing workbench. Ask from one of them, the editor, or the command line: tighten the intro, cut the tangent at 14:20. What comes back is a normal edit you can keep changing by hand. VEED is moving this way too: OpenEdit is agent-driven, and its MCP server generates avatar videos from Claude, but OpenEdit is a beta that runs on your own machine, on recent Apple Silicon Macs only.
 
-Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them. Producer is $99/month with 50 hours of footage, $40 of AI agent use, larger files, and priority rendering. If your week is many small video jobs, stay with VEED. If it is one recording that has to come out finished, bring one over.
+BitterClip Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them. Producer is $99/month with 50 hours of footage, $40 of AI agent use, larger files, and priority rendering. If your week is many small video jobs, stay with VEED. If it is one recording that has to come out finished, bring one over.

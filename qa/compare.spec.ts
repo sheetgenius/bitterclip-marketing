@@ -88,7 +88,7 @@ test.describe('head-to-head comparison pages', () => {
       const glance = page.getByRole('table', { name: /at a glance/ })
       await expect(glance).toContainText('Creator $24/month, includes live Studio')
       await expect(page.getByText('Month to month. Cancel anytime.', { exact: true })).toBeVisible()
-      await expect(page.locator('#pricing')).toContainText("There's no free plan and no trial: Creator is $24 from the first month.")
+      await expect(page.locator('#pricing')).toContainText("There's no free plan and no trial. Creator is $24 from the first month; cancel anytime.")
       await expect(page.getByText('Now I make the clips inside Claude')).toBeVisible()
       // Each cell names its product in real text, so flattened tables keep attribution.
       await expect(page.getByRole('table', { name: /at a glance/ }).locator('tbody td').first()).toContainText('BitterClip:')

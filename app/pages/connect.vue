@@ -199,11 +199,11 @@ useSeoMeta({
   ogTitle: 'Edit your videos from Claude or ChatGPT',
   ogDescription: 'Connect BitterClip once, then ask your assistant for clips from your recordings.',
   ogUrl: 'https://bitterclip.com/connect',
-  ogImage: 'https://bitterclip.com/images/bitterclip-og.png',
+  ogImage: 'https://bitterclip.com/images/bitterclip-og.png?v=20261223',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Edit your videos from Claude or ChatGPT',
   twitterDescription: 'Connect BitterClip once, then ask your assistant for clips from your recordings.',
-  twitterImage: 'https://bitterclip.com/images/bitterclip-og.png',
+  twitterImage: 'https://bitterclip.com/images/bitterclip-og.png?v=20261223',
 })
 
 useHead({

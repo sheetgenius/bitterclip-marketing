@@ -15,7 +15,7 @@ freePlan: "a capable editor"
 keyDifferences:
   - favors: bitterclip
     title: Record a guest on separate tracks
-    body: On paid plans, a guest joins from a link with no account, each of you is recorded on your own track, and the episode arrives transcribed. CapCut's recorders capture your own camera or screen; its docs describe no way to record a remote guest.
+    body: On both plans, a guest joins from a link with no account, each of you is recorded on your own track, and the episode arrives transcribed. CapCut's recorders capture your own camera or screen; its docs describe no way to record a remote guest.
   - favors: bitterclip
     title: Your own AI runs the whole editor
     body: "ChatGPT, Claude or Codex get all {tools} editing tools, on the AI plan you already pay for. CapCut × Codex drafts and adjusts timelines from the ChatGPT desktop app, outside the U.S. for now."
@@ -146,7 +146,7 @@ chooseUs:
   - You record long conversations (podcasts, coaching sessions, webinars) and every one of them has to come out as a finished episode plus clips, week after week.
   - You'd rather delete a sentence in the transcript than hunt for it on a timeline, and you want the cut to land on the word.
   - You want to ask for the edit in ChatGPT, in Claude, or in the editor, and get back an ordinary edit you can keep changing by hand or undo exactly.
-  - You record conversations. On a paid plan, a guest joins your Studio from a link, each of you lands on your own track, and the episode is transcribed and ready to cut when you finish.
+  - You record conversations. On either plan, a guest joins your Studio from a link, each of you lands on your own track, and the episode is transcribed and ready to cut when you finish.
   - You shoot two to five cameras and want side-by-side, picture-in-picture, or grid layouts you can ask for, with switching that never touches the audio.
   - You collect answers from guests or customers and want them to record on their own time from one link, each answer arriving as its own episode.
   - "You want the terms up front: Creator is $24/month; cancel anytime. Producer is $99/month."
@@ -175,7 +175,7 @@ faq:
   - q: What is the best CapCut alternative for podcasts and talking-head video?
     a: BitterClip, if your work starts with a recording. Record it in the browser or bring the session in from your phone, Zoom, Riverside, or a camera, cut it by deleting words in the transcript, and every clip remembers exactly where in the recording it came from. CapCut stays the better pick for effects-heavy short-form made on a phone.
   - q: Does BitterClip record, or do I have to bring footage?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. CapCut's docs describe no equivalent: its recorders capture you, and its team spaces and review links let people watch and comment, not record into your account."
   - q: Does CapCut own your videos?
@@ -233,7 +233,7 @@ BitterClip starts from the words. However the session got there, it arrives as p
 
 The session does not have to arrive from somewhere else. Every project has a browser recorder, and the finished take drops straight into your edit. Prop your phone up, or sit at a laptop, and it captures camera and mic, up to 1080p, and the take arrives in the project already transcribed.
 
-Recording a conversation works the same way. On a paid plan, open Studio and send your guest a link — no account, nothing to install — and each of you is recorded on your own track, so afterward you cut between you like a two-camera shoot. Each browser also records its own 720p copy, uploaded after the call and checked intact. The edit starts from the server recording, and you can swap in a local copy by hand. Or, on Producer, skip the call: write a short brief, share one link, and up to 25 people record themselves on their own time, no account needed, each answer arriving as its own episode. CapCut's docs describe no way to record a remote guest or to let someone else record into your account.
+Recording a conversation works the same way. On either plan, open Studio and send your guest a link — no account, nothing to install — and each of you is recorded on your own track, so afterward you cut between you like a two-camera shoot. Each browser also records its own 720p copy, uploaded after the call and checked intact. The edit starts from the server recording, and you can swap in a local copy by hand. Or, on Producer, skip the call: write a short brief, share one link, and up to 25 people record themselves on their own time, no account needed, each answer arriving as its own episode. CapCut's docs describe no way to record a remote guest or to let someone else record into your account.
 
 ## Say what you want changed
 

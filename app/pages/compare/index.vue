@@ -162,7 +162,7 @@ useHead(() => ({
             Bring one session. Leave with the finished cut.
           </h2>
           <p class="text-zinc-300 max-w-xl leading-relaxed">
-            Creator includes 10 hours of footage and $10 of AI agent use a month, live Studio, and clean exports. Cancel anytime.
+            Creator includes 10 hours of footage and $10 of AI agent use a month, live Studio, and clean exports. There's no free plan or trial; cancel anytime.
           </p>
         </div>
         <a

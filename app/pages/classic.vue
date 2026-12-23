@@ -91,7 +91,7 @@ const readHeroThemeFromLocation = (): HeroTheme => {
 const faqItems = [
   {
     q: 'What happens after I sign up?',
-    a: 'You check out Creator at $24/month, then bring your first recording. Each month includes 10 hours of footage and $10 of agent work for whole-recording analysis, First Cuts, and the directions and alternatives you try. Top up exactly $20, $50, or $100 while your plan is active. Cancel anytime.',
+    a: 'You pay for Creator at checkout ($24/month), then bring your first recording. Each month includes 10 hours of footage and $10 of agent work for whole-recording analysis, First Cuts, and the directions and alternatives you try. Top up exactly $20, $50, or $100 while your plan is active. Cancel anytime.',
   },
   {
     q: 'I have tried AI clippers. Why would this be different?',

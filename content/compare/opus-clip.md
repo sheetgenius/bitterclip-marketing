@@ -160,7 +160,7 @@ faq:
   - q: Does BitterClip have a virality score?
     a: No. Ask BitterClip's agent to find the moments and make a first cut, or pick them yourself. OpusClip's 0–99 score is a paid-tier feature its own docs describe as suggesting engagement potential.
   - q: Does BitterClip record?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. OpusClip's docs describe no camera recorder."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. OpusClip's docs describe no camera recorder."
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. OpusClip's docs describe no way to record camera footage or collect it from anyone; it works from files and links you bring."
   - q: Can BitterClip post directly to TikTok and Instagram?

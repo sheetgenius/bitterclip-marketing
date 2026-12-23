@@ -35,7 +35,7 @@ switching:
   - Export the original media from Descript. Project files don't transfer, so bring the recordings themselves.
   - Upload them to a BitterClip project. Each arrives transcribed, with every clip tied to its spot in the full recording.
   - Direct the first cut in plain words or by deleting words in the transcript.
-verdictBitterclip: "BitterClip is where your recordings become finished episodes and clips. Record straight into the project from your browser — solo, or with a guest who joins from a link, each of you on your own track — collect recordings people make on their own time from one link on Producer, or bring a file from anywhere. Then edit by selecting words in the transcript or just asking for the change, and every clip remembers where it came from, one click back to that spot in the full recording. Paid plans include hours of footage and AI agent use; changing a cut by hand never adds a charge."
+verdictBitterclip: "BitterClip is where your recordings become finished episodes and clips. Record straight into the project from your browser — solo, or with a guest who joins from a link, each of you on your own track — collect recordings people make on their own time from one link on Producer, or bring a file from anywhere. Then edit by selecting words in the transcript or just asking for the change, and every clip remembers where it came from, one click back to that spot in the full recording. Both plans include hours of footage and AI agent use; changing a cut by hand never adds a charge."
 verdictCompetitor: "Descript records you, captures your screen, and edits the result in one app, where you edit audio and video by editing the transcript. Underlord, its AI co-editor, takes feedback and leaves you a normal project you can keep editing by hand. Since September 2025, plans count media minutes plus AI credits, and neither carries over to next month."
 rows:
   - axis: Getting the recording in the first place
@@ -170,7 +170,7 @@ faq:
   - q: Can I edit what Descript's AI produces?
     a: "Yes. Underlord's edits land in a normal project you can keep editing by hand, and it takes feedback round after round. In BitterClip an assistant's edit is an ordinary edit too: keep changing it by hand or undo it."
   - q: Does BitterClip record?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Descript's help center describes no request-and-respond feature; \"Asynchronous Recording\" is an open request on its feature board. The nearest thing is a scheduled Room that anyone with the link can start recording without you, which is still a live call, desktop only, with no brief or private retakes."
   - q: Is BitterClip cheaper than Descript?
@@ -212,7 +212,7 @@ You have ninety minutes of good conversation and three hours of work in front of
 
 Descript starts at the microphone. It records you, records your screen, records the person on the other end of the call, and drops all of it into an editor that reads like a document. Delete a sentence in the transcript and the video loses the sentence. [Underlord](https://www.descript.com/underlord), its AI co-editor, takes feedback and leaves you a normal project you can keep editing by hand. Descript even lets assistants outside the app reach in to import, transcribe, and run Underlord — [their docs cover it](https://help.descript.com/api-and-mcp/mcp).
 
-BitterClip starts at the file — including one it records for you. Every project has a browser recorder in it: prop your phone up and talk, and the take drops straight into your edit, already transcribed. It captures camera and mic on a laptop or phone, up to 1080p. For a conversation, open Studio on a paid plan: your guest joins from a link, and each of you is recorded on your own track, so you can cut between you. And on Producer there's async recording: write a short brief, share one link, and up to 25 people record themselves on their own time, each answer landing as its own episode. Descript's nearest equivalent is a scheduled Room that starts without you, which is still a live call. And bringing what you already shot — phone, Zoom, Riverside, a camera card — is still the common case, and everything after that is the product.
+BitterClip starts at the file — including one it records for you. Every project has a browser recorder in it: prop your phone up and talk, and the take drops straight into your edit, already transcribed. It captures camera and mic on a laptop or phone, up to 1080p. For a conversation, open Studio (it's on both plans): your guest joins from a link, and each of you is recorded on your own track, so you can cut between you. And on Producer there's async recording: write a short brief, share one link, and up to 25 people record themselves on their own time, each answer landing as its own episode. Descript's nearest equivalent is a scheduled Room that starts without you, which is still a live call. And bringing what you already shot — phone, Zoom, Riverside, a camera card — is still the common case, and everything after that is the product.
 
 ## Editing by asking
 
@@ -222,7 +222,7 @@ The difference you feel daily is how much of the editor an assistant can reach. 
 
 Since September 2025, Descript's plans count media minutes plus AI credits, and by [Descript's own metering docs](https://help.descript.com/billing-payments-plans/track-and-understand-your-media-minutes-and-ai-credits), unused minutes and credits expire at month end.
 
-BitterClip's paid plans include hours of footage and AI agent use: Creator is $24/month with 10 hours and $10; Producer is $99/month with 50 hours, $40, and priority rendering. Changing a cut by hand costs nothing extra. When the first pass is wrong, you say what's wrong and that cut changes, and a review link plays the exact version you sent, never a later one, for up to two weeks.
+BitterClip's plans include hours of footage and AI agent use: Creator is $24/month with 10 hours and $10; Producer is $99/month with 50 hours, $40, and priority rendering. Changing a cut by hand costs nothing extra. When the first pass is wrong, you say what's wrong and that cut changes, and a review link plays the exact version you sent, never a later one, for up to two weeks.
 
 ## Finding the moments
 

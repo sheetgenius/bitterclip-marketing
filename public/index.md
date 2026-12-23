@@ -66,14 +66,16 @@ production.
 
 ## Pricing
 
-Your included agent work covers the whole-recording analysis, the First Cut, and
-the directions you give from there.
+Your included agent work goes toward whole-recording analysis, First Cuts, and
+the directions you give from there. If it runs out, top it up or keep editing by
+hand.
 
 - Creator — $24/month. 10 source-footage hours per billing period, $10 of
-  included agent work, clean exports, and files up to 4 GB.
+  included agent work, live Studio with one guest, clean exports, and files up
+  to 4 GB.
 - Producer — $99/month. 50 source-footage hours per billing period, $40 of
-  included agent work, clean exports, files up to 20 GB, and priority
-  rendering.
+  included agent work, live Studio, async recording for up to 25 people, clean
+  exports, files up to 20 GB, and priority rendering.
 
 Both plans are month to month; cancel anytime. There is no free plan and no
 trial.
@@ -93,7 +95,7 @@ From the subscription, by building a good workbench, not by reselling AI. The bu
 
 ### What happens after I sign up?
 
-You check out Creator at $24/month, then bring your first recording. Each month
+You pay for Creator at checkout ($24/month), then bring your first recording. Each month
 includes 10 hours of footage and $10 of agent work for whole-recording analysis,
 First Cuts, and the directions and alternatives you try. Cancel anytime.
 

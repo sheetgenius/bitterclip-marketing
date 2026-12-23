@@ -52,7 +52,7 @@ test.describe('pricing section', () => {
     expect(pricingText).toContain('$99/month')
     // Both plans charge from the first month and say so the same way: a price,
     // what it includes, and one line of terms. No trial and nothing free.
-    expect(pricingText).toContain('For your own recordings.')
+    expect(pricingText).toContain('For a few recordings a month.')
     expect(pricingText.match(/Month to month · cancel anytime/g)).toHaveLength(2)
     expect(pricingText).not.toContain('$0')
     expect(pricingText).not.toMatch(/\$1(?!\d)/)
@@ -63,11 +63,13 @@ test.describe('pricing section', () => {
     expect(pricingText).toContain('10 source-footage hours per billing period')
     expect(pricingText).toContain('$10 included agent work, at model cost plus 15%')
     expect(pricingText).toContain('Clean exports · files up to 4 GB')
-    expect(pricingText).toContain('Exact $20/$50/$100 top-ups')
+    expect(pricingText).toContain('Live Studio with one guest')
+    expect(pricingText).toContain('Top up agent work by $20, $50, or $100')
     expect(pricingText).toContain('50 source-footage hours per billing period')
     expect(pricingText).toContain('$40 included agent work')
+    expect(pricingText).toContain('Live Studio · async recording for up to 25 people')
     expect(pricingText).toContain('Clean exports · files up to 20 GB')
-    expect(pricingText).toContain('Priority rendering · exact $20/$50/$100 top-ups')
+    expect(pricingText).toContain('Priority rendering · agent work top-ups of $20, $50, or $100')
     // The buyer never meets the internal payments layer: the redirect is Stripe-hosted.
     expect(pricingText).not.toContain('Bitter Checkout')
     expect(pricingText).not.toContain('one revised cut')

@@ -16,7 +16,7 @@ const TOOLS_TOKEN = /\{tools\}/g
 // Live Studio's specification, said once wherever a page describes recording
 // a guest (pages write `{studio}`). Keep in step with the Studio room limits in
 // the product; when 1080p ships, this is the one line to change.
-export const STUDIO_SPEC = 'Studio on paid plans: you and one guest who joins from a link with no account, each recorded as a separate 720p video, for up to 75 minutes.'
+export const STUDIO_SPEC = 'Studio on both plans: you and one guest who joins from a link with no account, each recorded as a separate 720p video, for up to 75 minutes.'
 const STUDIO_TOKEN = /\{studio\}/g
 
 // Replace `{tools}` and `{studio}` in every string of a comparison page's data. Applied once
@@ -37,7 +37,7 @@ export function fillCompareTokens<T>(value: T): T {
 export const BITTERCLIP_BUSINESS = "From the subscription, by building a good workbench, not by reselling AI. The built-in agent costs what OpenRouter billed for each request plus a flat 15%, which covers OpenRouter's fees, card processing and requests that fail after they're billed. Your own ChatGPT or Claude can run the whole editor on the plan you already pay for. We run the company lean, so the subscription is enough."
 
 // Said on every comparison, next to the plans, and in every Markdown twin.
-export const BITTERCLIP_CATCH = "There's no free plan and no trial: Creator is $24 from the first month. Cancel anytime."
+export const BITTERCLIP_CATCH = "There's no free plan and no trial. Creator is $24 from the first month; cancel anytime."
 
 export const BITTERCLIP_PLANS = [
   {

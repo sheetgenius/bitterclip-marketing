@@ -158,7 +158,7 @@ faq:
   - q: Do Vizard credits roll over?
     a: "Yes. Monthly-plan credits last 60 days; annual-plan credits last 13 months. Unused Creator credits don't transfer when you upgrade to Business."
   - q: Does BitterClip record?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Vizard's docs describe no equivalent; its recorder is a screen recorder for your own screen and mic."
   - q: Can I use BitterClip from ChatGPT or Claude?

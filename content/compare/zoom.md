@@ -6,7 +6,7 @@ competitorUrl: https://www.zoom.com
 reviewed: 2026-09-25
 updated: 2026-12-23
 competitorStrength: "Everyone already has it, and the free plan holds a hundred people."
-heroLede: "If the meeting is the point — a team call, a client check-in, a webinar — use Zoom; your guests already have it. If the conversation is going to become an episode, a Zoom recording is the wrong raw material: a view of the call, where active-speaker view cuts wherever Zoom decided someone was speaking, and cloud-recorded camera video is 360p unless the host turns on HD. On paid plans, BitterClip's Studio records you and your guest on separate tracks from a browser link, and the conversation arrives as an episode ready to edit."
+heroLede: "If the meeting is the point — a team call, a client check-in, a webinar — use Zoom; your guests already have it. If the conversation is going to become an episode, a Zoom recording is the wrong raw material: a view of the call, where active-speaker view cuts wherever Zoom decided someone was speaking, and cloud-recorded camera video is 360p unless the host turns on HD. On both plans, BitterClip's Studio records you and your guest on separate tracks from a browser link, and the conversation arrives as an episode ready to edit."
 shortAnswer: "Zoom records the meeting. BitterClip records a separate video of each person and hands you the episode, ready to edit."
 chooseUsShort: "the call is going to become an episode, clips, or something you send a client."
 chooseThemShort: "the meeting itself is the point, or more than two people are on it."
@@ -16,7 +16,7 @@ freePlan: "meetings end at 40 minutes and record locally only"
 keyDifferences:
   - favors: bitterclip
     title: A separate video of each person
-    body: Zoom saves a view of the call; in active-speaker view, it already chose who's on screen. On paid plans, Studio records you and your guest separately, so you choose.
+    body: Zoom saves a view of the call; in active-speaker view, it already chose who's on screen. On both plans, Studio records you and your guest separately, so you choose.
   - favors: bitterclip
     title: The call arrives as an episode
     body: When the call ends, you have a transcribed episode. Delete words to cut, make the vertical version in one tap, or ask for the edit in ChatGPT or Claude.
@@ -40,7 +40,7 @@ switching:
 switchingLink:
   label: How Zoom import works
   url: /docs/getting-started/import-zoom-cloud-recording
-verdictBitterclip: "Pick BitterClip when the recording is going to become something — an episode, clips, a client deliverable. In Studio, on any paid plan, your guest joins from a link with no account and nothing to install, each of you is recorded as a separate video, with a local copy from each browser, checked intact; when you finish, the conversation is already a transcribed episode. Delete words in the transcript to cut, switch between the two of you wherever you want, make the vertical version in one tap, or ask for any of it in ChatGPT or Claude. On Producer, people can also record answers on their own time from one link."
+verdictBitterclip: "Pick BitterClip when the recording is going to become something — an episode, clips, a client deliverable. In Studio, on either plan, your guest joins from a link with no account and nothing to install, each of you is recorded as a separate video, with a local copy from each browser, checked intact; when you finish, the conversation is already a transcribed episode. Delete words in the transcript to cut, switch between the two of you wherever you want, make the vertical version in one tap, or ask for any of it in ChatGPT or Claude. On Producer, people can also record answers on their own time from one link."
 verdictCompetitor: "Pick Zoom when the meeting itself is the product. A hundred people on the free plan, three hundred on Business, webinars, AI Companion summaries, and nobody needs instructions to join. Its recordings are a record of the call: a video per layout — active speaker, gallery, or shared screen — plus separate per-person audio files if you switch them on. Editing stops at trimming, AI highlights, and Clips."
 rows:
   - axis: How a two-person conversation gets recorded
@@ -229,7 +229,7 @@ What comes out is a view of the call. Zoom's cloud recording saves active speake
 
 ## Record the conversation instead
 
-BitterClip's Studio, included on every paid plan, is built for the two-person conversation that's going to become an episode. You send your guest a link. They open it in a browser, check their camera and mic, and join — no account, nothing to install. From the moment you press record, each of you is recorded as a separate video. Each browser also records its own 720p copy, uploaded after the call and checked intact. The edit starts from the server recording, and you can swap in a local copy by hand.
+BitterClip's Studio, included on both plans, is built for the two-person conversation that's going to become an episode. You send your guest a link. They open it in a browser, check their camera and mic, and join — no account, nothing to install. From the moment you press record, each of you is recorded as a separate video. Each browser also records its own 720p copy, uploaded after the call and checked intact. The edit starts from the server recording, and you can swap in a local copy by hand.
 
 When you finish, there's no export-download-upload loop. The conversation arrives in your project as an episode, already transcribed. Delete a sentence in the transcript and the cut lands on the word. Cut to your guest for the answer and back to you for the follow-up, or put you side by side, and the audio never moves. One tap makes the vertical version with captions and timing carried across. ChatGPT, Claude or Codex can run the whole editing workbench on the AI plan you already pay for.
 

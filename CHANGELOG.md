@@ -30,7 +30,7 @@ under a dated entry.
 
 ### Product Context
 
-- 2026-12-23: Creator starts at $24/month. The $1 seven-day trial is no longer
+- 2026-12-23: Creator is $24/month from the first day. The $1 seven-day trial is no longer
   offered, and there is no free plan. The homepage and its structured data,
   `/classic`, founder onboarding, the comparison hub and pages, blog and docs
   calls to action, the help FAQ, the Markdown twins, `llms.txt` and the

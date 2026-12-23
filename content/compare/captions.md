@@ -128,11 +128,11 @@ rows:
   - axis: What the monthly bill looks like
     bitterclip:
       lead: $24/month.
-      detail: Creator includes 10 hours of footage and $10 of AI agent use a month.
+      detail: Creator includes 10 hours of footage and $10 of AI agent use a month. There's no free plan or trial.
     competitor:
       lead: Credits spent per feature.
       detail: Basic is $9.99/month; Max is $24.99 for 500 credits, and unused credits are forfeited when you cancel.
-    edge: even
+    edge: competitor
     group: price
 chooseUs:
   - Your recordings are real sessions (a podcast episode, a coaching call, a workshop) and each one needs an episode and a few vertical clips.
@@ -172,7 +172,7 @@ faq:
   - q: Can I edit Captions' AI output?
     a: "Yes. Chat to Edit, on Max and above, makes targeted changes to the existing video from a prompt, and the timeline takes manual edits; you can also revert individual AI Edit cuts. On desktop, a spelling correction regenerates the entire video and costs about a credit. In BitterClip, a fix is an ordinary edit, changing a cut by hand costs nothing extra, and undo works all the way back."
   - q: Does BitterClip record video like Captions does?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. There's no teleprompter and no native iOS app, so if a phone teleprompter is the part you need, that is a real Captions advantage."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. There's no teleprompter and no native iOS app, so if a phone teleprompter is the part you need, that is a real Captions advantage."
   - q: Can BitterClip handle long videos?
     a: "Long recordings are the whole point. A long session becomes one project you cut an episode and vertical clips from. Captions' Clips feature takes a video up to 3 hours and returns ranked shorts, on Max and above; its manual editor caps projects at 10 minutes and AI Edit wants a few minutes of one speaker, so the full cut isn't something it makes."
   - q: Does BitterClip do async recording?
@@ -218,7 +218,7 @@ You finished a 70-minute conversation. It was good. Now it's sitting on a drive,
 
 Captions can take that file, but only to mine it. Its Clips feature accepts up to three hours and hands back a ranked batch of shorts. Editing is another story: the manual editor caps projects at ten minutes, and AI Edit wants a few minutes of single-speaker, unedited footage. Those limits aren't bugs. They describe what the product is for: making one short talking video look styled, fast. It is good at that. If that's your work, stay with it.
 
-BitterClip starts where that stops. The whole recording goes in — phone, Zoom, Riverside, a camera, or recorded straight into the project from your browser — and you cut from all of it. Prop your phone up, hit record in the project, and the take arrives already transcribed. Talking to someone? On a paid plan, open Studio, send your guest a link, and each of you is recorded on your own track. On Producer you can even skip the call: send a link and have guests record themselves on their own time, each answer arriving as its own episode. You read the transcript, select the sentence where the tangent starts, delete it, and the video loses that stretch. Cuts land on the word, not near it, because they are timed to the audio itself. When you have the landscape cut, one tap makes the vertical version, captions and timing carried across. Every clip remembers where it came from, so one click jumps back to that spot in the full recording.
+BitterClip starts where that stops. The whole recording goes in — phone, Zoom, Riverside, a camera, or recorded straight into the project from your browser — and you cut from all of it. Prop your phone up, hit record in the project, and the take arrives already transcribed. Talking to someone? On either plan, open Studio, send your guest a link, and each of you is recorded on your own track. On Producer you can even skip the call: send a link and have guests record themselves on their own time, each answer arriving as its own episode. You read the transcript, select the sentence where the tangent starts, delete it, and the video loses that stretch. Cuts land on the word, not near it, because they are timed to the audio itself. When you have the landscape cut, one tap makes the vertical version, captions and timing carried across. Every clip remembers where it came from, so one click jumps back to that spot in the full recording.
 
 ## What a second pass costs
 

@@ -17,11 +17,11 @@ This is a running list of the changes worth knowing about. Newest is at the top,
 
 ## Recent updates
 
-### Creator starts at $24/month
+### Creator is $24/month from the first day
 
-Creator is $24/month from the first day. The $1 seven-day trial is no longer offered, and
-there is no free plan. Each month includes 10 hours of footage and $10 of agent work, with
-live Studio, clean exports, and files up to 4 GB. Producer stays $99/month, and its allowance
+The $1 seven-day trial is no longer offered, and there is no free plan. Creator costs
+$24/month and includes 10 hours of footage and $10 of agent work a month, with live Studio,
+clean exports, and files up to 4 GB. Producer stays $99/month, and its allowance
 is now stated correctly: 50 hours of footage a month. Exact $20, $50, and $100 top-ups are
 available while a plan is active. Cancel anytime in Billing: you keep your plan until the end
 of the month you paid for, and your recordings, edits, and finished work stay in your account.

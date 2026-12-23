@@ -40,11 +40,11 @@ useSeoMeta({
   ogTitle: 'Tell me your story. I’ll make the first cut.',
   ogDescription: 'A 30-minute recorded founder conversation, shaped into your first BitterClip cut with Michael Ruescher.',
   ogUrl: 'https://bitterclip.com/founder-onboarding',
-  ogImage: 'https://bitterclip.com/images/bitterclip-og.png',
+  ogImage: 'https://bitterclip.com/images/bitterclip-og.png?v=20261223',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Tell me your story. I’ll make the first cut.',
   twitterDescription: 'A 30-minute recorded founder conversation, shaped into your first BitterClip cut with Michael Ruescher.',
-  twitterImage: 'https://bitterclip.com/images/bitterclip-og.png',
+  twitterImage: 'https://bitterclip.com/images/bitterclip-og.png?v=20261223',
 })
 
 useHead({

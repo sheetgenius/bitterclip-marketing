@@ -99,7 +99,7 @@ rows:
   - axis: Where the recording comes from
     bitterclip:
       lead: Record in the browser.
-      detail: Solo, or with a guest on a Studio link (paid plans), each on your own track, or bring footage you shot anywhere else.
+      detail: Solo, or with a guest on a Studio link (both plans), each on your own track, or bring footage you shot anywhere else.
     competitor:
       lead: A link or a file.
       detail: The API adds S3, GCS, and public URLs, with Google Drive and Twitch listed as coming.
@@ -205,4 +205,4 @@ Klap treats your long video as raw material. Shorts come out, and while the API 
 
 Most people recording twenty minutes to two hours of real work — a podcast, a coaching session, a training — need the session itself finished. Tangents gone. Two or three cameras cut together without the sound going sideways. Misheard words fixed in the captions. An opener on the front, music cues you listen to before you commit to them. In BitterClip the full episode is the thing you're making, and the vertical version is one tap away, carrying its captions and timing with it. One recording, one finished package. Months later, when you need that one exchange from March, you search everything you've recorded — by what was said, who said it, or what was on screen.
 
-If you left Klap because the picks kept missing and the editor stopped just short of the fix, that's the gap you were feeling. Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them.
+If you left Klap because the picks kept missing and the editor stopped just short of the fix, that's the gap BitterClip is built to close. BitterClip Creator is $24/month; cancel anytime. It includes 10 hours of footage and $10 of AI agent use a month to analyze recordings, make first cuts, and keep refining them.

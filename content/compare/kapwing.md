@@ -168,7 +168,7 @@ faq:
   - q: Is BitterClip better than Kapwing?
     a: For finishing recordings, yes. For turning a prompt into a social video, no. BitterClip cuts on the word, keeps every clip tied to the moment it came from, undoes exactly, and takes instructions from ChatGPT, Claude, or the editor. Kapwing is better at making short videos out of prompts, templates, and stock.
   - q: Does BitterClip record, or do I have to bring footage?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link."
   - q: Can I edit Kapwing's AI-generated clips?
     a: "You can. Kapwing says Repurpose Studio clips are '100% customizable directly in the studio,' so you're never stuck with what the generator handed you. In Kapwing you re-prompt Repurpose, ask Kai for a follow-up change, or finish on the timeline. In BitterClip you say what's wrong, in the editor or from your own ChatGPT, Claude or Codex, and the same cut changes; undo goes all the way back."
   - q: Does BitterClip do async recording?

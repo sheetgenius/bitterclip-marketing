@@ -121,7 +121,7 @@ rows:
     competitor:
       lead: $19 to $69 per member.
       detail: "A free trial covers three short videos; Starter $19 ($12 annually) buys 15 videos, Pro $39 buys 40, Business $69 buys 100, each per member."
-    edge: even
+    edge: competitor
     group: price
 chooseUs:
   - Your recordings run 20 minutes to two hours, and every one of them has to become a finished episode plus vertical clips.
@@ -161,7 +161,7 @@ faq:
   - q: Does Submagic work with ChatGPT or Claude?
     a: "Claude, partly. Submagic documents an MCP server that Claude Code, Claude Desktop, and Cursor can use with an API key to make Magic Clips, export, and publish; claude.ai on the web isn't supported yet, and its docs list no ChatGPT integration. Zapier, Make, n8n, and a REST API cover the rest. In BitterClip, ChatGPT, Claude (including claude.ai) or Codex can run the whole editing workbench ({tools} tools) on the AI plan you already pay for, with the same permissions you have yourself."
   - q: Does BitterClip record?
-    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On paid plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. Submagic's docs describe no recorder."
+    a: "Yes. Every project has a browser recorder for solo takes, and the take drops straight into your edit. On both plans, Studio records a conversation: your guest joins from a link, and each of you is recorded on your own track. On Producer, people can also record answers on their own time from one link. Submagic's docs describe no recorder."
   - q: Does BitterClip do async recording?
     a: "Yes, on Producer ($99/month). Share one link and up to 25 people record themselves in their browser, on their own time, with no account. Each take is recorded on their own device, so a weak connection can't degrade it, and each answer arrives in your project as its own transcribed episode. Submagic's docs describe no recorder."
   - q: Is BitterClip better than Submagic?
@@ -199,7 +199,7 @@ The catch is how much you're allowed to bring in. Starter caps a video at 2 minu
 
 BitterClip starts at the recording. Drop in the file — phone, Zoom, Riverside, a camera — and the transcript becomes the thing you edit. Find the tangent in the words, select it, delete it, and a real cut happens. Cuts follow the transcript's word timings, so you cut on the word rather than near it. One tap makes the vertical version, captions and timing carried across.
 
-You can also skip the drop and record straight into the project. Every project has a browser recorder for solo takes, and the take drops straight into your edit. Prop your phone up and go — it takes camera and mic from a laptop or phone browser, up to 1080p. For a conversation, open Studio on a paid plan: your guest joins from a link and each of you is recorded on your own track. And on Producer there's a third way in: share one link, and up to 25 people record themselves on their own time, no account needed, each answer arriving as its own episode ready to cut. Submagic's docs describe no recorder — it styles footage you already have.
+You can also skip the drop and record straight into the project. Every project has a browser recorder for solo takes, and the take drops straight into your edit. Prop your phone up and go — it takes camera and mic from a laptop or phone browser, up to 1080p. For a conversation, open Studio (it's on both plans): your guest joins from a link and each of you is recorded on your own track. And on Producer there's a third way in: share one link, and up to 25 people record themselves on their own time, no account needed, each answer arriving as its own episode ready to cut. Submagic's docs describe no recorder — it styles footage you already have.
 
 ## A template can read the text. It can't hear the point.
 

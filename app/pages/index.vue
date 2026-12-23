@@ -40,7 +40,7 @@ const signupUrlProPricing = computed(() => signupUrlFor('pro', 'pricing'))
 const faqItems = [
   {
     q: 'What happens after I sign up?',
-    a: 'You check out Creator at $24/month, then bring your first recording. Each month includes 10 hours of footage and $10 of agent work for whole-recording analysis, First Cuts, and the directions and alternatives you try. Cancel anytime.',
+    a: 'You pay for Creator at checkout ($24/month), then bring your first recording. Each month includes 10 hours of footage and $10 of agent work for whole-recording analysis, First Cuts, and the directions and alternatives you try. Cancel anytime.',
   },
   {
     q: 'I have tried AI clippers. Why would this be different?',
@@ -351,7 +351,7 @@ useHead({
       <p class="mb-3 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-zinc-500">Pricing</p>
       <h2 class="font-display max-w-[24ch] text-3xl font-bold tracking-[-0.03em] text-white sm:text-5xl">Bring one recording. Leave with the episode.</h2>
       <p class="agent-measure mt-5 text-base leading-relaxed text-zinc-400">
-        Your included agent work covers the whole-recording analysis, the First Cut, and the directions you give from there.
+        Your included agent work goes toward whole-recording analysis, First Cuts, and the directions you give from there. If it runs out, top it up or keep editing by hand.
       </p>
 
       <div class="mt-10 grid max-w-5xl items-stretch gap-4 md:mt-14 md:grid-cols-2">
@@ -361,12 +361,13 @@ useHead({
           <p class="absolute right-6 top-6 rounded-full border border-[#f28f84]/40 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-[#f28f84]">Recommended</p>
           <p class="mb-2 font-mono text-[10px] uppercase tracking-widest text-[#f28f84]">Creator</p>
           <p class="font-display text-3xl font-bold text-white">$24<span class="text-lg font-semibold text-zinc-400">/month</span></p>
-          <p class="mb-5 mt-1.5 text-xs text-zinc-400">For your own recordings.</p>
+          <p class="mb-5 mt-1.5 text-xs text-zinc-400">For a few recordings a month.</p>
           <ul class="mb-7 space-y-2 text-[13px] leading-snug text-zinc-300">
             <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>10 source-footage hours per billing period</li>
             <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>$10 included agent work, at model cost plus 15%</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Live Studio with one guest</li>
             <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Clean exports · files up to 4 GB</li>
-            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Exact $20/$50/$100 top-ups</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Top up agent work by $20, $50, or $100</li>
           </ul>
           <a
             :href="signupUrlClipPricing"
@@ -390,8 +391,9 @@ useHead({
           <ul class="mb-7 space-y-2 text-[13px] leading-snug text-zinc-300">
             <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>50 source-footage hours per billing period</li>
             <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>$40 included agent work, at model cost plus 15%</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Live Studio · async recording for up to 25 people</li>
             <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Clean exports · files up to 20 GB</li>
-            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Priority rendering · exact $20/$50/$100 top-ups</li>
+            <li class="flex items-start gap-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="mt-1 h-3 w-3 shrink-0 text-[#f28f84]" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>Priority rendering · agent work top-ups of $20, $50, or $100</li>
           </ul>
           <a
             :href="signupUrlProPricing"
